@@ -1,0 +1,3 @@
+reference/** -text
+maps/*.osm -text
+configs/eligibility/*.json -text

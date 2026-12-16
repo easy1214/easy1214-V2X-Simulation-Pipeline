@@ -1,0 +1,160 @@
+{
+  "artifacts": {
+    "frames": {
+      "path": "reference/wp264c_june/E1/wp26_validation_mdd_ntxh/trial/frames.jsonl",
+      "sha256": "1229205cf6f749e956a19e73e72f319d3618b920839d3bf996ad487d0ae1beed"
+    },
+    "report": {
+      "path": "reference/wp264c_june/E1/wp26_validation_mdd_ntxh/validation.json",
+      "sha256": "797f645e204563cda787c769429b948405a6ad7447c2c6336f5621a029c155a3"
+    },
+    "osm": {
+      "path": "reference/run_20260617_235248/map.osm",
+      "sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557"
+    },
+    "xodr": {
+      "path": "reference/run_20260617_235248/map.xodr",
+      "sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09"
+    },
+    "scene": {
+      "path": "reference/wp4_HogHJD/run/sionna_scene/osm_sionna_scene.xml",
+      "sha256": "3b562c234a70fb92dbf3e9a3ab44941483ea1c1c19b0f208c35c9a0e2daf44d0"
+    },
+    "transform": {
+      "path": "reference/wp4_HogHJD/placement/transform_candidate.json",
+      "sha256": "07f56a7945b614b89022b3a94566e4d9ecdbdb173445da1c571dd0e795dd2c5b"
+    },
+    "wp4_validation": {
+      "path": "reference/wp4_HogHJD/placement/validation.json",
+      "sha256": "5fbf38aaf6031f3e6419563b80203cf6e0ca5261e17a069ddab0cbdb79ded3b1"
+    },
+    "antenna_measurement": {
+      "path": "reference/wp4_HogHJD/carla_static.json",
+      "sha256": "a339b255f146e489f2c534538ba742f810f11befce83a3240e33a0887ff96644"
+    },
+    "wp6_rsu": {
+      "path": "reference/wp6_ip53bM/final/rsu.json",
+      "sha256": "f2e09a0d9e5dcae5168e0a1e824fdbd1ae3930b9268bbeba5865d661d4eb3d0a"
+    },
+    "wp6_run": {
+      "path": "reference/wp6_ip53bM/final/run.json",
+      "sha256": "a00c0c3f24e9aa3ab38657a45abdb61d43578f0fe569b7a6006d5149a940f01b"
+    },
+    "wp6_channels": {
+      "path": "reference/wp6_ip53bM/final/channel.csv",
+      "sha256": "ae2dd9ebb2f62ede82fa1f7403f7e4701b14bd04510113fd14de32359327cb71"
+    },
+    "wp6_geometry": {
+      "path": "reference/wp6_ip53bM/final/geometry.csv",
+      "sha256": "535e34065d3e1f5133252d5701aae9286d35ad25ffddbebede6f245abde4839c"
+    },
+    "mobility_plan": {
+      "path": "reference/wp264c_june/plan.json",
+      "sha256": "88e32d17980b2468a12e380185cf7de5213ae08c015ca36225a882d395082894"
+    },
+    "checkpoint": {
+      "path": "reference/wp263c_RrgRKx/A_without_shoulders/wp26_validation_8bojd8w8/validation.json",
+      "sha256": "dacaf65f7b09ec3d46e51381d75fe7c115a5b6714924a41ef2e10d1bbee44cbf"
+    }
+  },
+  "rate_hz": 5,
+  "full_budget_s": 60,
+  "geometry": {
+    "road_reference_height_error_m": 0.1,
+    "actor_clearance_m": [
+      -0.1,
+      0.45
+    ],
+    "antenna_clearance_m": [
+      1.35,
+      2.1
+    ],
+    "max_unvalidated_fraction": 0.2,
+    "max_inconsistent_fraction": 0.05
+  },
+  "solver": {
+    "seed": 42,
+    "max_depth": 2,
+    "max_num_paths_per_src": 256,
+    "samples_per_src": 4096,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false
+  },
+  "recording": {
+    "scenario_id": "E1",
+    "seeds": {
+      "v1": 61,
+      "v2": 202641,
+      "v3": 202642,
+      "v4": 202644,
+      "v5": 833453815,
+      "v6": 813040886,
+      "v7": 733382869,
+      "v8": 299729163
+    }
+  },
+  "scenario": {
+    "frequency_hz": 5900000000.0,
+    "antenna": {
+      "pattern": "iso",
+      "polarization": "V",
+      "orientation_rad": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    "links": [
+      [
+        "v1",
+        "rsu1"
+      ],
+      [
+        "v2",
+        "rsu1"
+      ],
+      [
+        "v3",
+        "rsu1"
+      ],
+      [
+        "v4",
+        "rsu1"
+      ],
+      [
+        "v5",
+        "rsu1"
+      ],
+      [
+        "v6",
+        "rsu1"
+      ],
+      [
+        "v7",
+        "rsu1"
+      ],
+      [
+        "v8",
+        "rsu1"
+      ]
+    ],
+    "stationary_artifacts": {
+      "rsu1": "wp6_rsu"
+    }
+  },
+  "comparison": {
+    "db": 0.25,
+    "ns": 0.5,
+    "repeat_db": 1e-05,
+    "repeat_ns": 0.0001
+  },
+  "scaling_validation": {
+    "geometry_hard_invalid_limit": 0,
+    "geometry_min_per_vehicle": 0.99
+  }
+}

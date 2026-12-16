@@ -1,0 +1,254 @@
+{
+  "xodr_sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+  "checkpoint_sha256": "dacaf65f7b09ec3d46e51381d75fe7c115a5b6714924a41ef2e10d1bbee44cbf",
+  "profile_sha256": "43cc06ef8dd6ac0142d27d8be3048139783a6cefec044c2798aa0b77c34d1f70",
+  "excluded": [
+    "1095:0:-1>1148:0:-1"
+  ],
+  "selection_seed": 26401,
+  "criteria": {
+    "seconds": 60,
+    "step_s": 0.05,
+    "minimum_distance_m": 300,
+    "minimum_spawn_distance_m": 60,
+    "stall_seconds_below_0_25_m_s": 10.0,
+    "near_distance_m": 20,
+    "maximum_regular": 6,
+    "maximum_repeats": 2
+  },
+  "scenarios": [
+    {
+      "seeds": [
+        61,
+        202644
+      ],
+      "reference_initial_distance_m": 68.2570403354629,
+      "reference_min_distance_m": 40.967453687963996,
+      "reference_closest_elapsed_s": 18.2,
+      "reference_shared_roads": [
+        1030,
+        1032,
+        1033,
+        1161,
+        1176
+      ],
+      "type": "A",
+      "id": "A1"
+    },
+    {
+      "seeds": [
+        202642,
+        202644
+      ],
+      "reference_initial_distance_m": 162.32761995270502,
+      "reference_min_distance_m": 27.856368063737783,
+      "reference_closest_elapsed_s": 12.55,
+      "reference_shared_roads": [
+        1028,
+        1030,
+        1031,
+        1156,
+        1158,
+        1166
+      ],
+      "type": "A",
+      "id": "A2"
+    },
+    {
+      "seeds": [
+        61,
+        202642
+      ],
+      "reference_initial_distance_m": 222.5806505238654,
+      "reference_min_distance_m": 21.668897511761735,
+      "reference_closest_elapsed_s": 19.6,
+      "reference_shared_roads": [
+        1030,
+        1059,
+        1060,
+        1160,
+        1163,
+        1165,
+        1326,
+        1330
+      ],
+      "type": "B",
+      "id": "B1"
+    },
+    {
+      "seeds": [
+        61,
+        202643
+      ],
+      "reference_initial_distance_m": 232.32706722905093,
+      "reference_min_distance_m": 3.2134432065288108,
+      "reference_closest_elapsed_s": 16.2,
+      "reference_shared_roads": [],
+      "type": "B",
+      "id": "B2"
+    },
+    {
+      "seeds": [
+        202643,
+        202644
+      ],
+      "reference_initial_distance_m": 164.65846587227662,
+      "reference_min_distance_m": 22.61737977483699,
+      "reference_closest_elapsed_s": 12.15,
+      "reference_shared_roads": [
+        1156
+      ],
+      "type": "B",
+      "id": "B3"
+    },
+    {
+      "seeds": [
+        202642,
+        202643
+      ],
+      "reference_initial_distance_m": 117.7281129425498,
+      "reference_min_distance_m": 19.387351615491077,
+      "reference_closest_elapsed_s": 12.3,
+      "reference_shared_roads": [
+        1029,
+        1156
+      ],
+      "type": "B",
+      "id": "B4"
+    }
+  ],
+  "references": {
+    "61": {
+      "start": [
+        1098,
+        -1,
+        4.347938955
+      ],
+      "lane": "1098:0:-1",
+      "path": "reference/wp263c_RrgRKx/A_without_shoulders/wp26_validation_8bojd8w8/iteration_004",
+      "roads": [
+        1030,
+        1032,
+        1033,
+        1059,
+        1060,
+        1090,
+        1098,
+        1160,
+        1161,
+        1163,
+        1165,
+        1176,
+        1326,
+        1330,
+        1331,
+        1332,
+        1335,
+        1384,
+        1487,
+        1491
+      ]
+    },
+    "202642": {
+      "start": [
+        959,
+        -1,
+        10.0
+      ],
+      "lane": "959:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202642/wp26_validation_ygkn72r_/iteration_000",
+      "roads": [
+        943,
+        959,
+        1028,
+        1029,
+        1030,
+        1031,
+        1059,
+        1060,
+        1156,
+        1158,
+        1159,
+        1160,
+        1163,
+        1164,
+        1165,
+        1166,
+        1326,
+        1330
+      ]
+    },
+    "202643": {
+      "start": [
+        987,
+        -1,
+        10.0
+      ],
+      "lane": "987:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202643/wp26_validation_wd3ys3n7/iteration_000",
+      "roads": [
+        940,
+        941,
+        942,
+        985,
+        986,
+        987,
+        1029,
+        1052,
+        1053,
+        1054,
+        1085,
+        1086,
+        1087,
+        1156,
+        1157,
+        1162,
+        1182,
+        1245,
+        1336,
+        1369,
+        1370,
+        1373,
+        1376,
+        1392,
+        1396,
+        1400,
+        1477,
+        1482,
+        1569,
+        1573,
+        1582
+      ]
+    },
+    "202644": {
+      "start": [
+        1032,
+        -1,
+        4.599717805
+      ],
+      "lane": "1032:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202644/wp26_validation_k_jt8a11/iteration_000",
+      "roads": [
+        1028,
+        1030,
+        1031,
+        1032,
+        1033,
+        1091,
+        1092,
+        1093,
+        1094,
+        1155,
+        1156,
+        1158,
+        1161,
+        1166,
+        1176,
+        1556,
+        1568,
+        1572,
+        1576
+      ]
+    }
+  }
+}

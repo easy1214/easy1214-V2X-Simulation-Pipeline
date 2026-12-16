@@ -1,0 +1,33 @@
+# Lokale Laufprodukte und externe Installationen
+/results/
+/logs/
+/carla/
+/tools/
+/omnetpp*/
+/inet/
+/carlanet/
+/sionna/.venv/
+
+# Interpreter- und IDE-Dateien
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.bak
+
+# Zugangsdaten und lokale Agenten-Konfiguration
+.env
+.env.*
+*.pem
+*.key
+.aws/
+.agents/
+.codex/

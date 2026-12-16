@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "validation_budget": {
+    "max_trials": 12,
+    "max_repeats": 4,
+    "trial_seconds": 60
+  },
+  "outputs": {
+    "visualization": {
+      "enabled": true,
+      "thresholds_db": [
+        85,
+        100
+      ]
+    },
+    "video": {
+      "enabled": false,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 20,
+      "mode": "offline_map"
+    },
+    "radio_map": {
+      "enabled": false,
+      "cell_m": 5.0,
+      "receiver_height_m": 1.7
+    }
+  },
+  "resources": {
+    "startup_timeout_s": 175,
+    "frame_timeout_s": 14,
+    "wall_limit_s": 1200,
+    "minimum_available_ram_gib": 8,
+    "max_owned_rss_gib": 12,
+    "max_carla_servers": 1
+  },
+  "mode": "simulate",
+  "map": {
+    "osm_input": "reference/run_20260617_235248/map.osm",
+    "identity": {
+      "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+      "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+      "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+    }
+  },
+  "vehicle_count": 8,
+  "mobility": {
+    "configuration_id": "E1",
+    "profile_sha256": "43cc06ef8dd6ac0142d27d8be3048139783a6cefec044c2798aa0b77c34d1f70",
+    "navigation_mode": "validated_random_windows",
+    "navigation_sha256": "f1a876a4062232fd99f0b8d07df2ce70bacd1b10d55938953865dd93c1fe5f27",
+    "vehicles": [
+      {
+        "id": "v1",
+        "model": "vehicle.tesla.model3",
+        "seed": 61,
+        "start": [
+          1098,
+          -1,
+          4.347938955
+        ]
+      },
+      {
+        "id": "v2",
+        "model": "vehicle.tesla.model3",
+        "seed": 202641,
+        "start": [
+          960,
+          -1,
+          10.0
+        ]
+      },
+      {
+        "id": "v3",
+        "model": "vehicle.tesla.model3",
+        "seed": 202642,
+        "start": [
+          959,
+          -1,
+          10.0
+        ]
+      },
+      {
+        "id": "v4",
+        "model": "vehicle.tesla.model3",
+        "seed": 202644,
+        "start": [
+          1032,
+          -1,
+          4.599717805
+        ]
+      },
+      {
+        "id": "v5",
+        "model": "vehicle.tesla.model3",
+        "seed": 833453815,
+        "start": [
+          960,
+          -1,
+          77.77655418505348
+        ]
+      },
+      {
+        "id": "v6",
+        "model": "vehicle.tesla.model3",
+        "seed": 813040886,
+        "start": [
+          960,
+          -1,
+          143.0328632679198
+        ]
+      },
+      {
+        "id": "v7",
+        "model": "vehicle.tesla.model3",
+        "seed": 733382869,
+        "start": [
+          960,
+          -1,
+          208.31478455858104
+        ]
+      },
+      {
+        "id": "v8",
+        "model": "vehicle.tesla.model3",
+        "seed": 299729163,
+        "start": [
+          960,
+          -1,
+          276.67129989344613
+        ]
+      }
+    ],
+    "seconds": 60.0,
+    "rate_hz": 20.0,
+    "tm_seed": 26403,
+    "recording_sha256": "1229205cf6f749e956a19e73e72f319d3618b920839d3bf996ad487d0ae1beed"
+  },
+  "radio": {
+    "kind": "v2i",
+    "frequency_hz": 5900000000.0,
+    "rate_hz": 5,
+    "links": [
+      [
+        "v1",
+        "rsu1"
+      ],
+      [
+        "v2",
+        "rsu1"
+      ],
+      [
+        "v3",
+        "rsu1"
+      ],
+      [
+        "v4",
+        "rsu1"
+      ],
+      [
+        "v5",
+        "rsu1"
+      ],
+      [
+        "v6",
+        "rsu1"
+      ],
+      [
+        "v7",
+        "rsu1"
+      ],
+      [
+        "v8",
+        "rsu1"
+      ]
+    ],
+    "fspl_model": "free_space_3d",
+    "rsu": {
+      "id": "rsu1",
+      "artifact_sha256": "f2e09a0d9e5dcae5168e0a1e824fdbd1ae3930b9268bbeba5865d661d4eb3d0a",
+      "height_m": 6.0,
+      "strategy": "experimental_sampled_roadside"
+    },
+    "antenna": {
+      "pattern": "iso",
+      "polarization": "V",
+      "orientation_rad": [
+        0,
+        0,
+        -1.5707963267948966
+      ]
+    },
+    "vehicle_antennas_m": {
+      "v3": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v5": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v1": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v7": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v4": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v2": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v8": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ],
+      "v6": [
+        0.029198097065091133,
+        2.640366437844932e-05,
+        1.5796905517578126
+      ]
+    },
+    "solver": {
+      "seed": 42,
+      "max_depth": 2,
+      "max_num_paths_per_src": 256,
+      "samples_per_src": 4096,
+      "synthetic_array": true,
+      "los": true,
+      "specular_reflection": true,
+      "diffuse_reflection": false,
+      "refraction": false,
+      "diffraction": false,
+      "edge_diffraction": false
+    }
+  },
+  "replay": {
+    "catalog": {
+      "path": "configs/eligibility/june.json",
+      "sha256": "e3688ce0efc7ec65288310b618702f4c4222f6959600b6b5c5f4f0b9d5904a01"
+    },
+    "qualification": "historical_reference",
+    "comparison_tolerances": {
+      "time_s": 0.0001,
+      "position_m": 1e-06,
+      "distance_m": 1e-06,
+      "fspl_db": 1e-05,
+      "pathloss_db": 0.02,
+      "delay_ns": 0.1
+    },
+    "station_position_m": [
+      72.93561707487291,
+      6.300000011920929,
+      -152.15464791086185
+    ]
+  },
+  "simulation": {
+    "plan": {
+      "path": "reference/wp264c_june/plan.json",
+      "sha256": "88e32d17980b2468a12e380185cf7de5213ae08c015ca36225a882d395082894"
+    },
+    "checkpoint": {
+      "path": "reference/wp263c_RrgRKx/A_without_shoulders/wp26_validation_8bojd8w8/validation.json",
+      "sha256": "dacaf65f7b09ec3d46e51381d75fe7c115a5b6714924a41ef2e10d1bbee44cbf"
+    },
+    "recovery": false,
+    "step_s": 0.05,
+    "minimum_distance_m": 300,
+    "desired_speed_kmh": 30,
+    "require_directed_navigation": false,
+    "mobility_tolerances": {
+      "seconds": 0.0001,
+      "position_m": 0.001,
+      "orientation_deg": 0.01,
+      "speed_m_s": 0.01,
+      "control": 1e-05,
+      "distance_m": 0.01
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "identities": {
+    "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+    "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "source_frame": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "translation": [
+      598260.27,
+      5964914.99,
+      -0.0
+    ],
+    "scale": 1
+  },
+  "export_frame": {
+    "basis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ],
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": 1
+  },
+  "proj_pipeline": [
+    "+proj=pipeline",
+    "+step",
+    "+inv",
+    "+proj=utm",
+    "+zone=32",
+    "+ellps=WGS84",
+    "+datum=WGS84",
+    "+units=m",
+    "+no_defs",
+    "+step",
+    "+proj=tmerc",
+    "+lat_0=53.8275055",
+    "+lon_0=10.5040455",
+    "+R=6378137.0",
+    "+k=1"
+  ],
+  "source_projection": [
+    "+proj=utm",
+    "+zone=32",
+    "+ellps=WGS84",
+    "+datum=WGS84",
+    "+units=m",
+    "+no_defs"
+  ],
+  "blosm_projection": {
+    "type": "TransverseMercator",
+    "lat": 53.8275055,
+    "lon": 10.5040455,
+    "k": 1.0,
+    "radius": 6378137.0
+  },
+  "height_reference": "shared model ground zero, no geodetic vertical datum",
+  "scope": "experimental, not integrated in the production pipeline",
+  "scene_identity": {
+    "xml": {
+      "path": "sionna_scene/osm_sionna_scene.xml",
+      "sha256": "3b562c234a70fb92dbf3e9a3ab44941483ea1c1c19b0f208c35c9a0e2daf44d0"
+    },
+    "referenced_files": [
+      {
+        "path": "sionna_scene/meshes/map_osm_buildings-roof.ply",
+        "sha256": "4ddadee59658894129f5e7044ac76ef35efcba5a4f7dde0d3f8215c422cfb53b"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_buildings-wall.ply",
+        "sha256": "2a2129ce77e0a70c830bcfe744e0071a39a54a53b236d7c484ceb8cceef4c639"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_forest.ply",
+        "sha256": "b19c9137396ffdb349f06dc369a32a69f6f1d2541059d68a97b6be361095be8a"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_paths_footway.ply",
+        "sha256": "6b243c70fdddadb29328a267294c8e75f4d59bdf4640d87dfb968b8afb6a1495"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_primary.ply",
+        "sha256": "542555f690d3f7c42314c01532a0909fda266f002ed9fa89e7003199c561e2a2"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_residential.ply",
+        "sha256": "9f4a6de55fcde635f2c1c4de5ebbe4e34f1d964a3db504a997f05dddfd069037"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_secondary.ply",
+        "sha256": "3541cb0a3b94515a5cb857b219de7fcdb106cb497f0322ab9f41c8bbf4c5f830"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_service.ply",
+        "sha256": "441600126912ec24f35bbdcd3ed92f968f51f7e1a975357f8b6f7283d3ada16b"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_tertiary.ply",
+        "sha256": "8be1f45221dc23e81602c4b2ecc147ec38e590d490af6acb523e29e3743b4729"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_roads_unclassified.ply",
+        "sha256": "84aae6d16b5fd039832682a731827a59040a39327d000ff667092a10a18a3fca"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_vegetation.ply",
+        "sha256": "7fe9df3ace6c5322880a5b71846f040d71d45e05346d4f9e4fd39a1416fdd6d6"
+      },
+      {
+        "path": "sionna_scene/meshes/map_osm_water.ply",
+        "sha256": "37f6e6786e26a25a2db12984b1049161f2fec6126a4d7ef85535135481707cb3"
+      }
+    ],
+    "sha256": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "virtual_antenna_local_m": [
+    0.029198097065091133,
+    2.640366437844932e-05,
+    1.5796905517578126
+  ],
+  "road_placement_sionna_m": [
+    0.0,
+    0.30000001192092896,
+    0.0
+  ],
+  "road_placement_source": "Blosm wayZ layer; verified against road mesh hits",
+  "em_polarization": {
+    "pattern": "iso",
+    "polarization": "V",
+    "orientation_rad": [
+      0,
+      0,
+      -1.5707963267948966
+    ]
+  }
+}

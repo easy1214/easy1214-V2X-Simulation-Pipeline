@@ -1,0 +1,75 @@
+{
+  "sources": {
+    "archive": {
+      "path": "reference/wp7_1hup108t/config.json",
+      "sha256": "103a015f81dc2df7c0cf83d70e9e0bc31bb0187941b86a9dcea4092bef56b735"
+    },
+    "wp7": {
+      "path": "reference/wp7_1hup108t/final/run.json",
+      "sha256": "38a155424a850716dd4e4cb39fc3e8b473956a643a3927a96aec518992d3d863"
+    },
+    "wp7_channels": {
+      "path": "reference/wp7_1hup108t/final/channel.csv",
+      "sha256": "5af152d158e8b33dc256c87b389c3124b0fa7211faf7f1517e95bdb75fa74aba"
+    },
+    "wp7_geometry": {
+      "path": "reference/wp7_1hup108t/final/geometry.csv",
+      "sha256": "535e34065d3e1f5133252d5701aae9286d35ad25ffddbebede6f245abde4839c"
+    }
+  },
+  "bounds": [
+    -330,
+    395,
+    -455,
+    830
+  ],
+  "patch": [
+    10.0,
+    210.0,
+    60.0,
+    260.0
+  ],
+  "wall_budget_s": 240,
+  "gpu_budget_mib": 8000,
+  "free_tolerance": {
+    "point_db": 0.02,
+    "cell_db": {
+      "free_5m": 0.8,
+      "free_5m_repeat": 0.8,
+      "free_2m": 1.4,
+      "free_5m_alt_lattice": 0.8
+    }
+  },
+  "probe_samples": 1048576,
+  "full_samples": 4194304,
+  "full_seeds": [
+    42,
+    73,
+    109,
+    137,
+    173,
+    211,
+    247,
+    281
+  ],
+  "radio": {
+    "max_depth": 2,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false,
+    "rr_depth": -1
+  },
+  "full_ray_counts": [
+    3900001,
+    3984827,
+    4042967,
+    4110059,
+    4194304,
+    4250879,
+    4300039,
+    4380019
+  ]
+}

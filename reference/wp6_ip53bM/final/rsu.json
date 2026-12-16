@@ -1,0 +1,65 @@
+{
+  "id": "0660-v1-0",
+  "index": 660,
+  "vehicle_id": "v1",
+  "road_id": 1330,
+  "side": "left",
+  "ground": [
+    72.93561707487291,
+    0.30000001192092896,
+    -152.15464791086185
+  ],
+  "road_anchor": [
+    77.5474624633789,
+    0.30000001192092896,
+    -148.3165740966797
+  ],
+  "height_m": 6.0,
+  "antenna": [
+    72.93561707487291,
+    6.300000011920929,
+    -152.15464791086185
+  ],
+  "center_distance_m": 53.77215650221447,
+  "building_clearance_m": 50.242082860343345,
+  "status": "ok",
+  "ground_carla_road_equivalent": [
+    802.7483021586668,
+    -617.6950062252581,
+    0.0
+  ],
+  "antenna_carla_road_equivalent": [
+    802.7483021586668,
+    -617.6950062252581,
+    6.0
+  ],
+  "road_anchor_carla_road_equivalent": [
+    807.4492075162707,
+    -613.9573929533362,
+    0.0
+  ],
+  "strategy": "experimental_sampled_roadside",
+  "center_local_xy_m": [
+    34.07293701171875,
+    189.31829833984375
+  ],
+  "sampled_bounds_local_xy_m": [
+    [
+      -325.2462463378906,
+      -451.171142578125
+    ],
+    [
+      393.3921203613281,
+      829.8077392578125
+    ]
+  ],
+  "road_surface_y_m": 0.30000001192092896,
+  "ground_support": "virtual at adjacent exported road height",
+  "identities": {
+    "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+    "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "candidates_count": 466,
+  "accepted_count": 466
+}

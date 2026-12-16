@@ -1,0 +1,121 @@
+{
+  "stage": "completed",
+  "file_hashes": {
+    "frames": {
+      "path": "reference/wp264a_aR3jy6/pilot/A1/wp26_validation_5ojozw57/trial/frames.jsonl",
+      "sha256": "6a044570c1f4af720ce5ce6dd049af4f8f56822011571410bf47d5964ccfebef"
+    },
+    "report": {
+      "path": "reference/wp264a_aR3jy6/pilot/A1/wp26_validation_5ojozw57/validation.json",
+      "sha256": "e4cd47189d9b33af4e62603246941dae220913bd1f9ce9ff67d107cd5aecdc28"
+    },
+    "osm": {
+      "path": "reference/run_20260617_235248/map.osm",
+      "sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557"
+    },
+    "xodr": {
+      "path": "reference/run_20260617_235248/map.xodr",
+      "sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09"
+    },
+    "scene": {
+      "path": "reference/wp4_HogHJD/run/sionna_scene/osm_sionna_scene.xml",
+      "sha256": "3b562c234a70fb92dbf3e9a3ab44941483ea1c1c19b0f208c35c9a0e2daf44d0"
+    },
+    "transform": {
+      "path": "reference/wp4_HogHJD/placement/transform_candidate.json",
+      "sha256": "07f56a7945b614b89022b3a94566e4d9ecdbdb173445da1c571dd0e795dd2c5b"
+    },
+    "wp4_validation": {
+      "path": "reference/wp4_HogHJD/placement/validation.json",
+      "sha256": "5fbf38aaf6031f3e6419563b80203cf6e0ca5261e17a069ddab0cbdb79ded3b1"
+    },
+    "antenna_measurement": {
+      "path": "reference/wp4_HogHJD/carla_static.json",
+      "sha256": "a339b255f146e489f2c534538ba742f810f11befce83a3240e33a0887ff96644"
+    }
+  },
+  "identities": {
+    "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+    "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "frequency_hz": 5900000000.0,
+  "backend": "cuda_ad_mono_polarized",
+  "antenna": {
+    "pattern": "iso",
+    "polarization": "V",
+    "orientation_rad": [
+      0,
+      0,
+      -1.5707963267948966
+    ]
+  },
+  "limits": {
+    "road_reference_height_error_m": 0.1,
+    "actor_clearance_m": [
+      -0.1,
+      0.45
+    ],
+    "antenna_clearance_m": [
+      1.35,
+      2.1
+    ],
+    "max_unvalidated_fraction": 0.2,
+    "max_inconsistent_fraction": 0.05
+  },
+  "rate_hz": 5,
+  "frame_step_s": 0.05,
+  "wall_budget_s": 60,
+  "geometry_counts": {
+    "ok": 2400
+  },
+  "geometry_by_vehicle": {
+    "v1": {
+      "ok": 1200
+    },
+    "v2": {
+      "ok": 1200
+    }
+  },
+  "valid_frames": 1200,
+  "scene_initialization_s": 0.003307431998109678,
+  "scene_frequency_readback_hz": 5900000256.0,
+  "performance_calls": 16,
+  "selected_count": 300,
+  "sensitivity_pass": true,
+  "repeat_pass": true,
+  "repeat_count": 4,
+  "solver_baseline": {
+    "seed": 42,
+    "max_depth": 2,
+    "max_num_paths_per_src": 256,
+    "samples_per_src": 4096,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false
+  },
+  "solver_final": {
+    "seed": 42,
+    "max_depth": 2,
+    "max_num_paths_per_src": 256,
+    "samples_per_src": 4096,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false
+  },
+  "estimated_rt_s": 9.560681249422487,
+  "channel_counts": {
+    "ok": 252,
+    "no_paths": 48
+  },
+  "full_wall_s": 5.514132201999018,
+  "process_peak_rss_kib": 685420
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "osm": {
+    "input_argument": "reference/run_20260617_235248/map.osm",
+    "source_path": "reference/run_20260617_235248/map.osm",
+    "archive": {
+      "path": "map.osm",
+      "sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557"
+    }
+  },
+  "map_generation": {
+    "status": "prepared",
+    "stage": "opendrive_ready",
+    "roads": 648,
+    "junctions": 87
+  },
+  "shoulders": {
+    "enabled": false,
+    "status": "disabled"
+  },
+  "sionna_scene": {
+    "status": "skipped"
+  },
+  "carla_load": {
+    "status": "not_attempted",
+    "parameters": {
+      "vertex_distance": 2.0,
+      "max_road_length": 50.0,
+      "wall_height": 0.0,
+      "additional_width": 0.6,
+      "smooth_junctions": true,
+      "enable_mesh_visibility": true
+    },
+    "selected": {
+      "path": "map.xodr",
+      "sha256": "ccc9ffc807c9215558d90aef96734efe5e9ac833a6ff931a959ca78e38851964"
+    }
+  },
+  "opendrive": {
+    "path": "map.xodr",
+    "sha256": "ccc9ffc807c9215558d90aef96734efe5e9ac833a6ff931a959ca78e38851964"
+  }
+}

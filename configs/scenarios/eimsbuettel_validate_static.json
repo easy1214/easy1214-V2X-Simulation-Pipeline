@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "validation_budget": {
+    "max_trials": 0,
+    "max_repeats": 0,
+    "trial_seconds": 60
+  },
+  "outputs": {
+    "visualization": {
+      "enabled": false,
+      "thresholds_db": [
+        85,
+        100
+      ]
+    },
+    "video": {
+      "enabled": false,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 20
+    },
+    "radio_map": {
+      "enabled": false,
+      "cell_m": 5.0,
+      "receiver_height_m": 1.7
+    }
+  },
+  "resources": {
+    "startup_timeout_s": 175,
+    "frame_timeout_s": 14,
+    "wall_limit_s": 1200,
+    "minimum_available_ram_gib": 8,
+    "max_owned_rss_gib": 12,
+    "max_carla_servers": 1
+  },
+  "mode": "validate",
+  "map": {
+    "osm_input": "maps/eimsbuettel_lutterothstrasse.osm",
+    "identity": null
+  },
+  "vehicle_count": 4,
+  "mobility": null,
+  "radio": null,
+  "validation": {
+    "profile": "static",
+    "shoulders": false,
+    "source_sha256": "a176caa5d9c8017ace894b4869596fb3bac0d3a5d0ad3abf697d2af86959100e"
+  }
+}

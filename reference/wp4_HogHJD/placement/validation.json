@@ -1,0 +1,107 @@
+{
+  "landmark_error": {
+    "count": 87,
+    "mean_m": 0.0040893482474009014,
+    "rmse_m": 0.004494399801371925,
+    "max_m": 0.00850265340980503
+  },
+  "rigid_holdout_error": {
+    "count": 58,
+    "mean_m": 0.19534121724339196,
+    "rmse_m": 0.27755268300935704,
+    "max_m": 0.8335004821785271
+  },
+  "noncollinear": true,
+  "road_hit_landmarks": 71,
+  "full_hit_landmarks": 83,
+  "road_heights_m": [
+    0.3
+  ],
+  "native_waypoint_error_m": 2.8451088828001523e-05,
+  "native_waypoint_count": 1,
+  "offline_waypoint_count": 237,
+  "offline_waypoint_max_m": 0.00012786798523699836,
+  "mobility_poses": 24,
+  "mobility_road_hits": 24,
+  "scene_bounds": "BoundingBox3f[\n  min = [-730.22, 0, -829.808],\n  max = [510.037, 17.4132, 466.237]\n]",
+  "offset": [
+    0.029198097065091133,
+    2.640366437844932e-05,
+    1.5796905517578126
+  ],
+  "road_layer_shift_sionna_m": [
+    0.0,
+    0.30000001192092896,
+    0.0
+  ],
+  "road_height_residual": {
+    "count": 71,
+    "mean_m": 1.2592530586350132e-09,
+    "rmse_m": 6.126064448006734e-09,
+    "max_m": 2.9802322387695312e-08
+  },
+  "max_road_height_mismatch_without_placement_m": 0.30000004172325134,
+  "sampled_pose_road_height_residual": {
+    "count": 24,
+    "mean_m": 3.725290298461914e-09,
+    "rmse_m": 1.0536712127723509e-08,
+    "max_m": 2.9802322387695312e-08
+  },
+  "orientation_example": [
+    [
+      0.8879856353192574,
+      0.4517711618341526,
+      -0.08593211740481349
+    ],
+    [
+      0.13937080085815884,
+      -0.08630392340116125,
+      0.9864722057279273
+    ],
+    [
+      0.43824341562060026,
+      -0.8879495763502488,
+      -0.13960035288137146
+    ]
+  ],
+  "los": {
+    "tx_antenna_carla": [
+      699.8858852842642,
+      -400.2050956260351,
+      1.5624302815537325
+    ],
+    "rx_antenna_carla": [
+      719.7949043739649,
+      -379.88588528426413,
+      1.5624302815537325
+    ],
+    "tx": [
+      -34.307864358998,
+      1.862430293474929,
+      63.201148670476
+    ],
+    "rx": [
+      -14.870974099799,
+      1.862430293474929,
+      83.946784512682
+    ],
+    "carla_antenna_distance_m": 28.447132544901553,
+    "scene_distance_m": 28.428403216599545,
+    "sionna_delay_ns": 94.82694451889984,
+    "expected_delay_ns": 94.82694596873262,
+    "delay_error_ns": -1.449832780053839e-06,
+    "pathloss_db": 76.93987469997049,
+    "fspl_error_db": 1.911931320819349e-06,
+    "pass_check": true,
+    "solver_seconds": 0.1499559980002232
+  },
+  "projection_version": "Rel. 9.7.1, December 1st, 2025",
+  "elapsed_s": 0.6235823130009521,
+  "peak_rss_kib": 620372,
+  "checks": {
+    "projected_landmarks": true,
+    "native_line_to_carla": true,
+    "road_surface_placement": true,
+    "controlled_los": true
+  }
+}

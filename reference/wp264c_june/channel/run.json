@@ -1,0 +1,1386 @@
+{
+  "stage": "completed",
+  "schema_version": 3,
+  "models": {
+    "fspl_db": "FSPL",
+    "pathloss_db": "Sionna RT"
+  },
+  "software": {
+    "sionna-rt": "1.2.2",
+    "mitsuba": "3.8.0",
+    "drjit": "1.3.1"
+  },
+  "backend": "cuda_ad_mono_polarized",
+  "artifacts": {
+    "frames": {
+      "path": "reference/wp264c_june/E1/wp26_validation_mdd_ntxh/trial/frames.jsonl",
+      "sha256": "1229205cf6f749e956a19e73e72f319d3618b920839d3bf996ad487d0ae1beed"
+    },
+    "report": {
+      "path": "reference/wp264c_june/E1/wp26_validation_mdd_ntxh/validation.json",
+      "sha256": "797f645e204563cda787c769429b948405a6ad7447c2c6336f5621a029c155a3"
+    },
+    "osm": {
+      "path": "reference/run_20260617_235248/map.osm",
+      "sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557"
+    },
+    "xodr": {
+      "path": "reference/run_20260617_235248/map.xodr",
+      "sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09"
+    },
+    "scene": {
+      "path": "reference/wp4_HogHJD/run/sionna_scene/osm_sionna_scene.xml",
+      "sha256": "3b562c234a70fb92dbf3e9a3ab44941483ea1c1c19b0f208c35c9a0e2daf44d0"
+    },
+    "transform": {
+      "path": "reference/wp4_HogHJD/placement/transform_candidate.json",
+      "sha256": "07f56a7945b614b89022b3a94566e4d9ecdbdb173445da1c571dd0e795dd2c5b"
+    },
+    "wp4_validation": {
+      "path": "reference/wp4_HogHJD/placement/validation.json",
+      "sha256": "5fbf38aaf6031f3e6419563b80203cf6e0ca5261e17a069ddab0cbdb79ded3b1"
+    },
+    "antenna_measurement": {
+      "path": "reference/wp4_HogHJD/carla_static.json",
+      "sha256": "a339b255f146e489f2c534538ba742f810f11befce83a3240e33a0887ff96644"
+    },
+    "wp6_rsu": {
+      "path": "reference/wp6_ip53bM/final/rsu.json",
+      "sha256": "f2e09a0d9e5dcae5168e0a1e824fdbd1ae3930b9268bbeba5865d661d4eb3d0a"
+    },
+    "wp6_run": {
+      "path": "reference/wp6_ip53bM/final/run.json",
+      "sha256": "a00c0c3f24e9aa3ab38657a45abdb61d43578f0fe569b7a6006d5149a940f01b"
+    },
+    "wp6_channels": {
+      "path": "reference/wp6_ip53bM/final/channel.csv",
+      "sha256": "ae2dd9ebb2f62ede82fa1f7403f7e4701b14bd04510113fd14de32359327cb71"
+    },
+    "wp6_geometry": {
+      "path": "reference/wp6_ip53bM/final/geometry.csv",
+      "sha256": "535e34065d3e1f5133252d5701aae9286d35ad25ffddbebede6f245abde4839c"
+    },
+    "mobility_plan": {
+      "path": "reference/wp264c_june/plan.json",
+      "sha256": "88e32d17980b2468a12e380185cf7de5213ae08c015ca36225a882d395082894"
+    },
+    "checkpoint": {
+      "path": "reference/wp263c_RrgRKx/A_without_shoulders/wp26_validation_8bojd8w8/validation.json",
+      "sha256": "dacaf65f7b09ec3d46e51381d75fe7c115a5b6714924a41ef2e10d1bbee44cbf"
+    }
+  },
+  "identities": {
+    "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+    "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "stations": {
+    "rsu1": {
+      "id": "0660-v1-0",
+      "index": 660,
+      "vehicle_id": "v1",
+      "road_id": 1330,
+      "side": "left",
+      "ground": [
+        72.93561707487291,
+        0.30000001192092896,
+        -152.15464791086185
+      ],
+      "road_anchor": [
+        77.5474624633789,
+        0.30000001192092896,
+        -148.3165740966797
+      ],
+      "height_m": 6.0,
+      "antenna": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "center_distance_m": 53.77215650221447,
+      "building_clearance_m": 50.242082860343345,
+      "status": "ok",
+      "ground_carla_road_equivalent": [
+        802.7483021586668,
+        -617.6950062252581,
+        0.0
+      ],
+      "antenna_carla_road_equivalent": [
+        802.7483021586668,
+        -617.6950062252581,
+        6.0
+      ],
+      "road_anchor_carla_road_equivalent": [
+        807.4492075162707,
+        -613.9573929533362,
+        0.0
+      ],
+      "strategy": "experimental_sampled_roadside",
+      "center_local_xy_m": [
+        34.07293701171875,
+        189.31829833984375
+      ],
+      "sampled_bounds_local_xy_m": [
+        [
+          -325.2462463378906,
+          -451.171142578125
+        ],
+        [
+          393.3921203613281,
+          829.8077392578125
+        ]
+      ],
+      "road_surface_y_m": 0.30000001192092896,
+      "ground_support": "virtual at adjacent exported road height",
+      "identities": {
+        "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+        "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+        "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+      },
+      "candidates_count": 466,
+      "accepted_count": 466
+    }
+  },
+  "antenna": {
+    "pattern": "iso",
+    "polarization": "V",
+    "orientation_rad": [
+      0,
+      0,
+      -1.5707963267948966
+    ]
+  },
+  "frequency_hz": 5900000000.0,
+  "solver": {
+    "seed": 42,
+    "max_depth": 2,
+    "max_num_paths_per_src": 256,
+    "samples_per_src": 4096,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false
+  },
+  "geometry_counts": {
+    "ok": 9599,
+    "missing_road_mesh": 1
+  },
+  "rate_hz": 5,
+  "selected": 300,
+  "links": [
+    "v1->rsu1",
+    "v2->rsu1",
+    "v3->rsu1",
+    "v4->rsu1",
+    "v5->rsu1",
+    "v6->rsu1",
+    "v7->rsu1",
+    "v8->rsu1"
+  ],
+  "wall_budget_s": 60,
+  "comparison": {
+    "db": 0.25,
+    "ns": 0.5,
+    "repeat_db": 1e-05,
+    "repeat_ns": 0.0001
+  },
+  "benchmark_frames": [
+    20027,
+    20199,
+    20367,
+    20539,
+    20627,
+    20711,
+    20883,
+    21031
+  ],
+  "repeat_frames": [
+    20027,
+    20427,
+    20823,
+    21223
+  ],
+  "target_on_grid": true,
+  "synthetic_geometry_probe": true,
+  "geometry_by_vehicle": {
+    "v1": {
+      "ok": 1200
+    },
+    "v2": {
+      "ok": 1200
+    },
+    "v3": {
+      "ok": 1199,
+      "missing_road_mesh": 1
+    },
+    "v4": {
+      "ok": 1200
+    },
+    "v5": {
+      "ok": 1200
+    },
+    "v6": {
+      "ok": 1200
+    },
+    "v7": {
+      "ok": 1200
+    },
+    "v8": {
+      "ok": 1200
+    }
+  },
+  "los_control": {
+    "pass_all": true,
+    "runs": [
+      {
+        "work": {
+          "frame": 0,
+          "elapsed_s": 0,
+          "simulation_time_s": 0,
+          "world_id": 0,
+          "strategy": "batch",
+          "active_links": 16,
+          "solver_calls": 1,
+          "solver_wall_s": 0.2241372959997534,
+          "frame_wall_s": 0.267822754000008,
+          "calls": [
+            {
+              "requested_tx": [
+                "test_a",
+                "test_b",
+                "test_c",
+                "test_d",
+                "test_4",
+                "test_5",
+                "test_6",
+                "test_7"
+              ],
+              "requested_rx": [
+                "station",
+                "station_b"
+              ],
+              "wall_s": 0.2241372959997534,
+              "tx_ids": [
+                "test_a",
+                "test_b",
+                "test_c",
+                "test_d",
+                "test_4",
+                "test_5",
+                "test_6",
+                "test_7"
+              ],
+              "rx_ids": [
+                "station",
+                "station_b"
+              ],
+              "a_shape": [
+                2,
+                1,
+                8,
+                1,
+                1
+              ],
+              "tau_shape": [
+                2,
+                8,
+                1
+              ],
+              "valid_shape": [
+                2,
+                8,
+                1
+              ]
+            }
+          ]
+        },
+        "checks": [
+          {
+            "link_id": "test_a->station",
+            "distance_m": 10.933270325021695,
+            "paths": 1,
+            "fspl_error_db": 2.228509373480847e-06,
+            "delay_error_ns": -2.1183429410598364e-06
+          },
+          {
+            "link_id": "test_a->station_b",
+            "distance_m": 18.28158636442691,
+            "paths": 1,
+            "fspl_error_db": -4.6041141388286633e-07,
+            "delay_error_ns": -5.5146406552353255e-06
+          },
+          {
+            "link_id": "test_b->station",
+            "distance_m": 31.36138389803613,
+            "paths": 1,
+            "fspl_error_db": 2.464472402152751e-06,
+            "delay_error_ns": -1.364078158871962e-06
+          },
+          {
+            "link_id": "test_b->station_b",
+            "distance_m": 38.029151975819815,
+            "paths": 1,
+            "fspl_error_db": 2.5932604899026046e-06,
+            "delay_error_ns": -7.911005667438076e-06
+          },
+          {
+            "link_id": "test_c->station",
+            "distance_m": 80.1469675034558,
+            "paths": 1,
+            "fspl_error_db": 2.922807823324547e-06,
+            "delay_error_ns": -1.6038875969570654e-06
+          },
+          {
+            "link_id": "test_c->station_b",
+            "distance_m": 87.2365542648264,
+            "paths": 1,
+            "fspl_error_db": -1.6813170731211358e-06,
+            "delay_error_ns": -5.7844643492899195e-06
+          },
+          {
+            "link_id": "test_d->station",
+            "distance_m": 200.05133441194536,
+            "paths": 1,
+            "fspl_error_db": 1.855241478665448e-06,
+            "delay_error_ns": -3.4484200114093255e-05
+          },
+          {
+            "link_id": "test_d->station_b",
+            "distance_m": 207.10194687641157,
+            "paths": 1,
+            "fspl_error_db": 2.4371235554099258e-06,
+            "delay_error_ns": -6.881173135298013e-06
+          },
+          {
+            "link_id": "test_4->station",
+            "distance_m": 191.8216265179711,
+            "paths": 1,
+            "fspl_error_db": 1.575367306827502e-06,
+            "delay_error_ns": -1.923724516927905e-05
+          },
+          {
+            "link_id": "test_4->station_b",
+            "distance_m": 198.5603595887155,
+            "paths": 1,
+            "fspl_error_db": -3.252580995649623e-07,
+            "delay_error_ns": -7.905184997980541e-05
+          },
+          {
+            "link_id": "test_5->station",
+            "distance_m": 226.65731049317603,
+            "paths": 1,
+            "fspl_error_db": -1.9458370559277682e-07,
+            "delay_error_ns": -3.6459961393120466e-05
+          },
+          {
+            "link_id": "test_5->station_b",
+            "distance_m": 233.43139548912438,
+            "paths": 1,
+            "fspl_error_db": 2.4480925446823676e-06,
+            "delay_error_ns": -1.0666452794794168e-05
+          },
+          {
+            "link_id": "test_6->station",
+            "distance_m": 261.5406974067325,
+            "paths": 1,
+            "fspl_error_db": 2.8260252094014504e-06,
+            "delay_error_ns": 4.485885631311248e-05
+          },
+          {
+            "link_id": "test_6->station_b",
+            "distance_m": 268.3397406274367,
+            "paths": 1,
+            "fspl_error_db": 3.81670692206626e-06,
+            "delay_error_ns": 3.7740992752333113e-05
+          },
+          {
+            "link_id": "test_7->station",
+            "distance_m": 296.4549483479741,
+            "paths": 1,
+            "fspl_error_db": 2.6797550134460835e-06,
+            "delay_error_ns": -5.2235715315873676e-05
+          },
+          {
+            "link_id": "test_7->station_b",
+            "distance_m": 303.2725117777739,
+            "paths": 1,
+            "fspl_error_db": 3.3446231952893868e-06,
+            "delay_error_ns": 9.518243018646899e-06
+          }
+        ]
+      },
+      {
+        "work": {
+          "frame": 0,
+          "elapsed_s": 0,
+          "simulation_time_s": 0,
+          "world_id": 0,
+          "strategy": "batch",
+          "active_links": 16,
+          "solver_calls": 1,
+          "solver_wall_s": 0.054376028999286063,
+          "frame_wall_s": 0.055981198999688786,
+          "calls": [
+            {
+              "requested_tx": [
+                "test_7",
+                "test_6",
+                "test_5",
+                "test_4",
+                "test_d",
+                "test_c",
+                "test_b",
+                "test_a"
+              ],
+              "requested_rx": [
+                "station_b",
+                "station"
+              ],
+              "wall_s": 0.054376028999286063,
+              "tx_ids": [
+                "test_7",
+                "test_6",
+                "test_5",
+                "test_4",
+                "test_d",
+                "test_c",
+                "test_b",
+                "test_a"
+              ],
+              "rx_ids": [
+                "station_b",
+                "station"
+              ],
+              "a_shape": [
+                2,
+                1,
+                8,
+                1,
+                1
+              ],
+              "tau_shape": [
+                2,
+                8,
+                1
+              ],
+              "valid_shape": [
+                2,
+                8,
+                1
+              ]
+            }
+          ]
+        },
+        "checks": [
+          {
+            "link_id": "test_7->station_b",
+            "distance_m": 303.2725117777739,
+            "paths": 1,
+            "fspl_error_db": 3.3446231952893868e-06,
+            "delay_error_ns": 9.518243018646899e-06
+          },
+          {
+            "link_id": "test_7->station",
+            "distance_m": 296.4549483479741,
+            "paths": 1,
+            "fspl_error_db": 2.6797550134460835e-06,
+            "delay_error_ns": -5.2235715315873676e-05
+          },
+          {
+            "link_id": "test_6->station_b",
+            "distance_m": 268.3397406274367,
+            "paths": 1,
+            "fspl_error_db": 3.81670692206626e-06,
+            "delay_error_ns": 3.7740992752333113e-05
+          },
+          {
+            "link_id": "test_6->station",
+            "distance_m": 261.5406974067325,
+            "paths": 1,
+            "fspl_error_db": 2.8260252094014504e-06,
+            "delay_error_ns": 4.485885631311248e-05
+          },
+          {
+            "link_id": "test_5->station_b",
+            "distance_m": 233.43139548912438,
+            "paths": 1,
+            "fspl_error_db": 2.4480925446823676e-06,
+            "delay_error_ns": -1.0666452794794168e-05
+          },
+          {
+            "link_id": "test_5->station",
+            "distance_m": 226.65731049317603,
+            "paths": 1,
+            "fspl_error_db": -1.9458370559277682e-07,
+            "delay_error_ns": -3.6459961393120466e-05
+          },
+          {
+            "link_id": "test_4->station_b",
+            "distance_m": 198.5603595887155,
+            "paths": 1,
+            "fspl_error_db": -3.252580995649623e-07,
+            "delay_error_ns": -7.905184997980541e-05
+          },
+          {
+            "link_id": "test_4->station",
+            "distance_m": 191.8216265179711,
+            "paths": 1,
+            "fspl_error_db": 1.575367306827502e-06,
+            "delay_error_ns": -1.923724516927905e-05
+          },
+          {
+            "link_id": "test_d->station_b",
+            "distance_m": 207.10194687641157,
+            "paths": 1,
+            "fspl_error_db": 2.4371235554099258e-06,
+            "delay_error_ns": -6.881173135298013e-06
+          },
+          {
+            "link_id": "test_d->station",
+            "distance_m": 200.05133441194536,
+            "paths": 1,
+            "fspl_error_db": 1.855241478665448e-06,
+            "delay_error_ns": -3.4484200114093255e-05
+          },
+          {
+            "link_id": "test_c->station_b",
+            "distance_m": 87.2365542648264,
+            "paths": 1,
+            "fspl_error_db": -1.6813170731211358e-06,
+            "delay_error_ns": -5.7844643492899195e-06
+          },
+          {
+            "link_id": "test_c->station",
+            "distance_m": 80.1469675034558,
+            "paths": 1,
+            "fspl_error_db": 2.922807823324547e-06,
+            "delay_error_ns": -1.6038875969570654e-06
+          },
+          {
+            "link_id": "test_b->station_b",
+            "distance_m": 38.029151975819815,
+            "paths": 1,
+            "fspl_error_db": 2.5932604899026046e-06,
+            "delay_error_ns": -7.911005667438076e-06
+          },
+          {
+            "link_id": "test_b->station",
+            "distance_m": 31.36138389803613,
+            "paths": 1,
+            "fspl_error_db": 2.464472402152751e-06,
+            "delay_error_ns": -1.364078158871962e-06
+          },
+          {
+            "link_id": "test_a->station_b",
+            "distance_m": 18.28158636442691,
+            "paths": 1,
+            "fspl_error_db": -4.6041141388286633e-07,
+            "delay_error_ns": -5.5146406552353255e-06
+          },
+          {
+            "link_id": "test_a->station",
+            "distance_m": 10.933270325021695,
+            "paths": 1,
+            "fspl_error_db": 2.228509373480847e-06,
+            "delay_error_ns": -2.1183429410598364e-06
+          }
+        ]
+      }
+    ]
+  },
+  "scene_initialization_s": 0.0034340420006628847,
+  "scene_frequency_hz": 5900000256.0,
+  "performance": {
+    "batch": {
+      "frames": 8,
+      "links": 63,
+      "calls": 8,
+      "init_s": 2.9585999982373323e-05,
+      "total_s": 0.8204649030003566,
+      "solver_s": 0.6557957870008977,
+      "seconds_per_frame": 0.10255811287504457,
+      "seconds_per_link": 0.013023252428577088,
+      "median_frame_s": 0.09681262099957166,
+      "p95_frame_s": 0.13723795435007557,
+      "median_amortized_link_s": 0.012101577624946458,
+      "p95_amortized_link_s": 0.01765186037501394,
+      "resource_samples": [
+        {
+          "host_rss_kib": 687524,
+          "host_available_kib": 24444636,
+          "process_gpu_mib": 498
+        },
+        {
+          "host_rss_kib": 693136,
+          "host_available_kib": 24444492,
+          "process_gpu_mib": 498
+        },
+        {
+          "host_rss_kib": 693072,
+          "host_available_kib": 24440016,
+          "process_gpu_mib": 498
+        }
+      ]
+    },
+    "separate": {
+      "frames": 8,
+      "links": 63,
+      "calls": 63,
+      "init_s": 0.00031055799991008826,
+      "total_s": 1.0912370519999968,
+      "solver_s": 1.0694384509952215,
+      "seconds_per_frame": 0.1364046314999996,
+      "seconds_per_link": 0.017321223047618996,
+      "median_frame_s": 0.1347700179999265,
+      "p95_frame_s": 0.1633418937501119,
+      "median_amortized_link_s": 0.016846252249990812,
+      "p95_amortized_link_s": 0.02242297445001619,
+      "resource_samples": [
+        {
+          "host_rss_kib": 699728,
+          "host_available_kib": 24438436,
+          "process_gpu_mib": 498
+        },
+        {
+          "host_rss_kib": 703344,
+          "host_available_kib": 24430584,
+          "process_gpu_mib": 498
+        },
+        {
+          "host_rss_kib": 698816,
+          "host_available_kib": 24429932,
+          "process_gpu_mib": 498
+        }
+      ]
+    }
+  },
+  "warmups": {
+    "batch": {
+      "frame": 20027,
+      "elapsed_s": 0.0,
+      "simulation_time_s": 1.105344521412917,
+      "world_id": 11996754471017326248,
+      "strategy": "batch",
+      "active_links": 8,
+      "solver_calls": 1,
+      "solver_wall_s": 0.1374566300000879,
+      "frame_wall_s": 0.17594446499970218,
+      "calls": [
+        {
+          "requested_tx": [
+            "v1",
+            "v2",
+            "v3",
+            "v4",
+            "v5",
+            "v6",
+            "v7",
+            "v8"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.1374566300000879,
+          "tx_ids": [
+            "v1",
+            "v2",
+            "v3",
+            "v4",
+            "v5",
+            "v6",
+            "v7",
+            "v8"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            8,
+            1,
+            4
+          ],
+          "tau_shape": [
+            1,
+            8,
+            4
+          ],
+          "valid_shape": [
+            1,
+            8,
+            4
+          ]
+        }
+      ]
+    },
+    "separate": {
+      "frame": 20027,
+      "elapsed_s": 0.0,
+      "simulation_time_s": 1.105344521412917,
+      "world_id": 11996754471017326248,
+      "strategy": "separate",
+      "active_links": 8,
+      "solver_calls": 8,
+      "solver_wall_s": 0.1625925529997403,
+      "frame_wall_s": 0.16603919999943173,
+      "calls": [
+        {
+          "requested_tx": [
+            "v1"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.020287293000365025,
+          "tx_ids": [
+            "v1"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v2"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.03802752400042664,
+          "tx_ids": [
+            "v2"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v3"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.016972526999779802,
+          "tx_ids": [
+            "v3"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "tau_shape": [
+            1,
+            1,
+            4
+          ],
+          "valid_shape": [
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "requested_tx": [
+            "v4"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.013652980999722786,
+          "tx_ids": [
+            "v4"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v5"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.016802776000076847,
+          "tx_ids": [
+            "v5"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v6"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.016286197999761498,
+          "tx_ids": [
+            "v6"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "tau_shape": [
+            1,
+            1,
+            2
+          ],
+          "valid_shape": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "requested_tx": [
+            "v7"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.02450987799966242,
+          "tx_ids": [
+            "v7"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v8"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.016053375999945274,
+          "tx_ids": [
+            "v8"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "speedup_batch": 1.330022829751101,
+  "benchmark_mismatching_links": 0,
+  "geometry_probe": [
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v1",
+      "rx_id": "rsu1",
+      "link_id": "v1->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        62.581638484194,
+        1.881533832645929,
+        -129.407245029252
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 25.380544791077792,
+      "fspl_db": 75.95484225372942,
+      "pathloss_db": 75.45939467723198,
+      "delta_fspl_db": -0.4954475764974404,
+      "total_gain": 2.844857598110929e-08,
+      "num_paths": 5,
+      "earliest_delay_ns": 84.6603853688066,
+      "mean_delay_ns": 87.52769465968493,
+      "rms_delay_spread_ns": 42.69579268512331,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 4,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v2",
+      "rx_id": "rsu1",
+      "link_id": "v2->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        174.174250429889,
+        1.881533378596929,
+        -603.086566821877
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 462.1778653546181,
+      "fspl_db": 101.16100630248916,
+      "pathloss_db": 101.16100614637105,
+      "delta_fspl_db": -1.561181051101812e-07,
+      "total_gain": 7.654192588082288e-11,
+      "num_paths": 1,
+      "earliest_delay_ns": 1541.6592304973165,
+      "mean_delay_ns": 1541.6592304973165,
+      "rms_delay_spread_ns": 0.0,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 0,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v3",
+      "rx_id": "rsu1",
+      "link_id": "v3->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        77.20516831852,
+        1.881533229049929,
+        -147.770932393012
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 7.547773067262978,
+      "fspl_db": 65.42120013695026,
+      "pathloss_db": 65.21939813658805,
+      "delta_fspl_db": -0.20180200036220697,
+      "total_gain": 3.00649292609175e-07,
+      "num_paths": 6,
+      "earliest_delay_ns": 25.17666075618763,
+      "mean_delay_ns": 25.76928817514285,
+      "rms_delay_spread_ns": 14.945815095233689,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 5,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v4",
+      "rx_id": "rsu1",
+      "link_id": "v4->rsu1",
+      "status": "no_paths",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        -67.871834515515,
+        1.8815333438999289,
+        -158.458724422419
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 141.01773878395377,
+      "fspl_db": 90.85029838463217,
+      "pathloss_db": null,
+      "delta_fspl_db": null,
+      "total_gain": 0.0,
+      "num_paths": 0,
+      "earliest_delay_ns": null,
+      "mean_delay_ns": null,
+      "rms_delay_spread_ns": null,
+      "connection": "none",
+      "direct_path": false,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 0,
+      "indirect_paths": 0,
+      "batch_status": "no_paths",
+      "separate_status": "no_paths"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v5",
+      "rx_id": "rsu1",
+      "link_id": "v5->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        144.774612998975,
+        1.881533340279929,
+        -542.891794509367
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 397.31081273362446,
+      "fspl_db": 99.84743114378458,
+      "pathloss_db": 99.8474312829835,
+      "delta_fspl_db": 1.3919891728164657e-07,
+      "total_gain": 1.0357546022312929e-10,
+      "num_paths": 1,
+      "earliest_delay_ns": 1325.2861208457034,
+      "mean_delay_ns": 1325.2861208457034,
+      "rms_delay_spread_ns": 0.0,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 0,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v6",
+      "rx_id": "rsu1",
+      "link_id": "v6->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        116.423699050258,
+        1.881533226033929,
+        -484.28488919805
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 334.99437801270875,
+      "fspl_db": 98.36557382719178,
+      "pathloss_db": 98.19497440056607,
+      "delta_fspl_db": -0.1705994266257136,
+      "total_gain": 1.5153137356702487e-10,
+      "num_paths": 2,
+      "earliest_delay_ns": 1117.420993068663,
+      "mean_delay_ns": 1155.9328578966683,
+      "rms_delay_spread_ns": 192.4049029783883,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 1,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v7",
+      "rx_id": "rsu1",
+      "link_id": "v7->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        88.157865954398,
+        1.881533453921929,
+        -425.462217969177
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 273.76681237661955,
+      "fspl_db": 96.61243943986811,
+      "pathloss_db": 96.47368532242905,
+      "delta_fspl_db": -0.1387541174390634,
+      "total_gain": 2.2523271283351066e-10,
+      "num_paths": 2,
+      "earliest_delay_ns": 913.1877050094772,
+      "mean_delay_ns": 944.776170579843,
+      "rms_delay_spread_ns": 175.31575621262033,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 1,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 11996754471017326248,
+      "frame": 20627,
+      "elapsed_s": 30.000000447034836,
+      "simulation_time_s": 31.105344968447753,
+      "tx_id": "v8",
+      "rx_id": "rsu1",
+      "link_id": "v8->rsu1",
+      "status": "invalid_geometry",
+      "geometry_tx": "missing_road_mesh",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        58.94665239349,
+        1.881533264180929,
+        -363.652874734392
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": null,
+      "fspl_db": null,
+      "pathloss_db": null,
+      "delta_fspl_db": null,
+      "total_gain": null,
+      "num_paths": null,
+      "earliest_delay_ns": null,
+      "mean_delay_ns": null,
+      "rms_delay_spread_ns": null,
+      "connection": null,
+      "direct_path": null,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": null,
+      "indirect_paths": null,
+      "batch_status": "invalid_geometry",
+      "separate_status": "invalid_geometry"
+    }
+  ],
+  "strategy": "batch",
+  "estimated_s": 30.76743386251337,
+  "extra_solver_calls": 0,
+  "full_wall_s": 11.36105811699963,
+  "full_resources": [
+    {
+      "host_rss_kib": 698884,
+      "host_available_kib": 24432700,
+      "process_gpu_mib": 498
+    },
+    {
+      "host_rss_kib": 736880,
+      "host_available_kib": 24396304,
+      "process_gpu_mib": 500
+    },
+    {
+      "host_rss_kib": 768576,
+      "host_available_kib": 24366116,
+      "process_gpu_mib": 502
+    },
+    {
+      "host_rss_kib": 794212,
+      "host_available_kib": 24331868,
+      "process_gpu_mib": 504
+    },
+    {
+      "host_rss_kib": 826552,
+      "host_available_kib": 24282932,
+      "process_gpu_mib": 506
+    }
+  ],
+  "main_performance": {
+    "frames": 300,
+    "links": 2400,
+    "calls": 300,
+    "init_s": 0,
+    "total_s": 11.248944226003005,
+    "solver_s": 10.56510342099864,
+    "seconds_per_frame": 0.03749648075334335,
+    "seconds_per_link": 0.004687060094167919,
+    "median_frame_s": 0.035429739999926824,
+    "p95_frame_s": 0.05433636599941565,
+    "median_amortized_link_s": 0.004428717499990853,
+    "p95_amortized_link_s": 0.0067920457499269565,
+    "resource_samples": [
+      {
+        "host_rss_kib": 698884,
+        "host_available_kib": 24432700,
+        "process_gpu_mib": 498
+      },
+      {
+        "host_rss_kib": 736880,
+        "host_available_kib": 24396304,
+        "process_gpu_mib": 500
+      },
+      {
+        "host_rss_kib": 768576,
+        "host_available_kib": 24366116,
+        "process_gpu_mib": 502
+      },
+      {
+        "host_rss_kib": 794212,
+        "host_available_kib": 24331868,
+        "process_gpu_mib": 504
+      },
+      {
+        "host_rss_kib": 826552,
+        "host_available_kib": 24282932,
+        "process_gpu_mib": 506
+      }
+    ]
+  },
+  "channel_counts": {
+    "ok": 2260,
+    "no_paths": 140
+  },
+  "rows": 2400,
+  "repeat_pass": 32,
+  "repeat_rows": 32,
+  "process_peak_rss_kib": 831700
+}

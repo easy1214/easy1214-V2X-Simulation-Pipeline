@@ -1,0 +1,2408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (2768240 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <bounds minlat="53.8316400" minlon="10.4912100" maxlat="53.8329900" maxlon="10.4945400"/>
+ <node id="255596160" visible="true" version="10" changeset="185631780" timestamp="2026-07-13T06:21:53Z" user="Lübeck" uid="55462" lat="53.8311091" lon="10.4923491">
+  <tag k="network:type" v="node_network"/>
+  <tag k="rcn_ref" v="*"/>
+ </node>
+ <node id="255596161" visible="true" version="7" changeset="70392730" timestamp="2019-05-18T17:27:40Z" user="Kiekin" uid="3059497" lat="53.8311558" lon="10.4922275"/>
+ <node id="255596178" visible="true" version="5" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8320692" lon="10.4923120"/>
+ <node id="255596179" visible="true" version="4" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8324101" lon="10.4921153"/>
+ <node id="255596180" visible="true" version="6" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325324" lon="10.4919941"/>
+ <node id="255596181" visible="true" version="6" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8328558" lon="10.4916846"/>
+ <node id="255596182" visible="true" version="5" changeset="15398672" timestamp="2013-03-17T17:51:13Z" user="t_woelk" uid="52754" lat="53.8333428" lon="10.4912864"/>
+ <node id="255596185" visible="true" version="6" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8323116" lon="10.4922122"/>
+ <node id="255596187" visible="true" version="4" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8324790" lon="10.4925604"/>
+ <node id="255596189" visible="true" version="6" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8327235" lon="10.4929760"/>
+ <node id="255596190" visible="true" version="5" changeset="21578189" timestamp="2014-04-08T20:19:40Z" user="t_woelk" uid="52754" lat="53.8329235" lon="10.4931872"/>
+ <node id="255596191" visible="true" version="7" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8333880" lon="10.4934026"/>
+ <node id="255596192" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8328508" lon="10.4934733"/>
+ <node id="255596193" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8327509" lon="10.4938714"/>
+ <node id="255596194" visible="true" version="3" changeset="548235" timestamp="2008-05-29T13:25:24Z" user="Volka" uid="32762" lat="53.8327408" lon="10.4940280">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="255596195" visible="true" version="2" changeset="116301" timestamp="2008-04-11T21:03:43Z" user="Volka" uid="32762" lat="53.8327489" lon="10.4942475">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="255596196" visible="true" version="3" changeset="548235" timestamp="2008-05-29T13:25:24Z" user="Volka" uid="32762" lat="53.8327912" lon="10.4944480">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="255596197" visible="true" version="5" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8328518" lon="10.4946558"/>
+ <node id="255596198" visible="true" version="5" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8330105" lon="10.4951437"/>
+ <node id="255596220" visible="true" version="6" changeset="26867132" timestamp="2014-11-18T15:59:16Z" user="Zartbitter" uid="40397" lat="53.8316236" lon="10.4937723"/>
+ <node id="255596228" visible="true" version="7" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8322115" lon="10.4922722"/>
+ <node id="255729765" visible="true" version="5" changeset="49191085" timestamp="2017-06-02T09:59:23Z" user="Kiekin" uid="3059497" lat="53.8318908" lon="10.4916437"/>
+ <node id="255729771" visible="true" version="4" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8338119" lon="10.4936651"/>
+ <node id="256306417" visible="true" version="5" changeset="26867132" timestamp="2014-11-18T15:59:16Z" user="Zartbitter" uid="40397" lat="53.8321199" lon="10.4951389"/>
+ <node id="256306419" visible="true" version="5" changeset="290600" timestamp="2008-04-30T11:56:37Z" user="Volka" uid="32762" lat="53.8330247" lon="10.4974495">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="256306420" visible="true" version="4" changeset="42793555" timestamp="2016-10-11T06:52:50Z" user="Kiekin" uid="3059497" lat="53.8336439" lon="10.4987234"/>
+ <node id="256306421" visible="true" version="2" changeset="290600" timestamp="2008-04-30T11:56:21Z" user="Volka" uid="32762" lat="53.8350065" lon="10.5012756">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="256306422" visible="true" version="3" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8366812" lon="10.5043806"/>
+ <node id="256306423" visible="true" version="4" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8368257" lon="10.5045925"/>
+ <node id="256306424" visible="true" version="4" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8369612" lon="10.5047345"/>
+ <node id="256306429" visible="true" version="8" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8371824" lon="10.5048563"/>
+ <node id="256937368" visible="true" version="5" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8341498" lon="10.4940425"/>
+ <node id="256937374" visible="true" version="6" changeset="26867132" timestamp="2014-11-18T15:59:16Z" user="Zartbitter" uid="40397" lat="53.8331529" lon="10.4956339"/>
+ <node id="256937405" visible="true" version="2" changeset="17386420" timestamp="2013-08-17T17:17:37Z" user="Stormarner" uid="502304" lat="53.8329781" lon="10.4944563"/>
+ <node id="256937407" visible="true" version="2" changeset="17386420" timestamp="2013-08-17T17:17:37Z" user="Stormarner" uid="502304" lat="53.8330901" lon="10.4942221"/>
+ <node id="256937409" visible="true" version="2" changeset="17386420" timestamp="2013-08-17T17:17:37Z" user="Stormarner" uid="502304" lat="53.8332038" lon="10.4939377"/>
+ <node id="256937411" visible="true" version="2" changeset="17386420" timestamp="2013-08-17T17:17:37Z" user="Stormarner" uid="502304" lat="53.8332998" lon="10.4936917"/>
+ <node id="256937425" visible="true" version="8" changeset="128114855" timestamp="2022-10-27T07:30:12Z" user="Kiekin" uid="3059497" lat="53.8342381" lon="10.4940603">
+  <tag k="highway" v="turning_circle"/>
+ </node>
+ <node id="256937433" visible="true" version="5" changeset="26867132" timestamp="2014-11-18T15:59:16Z" user="Zartbitter" uid="40397" lat="53.8325123" lon="10.4961892"/>
+ <node id="257134311" visible="true" version="9" changeset="23132334" timestamp="2014-06-24T22:15:37Z" user="t_woelk" uid="52754" lat="53.8321702" lon="10.4916688"/>
+ <node id="257134324" visible="true" version="6" changeset="11946664" timestamp="2012-06-19T10:41:11Z" user="Volka" uid="32762" lat="53.8320076" lon="10.4915852"/>
+ <node id="257134327" visible="true" version="9" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8323958" lon="10.4916396"/>
+ <node id="257144604" visible="true" version="3" changeset="175915" timestamp="2008-04-17T10:31:20Z" user="Volka" uid="32762" lat="53.8324876" lon="10.4900629">
+  <tag k="created_by" v="JOSM"/>
+ </node>
+ <node id="258408368" visible="true" version="5" changeset="26867132" timestamp="2014-11-18T15:59:16Z" user="Zartbitter" uid="40397" lat="53.8331727" lon="10.4957244">
+  <tag k="highway" v="turning_circle"/>
+ </node>
+ <node id="259157207" visible="true" version="4" changeset="58016866" timestamp="2018-04-11T20:21:09Z" user="Zartbitter" uid="40397" lat="53.8323597" lon="10.4906831">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="entrance" v="yes"/>
+ </node>
+ <node id="259157209" visible="true" version="4" changeset="44509059" timestamp="2016-12-19T07:29:10Z" user="Lübeck" uid="55462" lat="53.8323744" lon="10.4910533"/>
+ <node id="262384851" visible="true" version="4" changeset="21572875" timestamp="2014-04-08T14:59:59Z" user="t_woelk" uid="52754" lat="53.8371617" lon="10.5053503"/>
+ <node id="262384862" visible="true" version="4" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8368049" lon="10.5046803"/>
+ <node id="267346099" visible="true" version="3" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8336782" lon="10.4935403"/>
+ <node id="267346101" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8322826" lon="10.4928052"/>
+ <node id="267346102" visible="true" version="1" changeset="548235" timestamp="2008-05-29T13:25:22Z" user="Volka" uid="32762" lat="53.8320417" lon="10.4930733"/>
+ <node id="297643826" visible="true" version="13" changeset="120947722" timestamp="2022-05-13T17:38:35Z" user="googlenaut" uid="519916" lat="53.8320115" lon="10.4914710">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="22"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="alt_website" v="http://www.apotheke-reinfeld.de"/>
+  <tag k="amenity" v="pharmacy"/>
+  <tag k="check_date" v="2016-09-16"/>
+  <tag k="dispensing" v="yes"/>
+  <tag k="healthcare" v="pharmacy"/>
+  <tag k="name" v="Einhorn Apotheke"/>
+  <tag k="opening_hours" v="Mo-Fr 08:00-18:00; Sa 09:00-13:00"/>
+  <tag k="payment:cash" v="yes"/>
+  <tag k="payment:credit_cards" v="yes"/>
+  <tag k="phone" v="+49 4533 791513"/>
+  <tag k="website" v="https://www.privilegierte-apotheke-reinfeld.de"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="979855639" visible="true" version="2" changeset="21572875" timestamp="2014-04-08T14:59:59Z" user="t_woelk" uid="52754" lat="53.8371049" lon="10.5052931"/>
+ <node id="1779441014" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8328349" lon="10.4942795"/>
+ <node id="1779441017" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8328554" lon="10.4942122"/>
+ <node id="1779441018" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8328760" lon="10.4941450"/>
+ <node id="1779441020" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8328966" lon="10.4940777"/>
+ <node id="1779441021" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329172" lon="10.4940105"/>
+ <node id="1779441022" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329377" lon="10.4939432"/>
+ <node id="1779441023" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329382" lon="10.4943702"/>
+ <node id="1779441024" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329588" lon="10.4943030"/>
+ <node id="1779441025" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329793" lon="10.4942357"/>
+ <node id="1779441026" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8329999" lon="10.4941685"/>
+ <node id="1779441027" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8330205" lon="10.4941013"/>
+ <node id="1779441028" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8330411" lon="10.4940340"/>
+ <node id="1779576364" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8319380" lon="10.4914478"/>
+ <node id="1779576365" visible="true" version="2" changeset="11940230" timestamp="2012-06-18T18:37:28Z" user="Volka" uid="32762" lat="53.8320229" lon="10.4915582"/>
+ <node id="1779576366" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8320375" lon="10.4908053"/>
+ <node id="1779576367" visible="true" version="1" changeset="11828488" timestamp="2012-06-07T19:03:24Z" user="Volka" uid="32762" lat="53.8320441" lon="10.4912074"/>
+ <node id="1779576368" visible="true" version="3" changeset="11940230" timestamp="2012-06-18T18:37:28Z" user="Volka" uid="32762" lat="53.8321395" lon="10.4911715"/>
+ <node id="1779576369" visible="true" version="2" changeset="11940230" timestamp="2012-06-18T18:37:28Z" user="Volka" uid="32762" lat="53.8321400" lon="10.4913017"/>
+ <node id="1779576370" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:11Z" user="Lübeck" uid="55462" lat="53.8321539" lon="10.4907240">
+  <tag k="barrier" v="entrance"/>
+  <tag k="entrance" v="main"/>
+  <tag k="foot" v="yes"/>
+ </node>
+ <node id="1779576373" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:37Z" user="t_woelk" uid="52754" lat="53.8321612" lon="10.4905467"/>
+ <node id="1779576374" visible="true" version="4" changeset="11940230" timestamp="2012-06-18T18:37:28Z" user="Volka" uid="32762" lat="53.8321769" lon="10.4911673">
+  <tag k="barrier" v="entrance"/>
+  <tag k="foot" v="yes"/>
+ </node>
+ <node id="1779576376" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8322082" lon="10.4911644"/>
+ <node id="1779576377" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8322139" lon="10.4913700"/>
+ <node id="1779576378" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8322534" lon="10.4913699"/>
+ <node id="1779576379" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8322559" lon="10.4914290"/>
+ <node id="1779576381" visible="true" version="2" changeset="21136551" timestamp="2014-03-16T14:04:53Z" user="t_woelk" uid="52754" lat="53.8322635" lon="10.4906297"/>
+ <node id="1779576382" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:37Z" user="t_woelk" uid="52754" lat="53.8323144" lon="10.4914156"/>
+ <node id="1779576383" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8323571" lon="10.4906253"/>
+ <node id="1779576384" visible="true" version="4" changeset="44509059" timestamp="2016-12-19T07:29:12Z" user="Lübeck" uid="55462" lat="53.8323706" lon="10.4909499">
+  <tag k="barrier" v="entrance"/>
+  <tag k="entrance" v="main"/>
+  <tag k="foot" v="yes"/>
+ </node>
+ <node id="1779576386" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8323425" lon="10.4914573"/>
+ <node id="1779576388" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8325529" lon="10.4914467"/>
+ <node id="1779576390" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8326442" lon="10.4910298"/>
+ <node id="1779576395" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8327152" lon="10.4913077"/>
+ <node id="1780549989" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326953" lon="10.4927036"/>
+ <node id="1780549990" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8327698" lon="10.4925863"/>
+ <node id="1780549991" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8327864" lon="10.4928699"/>
+ <node id="1780549992" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8328610" lon="10.4927526"/>
+ <node id="1780549993" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8328816" lon="10.4929475"/>
+ <node id="1780549994" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8329271" lon="10.4928020"/>
+ <node id="1780549995" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8329300" lon="10.4929908"/>
+ <node id="1780549996" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8329754" lon="10.4928453"/>
+ <node id="1780549997" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8329784" lon="10.4930342"/>
+ <node id="1780549998" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8330238" lon="10.4928887"/>
+ <node id="1780549999" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8330267" lon="10.4930775"/>
+ <node id="1780550000" visible="true" version="1" changeset="11837206" timestamp="2012-06-08T17:08:59Z" user="Volka" uid="32762" lat="53.8330722" lon="10.4929320"/>
+ <node id="1786506859" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8317871" lon="10.4929023"/>
+ <node id="1786506860" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8318202" lon="10.4929994"/>
+ <node id="1786506861" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8318533" lon="10.4930965"/>
+ <node id="1786506862" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8318743" lon="10.4928169"/>
+ <node id="1786506863" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8318865" lon="10.4931937"/>
+ <node id="1786506864" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8318769" lon="10.4928864"/>
+ <node id="1786506865" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8319196" lon="10.4932908"/>
+ <node id="1786506866" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8319093" lon="10.4929820"/>
+ <node id="1786506867" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320059" lon="10.4928466"/>
+ <node id="1786506868" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8319732" lon="10.4931067"/>
+ <node id="1786506869" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8319782" lon="10.4929325"/>
+ <node id="1786506870" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320353" lon="10.4928121"/>
+ <node id="1786506871" visible="true" version="1" changeset="11888565" timestamp="2012-06-13T19:43:18Z" user="Volka" uid="32762" lat="53.8320068" lon="10.4932054"/>
+ <node id="1786506872" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320706" lon="10.4930025"/>
+ <node id="1786506873" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320797" lon="10.4927601"/>
+ <node id="1786506874" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320998" lon="10.4929677"/>
+ <node id="1786506875" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8320408" lon="10.4931439"/>
+ <node id="1786506876" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8321244" lon="10.4927076"/>
+ <node id="1786506877" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8321435" lon="10.4929156"/>
+ <node id="1786506878" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8321691" lon="10.4926552"/>
+ <node id="1786506879" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8321877" lon="10.4928629"/>
+ <node id="1786506880" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8321478" lon="10.4930385"/>
+ <node id="1786506881" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8321247" lon="10.4932160"/>
+ <node id="1786506882" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8322137" lon="10.4926028"/>
+ <node id="1786506883" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8322319" lon="10.4928101"/>
+ <node id="1786506884" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8322573" lon="10.4925517"/>
+ <node id="1786506885" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8322762" lon="10.4927573"/>
+ <node id="1786506886" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8322346" lon="10.4932138"/>
+ <node id="1786506887" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8322642" lon="10.4929548"/>
+ <node id="1786506888" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8322939" lon="10.4925089"/>
+ <node id="1786506889" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8323214" lon="10.4927034"/>
+ <node id="1786506890" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8323577" lon="10.4926601"/>
+ <node id="1786506891" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8323517" lon="10.4930367"/>
+ <node id="1786506892" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8323633" lon="10.4928624"/>
+ <node id="1786506893" visible="true" version="2" changeset="11895578" timestamp="2012-06-14T13:57:55Z" user="Volka" uid="32762" lat="53.8324526" lon="10.4930363"/>
+ <node id="1787321143" visible="true" version="3" changeset="22577559" timestamp="2014-05-27T08:09:20Z" user="bothe-BL-900C1$" uid="2093152" lat="53.8312100" lon="10.4924202"/>
+ <node id="1787321146" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:50Z" user="Volka" uid="32762" lat="53.8312771" lon="10.4926267"/>
+ <node id="1787321147" visible="true" version="2" changeset="11902573" timestamp="2012-06-15T08:47:44Z" user="Volka" uid="32762" lat="53.8313075" lon="10.4923584"/>
+ <node id="1787321150" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8313444" lon="10.4924451"/>
+ <node id="1787321155" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8314104" lon="10.4925220"/>
+ <node id="1787321162" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8314378" lon="10.4923544"/>
+ <node id="1787321163" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8314475" lon="10.4926337"/>
+ <node id="1787321167" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8315546" lon="10.4925289"/>
+ <node id="1787321169" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8315807" lon="10.4927128"/>
+ <node id="1787321170" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8316027" lon="10.4926733"/>
+ <node id="1787321171" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8316375" lon="10.4929100"/>
+ <node id="1787321173" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8316810" lon="10.4923730"/>
+ <node id="1787321174" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8316879" lon="10.4927896"/>
+ <node id="1787321175" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317085" lon="10.4925918"/>
+ <node id="1787321176" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317112" lon="10.4928595"/>
+ <node id="1787321178" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317376" lon="10.4927805"/>
+ <node id="1787321179" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317622" lon="10.4928687"/>
+ <node id="1787321180" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317897" lon="10.4929779"/>
+ <node id="1787321181" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8317953" lon="10.4927343"/>
+ <node id="1787321183" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8318087" lon="10.4925243"/>
+ <node id="1787321184" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8319157" lon="10.4925752"/>
+ <node id="1787321185" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8318199" lon="10.4928225"/>
+ <node id="1787321187" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8318206" lon="10.4930738"/>
+ <node id="1787321192" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8318477" lon="10.4926516"/>
+ <node id="1787321193" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:51Z" user="Volka" uid="32762" lat="53.8318549" lon="10.4931756"/>
+ <node id="1787321195" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8319772" lon="10.4927038"/>
+ <node id="1787321196" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8318888" lon="10.4932766"/>
+ <node id="1787321197" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8318918" lon="10.4929285"/>
+ <node id="1787321198" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8318931" lon="10.4928718"/>
+ <node id="1787321200" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319083" lon="10.4929140"/>
+ <node id="1787321201" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319249" lon="10.4930289"/>
+ <node id="1787321202" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319257" lon="10.4929656"/>
+ <node id="1787321203" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319406" lon="10.4930133"/>
+ <node id="1787321204" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319411" lon="10.4930749"/>
+ <node id="1787321205" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8319912" lon="10.4924715"/>
+ <node id="1787321206" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319562" lon="10.4930608"/>
+ <node id="1787321207" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319576" lon="10.4931216"/>
+ <node id="1787321208" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8320527" lon="10.4926002"/>
+ <node id="1787321209" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319785" lon="10.4931661"/>
+ <node id="1787321210" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319901" lon="10.4931552"/>
+ <node id="1787321211" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8319946" lon="10.4932148"/>
+ <node id="1787321216" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8320059" lon="10.4932033"/>
+ <node id="1787321217" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8320744" lon="10.4930945"/>
+ <node id="1787321219" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8320892" lon="10.4931233"/>
+ <node id="1787321220" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8320980" lon="10.4932553"/>
+ <node id="1787321221" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8321552" lon="10.4930516"/>
+ <node id="1787321223" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8321705" lon="10.4933054"/>
+ <node id="1787321224" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8321899" lon="10.4930032"/>
+ <node id="1787321225" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8322059" lon="10.4930362"/>
+ <node id="1787321226" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8322095" lon="10.4931663"/>
+ <node id="1787321228" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8322439" lon="10.4931193"/>
+ <node id="1787321229" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8322805" lon="10.4929846"/>
+ <node id="1787321230" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8322874" lon="10.4932089"/>
+ <node id="1787321231" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8323261" lon="10.4930757"/>
+ <node id="1787321233" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8323499" lon="10.4931217"/>
+ <node id="1787321234" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:52Z" user="Volka" uid="32762" lat="53.8323951" lon="10.4931212"/>
+ <node id="1787672514" visible="true" version="2" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8315925" lon="10.4920254"/>
+ <node id="1787672518" visible="true" version="2" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8315870" lon="10.4921867"/>
+ <node id="1787672519" visible="true" version="3" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8317058" lon="10.4917900"/>
+ <node id="1787672532" visible="true" version="3" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8318085" lon="10.4917641"/>
+ <node id="1787672534" visible="true" version="2" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8318387" lon="10.4921791"/>
+ <node id="1787672537" visible="true" version="3" changeset="15397671" timestamp="2013-03-17T16:38:49Z" user="t_woelk" uid="52754" lat="53.8318291" lon="10.4919987"/>
+ <node id="1787672539" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:37Z" user="t_woelk" uid="52754" lat="53.8319277" lon="10.4919711"/>
+ <node id="1787672542" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8319477" lon="10.4921401"/>
+ <node id="1787672544" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8319866" lon="10.4916757"/>
+ <node id="1787672546" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8320372" lon="10.4915897"/>
+ <node id="1787672549" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8320450" lon="10.4917706"/>
+ <node id="1787672550" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8320598" lon="10.4919420"/>
+ <node id="1787672552" visible="true" version="4" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8320917" lon="10.4916648"/>
+ <node id="1787672555" visible="true" version="3" changeset="11946664" timestamp="2012-06-19T10:41:09Z" user="Volka" uid="32762" lat="53.8322033" lon="10.4921020"/>
+ <node id="1787672557" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324669" lon="10.4923155"/>
+ <node id="1787672559" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325766" lon="10.4921447"/>
+ <node id="1787672560" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326023" lon="10.4921922"/>
+ <node id="1787672562" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325960" lon="10.4925535"/>
+ <node id="1787672563" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326499" lon="10.4921181"/>
+ <node id="1787672565" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326582" lon="10.4923703"/>
+ <node id="1787672567" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326836" lon="10.4924171"/>
+ <node id="1787672578" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8327086" lon="10.4919942"/>
+ <node id="1787672579" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8327279" lon="10.4922620"/>
+ <node id="1787672582" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8327840" lon="10.4921600"/>
+ <node id="1787672585" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8327768" lon="10.4919285"/>
+ <node id="1787672587" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8328526" lon="10.4918491"/>
+ <node id="1787672590" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8328481" lon="10.4920982"/>
+ <node id="1787672592" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8329165" lon="10.4917886"/>
+ <node id="1787672595" visible="true" version="2" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8329020" lon="10.4919988"/>
+ <node id="1787672597" visible="true" version="2" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8329658" lon="10.4919383"/>
+ <node id="1788331461" visible="true" version="2" changeset="22577559" timestamp="2014-05-27T08:09:20Z" user="bothe-BL-900C1$" uid="2093152" lat="53.8312432" lon="10.4923558"/>
+ <node id="1788331464" visible="true" version="3" changeset="11946664" timestamp="2012-06-19T10:41:09Z" user="Volka" uid="32762" lat="53.8319323" lon="10.4915891"/>
+ <node id="1792837844" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:12Z" user="Lübeck" uid="55462" lat="53.8319984" lon="10.4920679">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="1792837853" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:12Z" user="Lübeck" uid="55462" lat="53.8321127" lon="10.4920392">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="3a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="1792837859" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:12Z" user="Lübeck" uid="55462" lat="53.8321511" lon="10.4919823">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="3b"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="1792837864" visible="true" version="2" changeset="11946664" timestamp="2012-06-19T10:41:08Z" user="Volka" uid="32762" lat="53.8321545" lon="10.4917944">
+  <tag k="addr:housenumber" v="3c"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="1792837876" visible="true" version="1" changeset="11934461" timestamp="2012-06-18T09:00:29Z" user="Volka" uid="32762" lat="53.8320146" lon="10.4916604">
+  <tag k="addr:housenumber" v="3d"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="name" v="Markus hairstyling"/>
+  <tag k="shop" v="hairdresser"/>
+ </node>
+ <node id="1792837881" visible="true" version="2" changeset="11946664" timestamp="2012-06-19T10:41:09Z" user="Volka" uid="32762" lat="53.8318678" lon="10.4916740"/>
+ <node id="1792837900" visible="true" version="5" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8323940" lon="10.4915342"/>
+ <node id="1792837903" visible="true" version="2" changeset="15398672" timestamp="2013-03-17T17:51:13Z" user="t_woelk" uid="52754" lat="53.8329635" lon="10.4915921"/>
+ <node id="1792837905" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8330896" lon="10.4917703"/>
+ <node id="1792837913" visible="true" version="1" changeset="11934461" timestamp="2012-06-18T09:00:30Z" user="Volka" uid="32762" lat="53.8333759" lon="10.4913356"/>
+ <node id="1793471780" visible="true" version="3" changeset="23132334" timestamp="2014-06-24T22:15:38Z" user="t_woelk" uid="52754" lat="53.8321966" lon="10.4919986"/>
+ <node id="1793471783" visible="true" version="4" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324144" lon="10.4919524"/>
+ <node id="1793471785" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8328641" lon="10.4926011"/>
+ <node id="1793471788" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8329267" lon="10.4924820"/>
+ <node id="1793471790" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8329714" lon="10.4927629"/>
+ <node id="1793471792" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8330339" lon="10.4926439"/>
+ <node id="1794240218" visible="true" version="4" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324004" lon="10.4916252">
+  <tag k="barrier" v="bollard"/>
+  <tag k="foot" v="yes"/>
+ </node>
+ <node id="1795474316" visible="true" version="3" changeset="49275990" timestamp="2017-06-05T16:10:55Z" user="FvGordon" uid="161619" lat="53.8327551" lon="10.4917741"/>
+ <node id="1795474323" visible="true" version="2" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8329147" lon="10.4920545"/>
+ <node id="1795474332" visible="true" version="1" changeset="11957162" timestamp="2012-06-20T10:44:42Z" user="Volka" uid="32762" lat="53.8331259" lon="10.4922091"/>
+ <node id="2206960158" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:56Z" user="FvGordon" uid="161619" lat="53.8315492" lon="10.4914502"/>
+ <node id="2206960168" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:56Z" user="FvGordon" uid="161619" lat="53.8316003" lon="10.4915216"/>
+ <node id="2206960174" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:33Z" user="t_woelk" uid="52754" lat="53.8316049" lon="10.4913191"/>
+ <node id="2206960180" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:33Z" user="t_woelk" uid="52754" lat="53.8316509" lon="10.4913476"/>
+ <node id="2206960181" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:56Z" user="FvGordon" uid="161619" lat="53.8316589" lon="10.4913986"/>
+ <node id="2206960190" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:33Z" user="t_woelk" uid="52754" lat="53.8316853" lon="10.4912730"/>
+ <node id="2206960191" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:33Z" user="t_woelk" uid="52754" lat="53.8316869" lon="10.4921966"/>
+ <node id="2206960192" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:33Z" user="t_woelk" uid="52754" lat="53.8316924" lon="10.4920353"/>
+ <node id="2206960196" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317050" lon="10.4921441"/>
+ <node id="2206960197" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317050" lon="10.4922026"/>
+ <node id="2206960201" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317264" lon="10.4920246"/>
+ <node id="2206960203" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317452" lon="10.4911879"/>
+ <node id="2206960204" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317453" lon="10.4920204"/>
+ <node id="2206960205" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317502" lon="10.4921391"/>
+ <node id="2206960206" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317551" lon="10.4921960"/>
+ <node id="2206960213" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317816" lon="10.4911145"/>
+ <node id="2206960217" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8317959" lon="10.4912602"/>
+ <node id="2206960221" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8318323" lon="10.4911867"/>
+ <node id="2206960222" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8318374" lon="10.4914945"/>
+ <node id="2206960229" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:34Z" user="t_woelk" uid="52754" lat="53.8318504" lon="10.4916320"/>
+ <node id="2206960245" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:35Z" user="t_woelk" uid="52754" lat="53.8319667" lon="10.4912112"/>
+ <node id="2206960253" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:35Z" user="t_woelk" uid="52754" lat="53.8320073" lon="10.4912637"/>
+ <node id="2207057457" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:02Z" user="t_woelk" uid="52754" lat="53.8325389" lon="10.4916622"/>
+ <node id="2207057469" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:02Z" user="t_woelk" uid="52754" lat="53.8325795" lon="10.4917769"/>
+ <node id="2207057493" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:02Z" user="t_woelk" uid="52754" lat="53.8326215" lon="10.4915783"/>
+ <node id="2207057507" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:02Z" user="t_woelk" uid="52754" lat="53.8326531" lon="10.4915574"/>
+ <node id="2207057510" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:02Z" user="t_woelk" uid="52754" lat="53.8326621" lon="10.4916930"/>
+ <node id="2207057517" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8326765" lon="10.4916809"/>
+ <node id="2207057538" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8327102" lon="10.4915263"/>
+ <node id="2207057546" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8327336" lon="10.4916499"/>
+ <node id="2207057567" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8328197" lon="10.4914056"/>
+ <node id="2207057568" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8328217" lon="10.4913335"/>
+ <node id="2207057571" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8328363" lon="10.4913941"/>
+ <node id="2207057572" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8328373" lon="10.4914789"/>
+ <node id="2207057580" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:03Z" user="t_woelk" uid="52754" lat="53.8328663" lon="10.4913026"/>
+ <node id="2207057587" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8328986" lon="10.4914366"/>
+ <node id="2207057595" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8329357" lon="10.4912013"/>
+ <node id="2207057597" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8329572" lon="10.4913040"/>
+ <node id="2207057600" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8329725" lon="10.4913797"/>
+ <node id="2207057606" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8330071" lon="10.4912751"/>
+ <node id="2207057608" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8330126" lon="10.4911551"/>
+ <node id="2207057609" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8330224" lon="10.4913508"/>
+ <node id="2207057610" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:04Z" user="t_woelk" uid="52754" lat="53.8330341" lon="10.4912578"/>
+ <node id="2207057630" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:05Z" user="t_woelk" uid="52754" lat="53.8331644" lon="10.4913881"/>
+ <node id="2247641927" visible="true" version="2" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8370564" lon="10.5047961"/>
+ <node id="2721215982" visible="true" version="2" changeset="23132334" timestamp="2014-06-24T22:15:37Z" user="t_woelk" uid="52754" lat="53.8322564" lon="10.4905279"/>
+ <node id="2753543548" visible="true" version="2" changeset="22487083" timestamp="2014-05-22T14:44:42Z" user="t_woelk" uid="52754" lat="53.8317113" lon="10.4917858"/>
+ <node id="2753543565" visible="true" version="2" changeset="22487083" timestamp="2014-05-22T14:44:42Z" user="t_woelk" uid="52754" lat="53.8316558" lon="10.4914049"/>
+ <node id="2753543574" visible="true" version="2" changeset="22487083" timestamp="2014-05-22T14:44:42Z" user="t_woelk" uid="52754" lat="53.8317926" lon="10.4916007"/>
+ <node id="2753543580" visible="true" version="2" changeset="22487083" timestamp="2014-05-22T14:44:42Z" user="t_woelk" uid="52754" lat="53.8317033" lon="10.4916653"/>
+ <node id="2777305026" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320617" lon="10.4941313"/>
+ <node id="2777305030" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:45Z" user="t_woelk" uid="52754" lat="53.8318949" lon="10.4939117"/>
+ <node id="2777305031" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:45Z" user="t_woelk" uid="52754" lat="53.8317346" lon="10.4943531"/>
+ <node id="2777305039" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:45Z" user="t_woelk" uid="52754" lat="53.8325241" lon="10.4941443"/>
+ <node id="2777305041" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:45Z" user="t_woelk" uid="52754" lat="53.8317730" lon="10.4944582"/>
+ <node id="2777305042" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320975" lon="10.4942804"/>
+ <node id="2777305050" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:45Z" user="t_woelk" uid="52754" lat="53.8319132" lon="10.4938932"/>
+ <node id="2777305062" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8326244" lon="10.4941700"/>
+ <node id="2777305063" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8326784" lon="10.4937326"/>
+ <node id="2777305065" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8317454" lon="10.4932999"/>
+ <node id="2777305070" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8318523" lon="10.4935151"/>
+ <node id="2777305076" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8325514" lon="10.4942537"/>
+ <node id="2777305077" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8325670" lon="10.4938485"/>
+ <node id="2777305087" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8324329" lon="10.4932217"/>
+ <node id="2777305091" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8319542" lon="10.4943275"/>
+ <node id="2777305092" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8318565" lon="10.4940690"/>
+ <node id="2777305093" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:46Z" user="t_woelk" uid="52754" lat="53.8326024" lon="10.4936853"/>
+ <node id="2777305096" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320834" lon="10.4941896"/>
+ <node id="2777305099" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8318593" lon="10.4939745"/>
+ <node id="2777305104" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8324226" lon="10.4935447"/>
+ <node id="2777305105" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8321585" lon="10.4944621"/>
+ <node id="2777305117" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8316862" lon="10.4936211"/>
+ <node id="2777305130" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8319842" lon="10.4941258"/>
+ <node id="2777305137" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8323854" lon="10.4932619"/>
+ <node id="2777305141" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8327110" lon="10.4946482"/>
+ <node id="2777305148" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:47Z" user="t_woelk" uid="52754" lat="53.8326297" lon="10.4942478"/>
+ <node id="2777305162" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8316208" lon="10.4943647"/>
+ <node id="2777305163" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8316133" lon="10.4934341"/>
+ <node id="2777305171" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8317100" lon="10.4945245"/>
+ <node id="2777305178" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8316716" lon="10.4944193"/>
+ <node id="2777305180" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8319877" lon="10.4937050"/>
+ <node id="2777305183" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8317160" lon="10.4942700"/>
+ <node id="2777305191" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8316706" lon="10.4941390"/>
+ <node id="2777305212" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8325390" lon="10.4939766"/>
+ <node id="2777305214" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:48Z" user="t_woelk" uid="52754" lat="53.8318834" lon="10.4938792"/>
+ <node id="2777305222" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8316321" lon="10.4932286"/>
+ <node id="2777305223" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320077" lon="10.4941889"/>
+ <node id="2777305235" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8326393" lon="10.4940022"/>
+ <node id="2777305240" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8317667" lon="10.4938750"/>
+ <node id="2777305252" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8326431" lon="10.4938957"/>
+ <node id="2777305257" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8317169" lon="10.4932197"/>
+ <node id="2777305262" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8316396" lon="10.4934904"/>
+ <node id="2777305264" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8315754" lon="10.4942337"/>
+ <node id="2777305266" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8318327" lon="10.4940013"/>
+ <node id="2777305269" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:49Z" user="t_woelk" uid="52754" lat="53.8320830" lon="10.4937661"/>
+ <node id="2777305293" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8322786" lon="10.4933523"/>
+ <node id="2777305304" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8318409" lon="10.4939221"/>
+ <node id="2777305312" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320671" lon="10.4945503"/>
+ <node id="2777305317" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8320466" lon="10.4936514"/>
+ <node id="2777305318" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8325295" lon="10.4934497"/>
+ <node id="2777305322" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8318516" lon="10.4937955"/>
+ <node id="2777305326" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:50Z" user="t_woelk" uid="52754" lat="53.8318067" lon="10.4936578"/>
+ <node id="2777305328" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8326049" lon="10.4945358"/>
+ <node id="2777305330" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8326841" lon="10.4944957"/>
+ <node id="2777305332" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8316523" lon="10.4932854"/>
+ <node id="2777305337" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8323270" lon="10.4932983"/>
+ <node id="2777305345" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8326318" lon="10.4946883"/>
+ <node id="2777305346" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8317218" lon="10.4937373"/>
+ <node id="2777305352" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8317065" lon="10.4934219"/>
+ <node id="2777305353" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8320241" lon="10.4938198"/>
+ <node id="2777305356" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8326349" lon="10.4944435"/>
+ <node id="2777305360" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8323741" lon="10.4935987"/>
+ <node id="2777305363" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8317961" lon="10.4935635"/>
+ <node id="2777305373" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:51Z" user="t_woelk" uid="52754" lat="53.8318196" lon="10.4936421"/>
+ <node id="2777305375" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8315648" lon="10.4932971"/>
+ <node id="2777305379" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:52Z" user="t_woelk" uid="52754" lat="53.8325566" lon="10.4944494"/>
+ <node id="2777305382" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8320061" lon="10.4943687"/>
+ <node id="2777305384" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:52Z" user="t_woelk" uid="52754" lat="53.8319439" lon="10.4939808"/>
+ <node id="2777305388" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:52Z" user="t_woelk" uid="52754" lat="53.8324883" lon="10.4935006"/>
+ <node id="2777305390" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:52Z" user="t_woelk" uid="52754" lat="53.8318759" lon="10.4935937"/>
+ <node id="2777305411" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:52Z" user="t_woelk" uid="52754" lat="53.8317531" lon="10.4935526"/>
+ <node id="2777305412" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8319090" lon="10.4942061"/>
+ <node id="2778245054" visible="true" version="1" changeset="21578189" timestamp="2014-04-08T20:19:39Z" user="t_woelk" uid="52754" lat="53.8330004" lon="10.4925367"/>
+ <node id="2778245077" visible="true" version="2" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8333225" lon="10.4933741"/>
+ <node id="2778245084" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:56Z" user="FvGordon" uid="161619" lat="53.8325829" lon="10.4919425"/>
+ <node id="2778245098" visible="true" version="1" changeset="21578189" timestamp="2014-04-08T20:19:40Z" user="t_woelk" uid="52754" lat="53.8327503" lon="10.4922229"/>
+ <node id="2882997491" visible="true" version="2" changeset="49190947" timestamp="2017-06-02T09:54:42Z" user="Kiekin" uid="3059497" lat="53.8317876" lon="10.4926068">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="2"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="contact:phone" v="+49 4533 1414"/>
+  <tag k="contact:website" v="http://www.meisterofen.com"/>
+  <tag k="craft" v="stove_fitter"/>
+  <tag k="name" v="Max Gille, Ofensetzermeister"/>
+ </node>
+ <node id="2917885595" visible="true" version="2" changeset="140900926" timestamp="2023-09-06T15:41:35Z" user="marbledrop" uid="14404071" lat="53.8322850" lon="10.4914710">
+  <tag k="check_date" v="2023-09-06"/>
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="100"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2917885597" visible="true" version="1" changeset="22951888" timestamp="2014-06-15T20:30:27Z" user="FFw Reinfeld" uid="2126099" lat="53.8329874" lon="10.4932182">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="100"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2917885598" visible="true" version="1" changeset="22951888" timestamp="2014-06-15T20:30:27Z" user="FFw Reinfeld" uid="2126099" lat="53.8330497" lon="10.4974990">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="100"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2917885600" visible="true" version="1" changeset="22951888" timestamp="2014-06-15T20:30:27Z" user="FFw Reinfeld" uid="2126099" lat="53.8333192" lon="10.4912999">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="125"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2917887301" visible="true" version="1" changeset="22951888" timestamp="2014-06-15T20:30:27Z" user="FFw Reinfeld" uid="2126099" lat="53.8333440" lon="10.4935453">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="80"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2917887307" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:56Z" user="FvGordon" uid="161619" lat="53.8340953" lon="10.4939811">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="100"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2919242911" visible="true" version="1" changeset="22971860" timestamp="2014-06-16T20:05:32Z" user="FFw Reinfeld" uid="2126099" lat="53.8320638" lon="10.4930509">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="100"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2919242914" visible="true" version="1" changeset="22971860" timestamp="2014-06-16T20:05:32Z" user="FFw Reinfeld" uid="2126099" lat="53.8343192" lon="10.4999646">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="125"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2919242916" visible="true" version="1" changeset="22971860" timestamp="2014-06-16T20:05:32Z" user="FFw Reinfeld" uid="2126099" lat="53.8350224" lon="10.5013054">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="125"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="2931966073" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8321756" lon="10.4905403"/>
+ <node id="2931966074" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8326797" lon="10.4911337"/>
+ <node id="2931966075" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8320216" lon="10.4907962"/>
+ <node id="2931966077" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8325322" lon="10.4913769"/>
+ <node id="2931966079" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8321188" lon="10.4906890"/>
+ <node id="2931966080" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8321217" lon="10.4907246"/>
+ <node id="2931966081" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8320297" lon="10.4906267"/>
+ <node id="2931966082" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:35Z" user="t_woelk" uid="52754" lat="53.8320962" lon="10.4906405"/>
+ <node id="2931966083" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8320316" lon="10.4907258"/>
+ <node id="2931966087" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8320180" lon="10.4907148"/>
+ <node id="2931966088" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8320545" lon="10.4911663"/>
+ <node id="2931966089" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8321725" lon="10.4907183"/>
+ <node id="2931966090" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8323608" lon="10.4914133"/>
+ <node id="2931966097" visible="true" version="1" changeset="23132334" timestamp="2014-06-24T22:15:36Z" user="t_woelk" uid="52754" lat="53.8326590" lon="10.4911605"/>
+ <node id="2940432681" visible="true" version="1" changeset="23344964" timestamp="2014-06-30T12:15:00Z" user="FFw Reinfeld" uid="2126099" lat="53.8318803" lon="10.4943857">
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:diameter" v="125"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+ </node>
+ <node id="3193973937" visible="true" version="1" changeset="26867132" timestamp="2014-11-18T15:58:21Z" user="Zartbitter" uid="40397" lat="53.8327479" lon="10.4968945"/>
+ <node id="4561333770" visible="true" version="1" changeset="44509059" timestamp="2016-12-19T07:29:04Z" user="Lübeck" uid="55462" lat="53.8317416" lon="10.4915277">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Bahnhofstraße"/>
+  <tag k="entrance" v="yes"/>
+ </node>
+ <node id="4561333771" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8318026" lon="10.4917033">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="1c"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="entrance" v="yes"/>
+ </node>
+ <node id="4561333774" visible="true" version="2" changeset="58016866" timestamp="2018-04-11T20:21:10Z" user="Zartbitter" uid="40397" lat="53.8323667" lon="10.4908425">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="17"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="entrance" v="yes"/>
+ </node>
+ <node id="4561333777" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8312980" lon="10.4922453">
+  <tag k="crossing" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4561333778" visible="true" version="3" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8311748" lon="10.4925362">
+  <tag k="crossing" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="4561333825" visible="true" version="4" changeset="69385495" timestamp="2019-04-19T18:45:44Z" user="thetornado76" uid="1624486" lat="53.8321294" lon="10.4912218">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="16"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="amenity" v="fast_food"/>
+  <tag k="cuisine" v="kebab;pizza"/>
+  <tag k="delivery" v="yes"/>
+  <tag k="name" v="Pashas Kebab-House"/>
+  <tag k="outdoor_seating" v="yes"/>
+ </node>
+ <node id="4561333837" visible="true" version="2" changeset="70928808" timestamp="2019-06-04T16:12:30Z" user="Stormarner" uid="502304" lat="53.8320519" lon="10.4913372">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="18"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="name" v="City Reinigung"/>
+  <tag k="shop" v="dry_cleaning"/>
+ </node>
+ <node id="4891693071" visible="true" version="1" changeset="49191085" timestamp="2017-06-02T09:59:23Z" user="Kiekin" uid="3059497" lat="53.8319181" lon="10.4921342"/>
+ <node id="4891693072" visible="true" version="2" changeset="49275990" timestamp="2017-06-05T16:10:57Z" user="FvGordon" uid="161619" lat="53.8319152" lon="10.4923218"/>
+ <node id="4891707218" visible="true" version="1" changeset="49191240" timestamp="2017-06-02T10:04:45Z" user="Kiekin" uid="3059497" lat="53.8326745" lon="10.4909131"/>
+ <node id="4897739855" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324952" lon="10.4920338">
+  <tag k="crossing" v="zebra"/>
+  <tag k="crossing_ref" v="zebra"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5185642940" visible="true" version="5" changeset="79164589" timestamp="2020-01-03T16:39:46Z" user="melcomsx" uid="313111" lat="53.8317416" lon="10.4915277">
+  <tag k="addr:city" v="Reinfeld (Holstein)"/>
+  <tag k="addr:housenumber" v="5a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Bahnhofstraße"/>
+  <tag k="amenity" v="doctors"/>
+  <tag k="healthcare" v="doctor"/>
+  <tag k="name" v="Gemeinschaftspraxis Reinfeld"/>
+  <tag k="phone" v="+49 4533 788970"/>
+  <tag k="toilets:wheelchair" v="yes"/>
+  <tag k="website" v="http://www.gpr-reinfeld.de"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="5185642941" visible="true" version="4" changeset="79164589" timestamp="2020-01-03T16:39:46Z" user="melcomsx" uid="313111" lat="53.8317524" lon="10.4915828">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="5a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Bahnhofstraße"/>
+  <tag k="amenity" v="doctors"/>
+  <tag k="healthcare" v="doctor"/>
+  <tag k="healthcare:speciality" v="gynaecology"/>
+  <tag k="name" v="Frauenarzt Praxis Reinfeld"/>
+  <tag k="operator" v="Olga Litke"/>
+  <tag k="phone" v="+49 4533 791166"/>
+  <tag k="toilets:wheelchair" v="yes"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="5222715626" visible="true" version="1" changeset="53684447" timestamp="2017-11-11T07:34:07Z" user="Stormarner" uid="502304" lat="53.8314977" lon="10.4934256"/>
+ <node id="5606387613" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8325733" lon="10.4918114"/>
+ <node id="5606387614" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8325407" lon="10.4918633"/>
+ <node id="5606387615" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8325520" lon="10.4918917"/>
+ <node id="5606387616" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8325012" lon="10.4919419"/>
+ <node id="5606387617" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324903" lon="10.4919202"/>
+ <node id="5606387618" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324602" lon="10.4919637"/>
+ <node id="5606387619" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324168" lon="10.4918990"/>
+ <node id="5606387620" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324429" lon="10.4918509"/>
+ <node id="5606388521" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324137" lon="10.4918013"/>
+ <node id="5606388522" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324091" lon="10.4917449"/>
+ <node id="5606388523" visible="true" version="1" changeset="58809176" timestamp="2018-05-09T07:08:24Z" user="Kiekin" uid="3059497" lat="53.8324015" lon="10.4916386"/>
+ <node id="5992641323" visible="true" version="1" changeset="63603461" timestamp="2018-10-17T09:07:24Z" user="Kiekin" uid="3059497" lat="53.8311941" lon="10.4922322"/>
+ <node id="5992641327" visible="true" version="1" changeset="63603461" timestamp="2018-10-17T09:07:24Z" user="Kiekin" uid="3059497" lat="53.8311275" lon="10.4924037"/>
+ <node id="6237869989" visible="true" version="2" changeset="79164589" timestamp="2020-01-03T16:39:46Z" user="melcomsx" uid="313111" lat="53.8322655" lon="10.4913947">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="11-13"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Raiffeisenpassage"/>
+  <tag k="name" v="ZauberNuss Floristik und Dekoration"/>
+  <tag k="phone" v="+49 4533 7973530"/>
+  <tag k="shop" v="florist"/>
+  <tag k="website" v="https://www.zaubernuss-reinfeld.de"/>
+ </node>
+ <node id="6367108203" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8327588" lon="10.4932313"/>
+ <node id="6367108204" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8327240" lon="10.4935809"/>
+ <node id="6367108205" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8326325" lon="10.4935547"/>
+ <node id="6367108206" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8326673" lon="10.4932051"/>
+ <node id="7007700354" visible="true" version="1" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8327500" lon="10.4920589"/>
+ <node id="7007700355" visible="true" version="1" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8327324" lon="10.4920652"/>
+ <node id="7007700356" visible="true" version="1" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8328116" lon="10.4919895"/>
+ <node id="7007700357" visible="true" version="1" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497" lat="53.8328007" lon="10.4919999"/>
+ <node id="7496776172" visible="true" version="1" changeset="84876724" timestamp="2020-05-08T07:53:27Z" user="sunkarab" uid="10252545" lat="53.8325162" lon="10.4935242"/>
+ <node id="7496776173" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497" lat="53.8327831" lon="10.4937303"/>
+ <node id="7496776175" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8317827" lon="10.4941743"/>
+ <node id="7537074206" visible="true" version="2" changeset="128475169" timestamp="2022-11-04T09:55:35Z" user="Kiekin" uid="3059497" lat="53.8314804" lon="10.4909060"/>
+ <node id="7537074207" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8317558" lon="10.4912717"/>
+ <node id="7537074208" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8317948" lon="10.4913191"/>
+ <node id="7537074209" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8318278" lon="10.4913292"/>
+ <node id="7537074210" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8318717" lon="10.4912835"/>
+ <node id="7537074211" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8319207" lon="10.4911650"/>
+ <node id="7537074212" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8319267" lon="10.4910939"/>
+ <node id="7537074213" visible="true" version="1" changeset="85432708" timestamp="2020-05-19T09:55:35Z" user="mundlk" uid="10205154" lat="53.8319027" lon="10.4910126"/>
+ <node id="10113561413" visible="true" version="2" changeset="127993744" timestamp="2022-10-24T12:03:34Z" user="Kiekin" uid="3059497" lat="53.8314692" lon="10.4911111"/>
+ <node id="10113680925" visible="true" version="1" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497" lat="53.8321912" lon="10.4943052">
+  <tag k="addr:housenumber" v="13a"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+ </node>
+ <node id="10115884041" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8370066" lon="10.5051058"/>
+ <node id="10115884043" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8370478" lon="10.5047905"/>
+ <node id="10115884045" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8369401" lon="10.5049789"/>
+ <node id="10115884047" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8367364" lon="10.5045633"/>
+ <node id="10115884048" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8365105" lon="10.5041674"/>
+ <node id="10115884049" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8360181" lon="10.5032605"/>
+ <node id="10115884050" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8355796" lon="10.5024350"/>
+ <node id="10115884051" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8352365" lon="10.5018086"/>
+ <node id="10115884052" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8346972" lon="10.5007946"/>
+ <node id="10115884053" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8343797" lon="10.5002274"/>
+ <node id="10115884054" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8339813" lon="10.4994639"/>
+ <node id="10115884055" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8336461" lon="10.4987994"/>
+ <node id="10115884056" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8332508" lon="10.4980101"/>
+ <node id="10115884057" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8329297" lon="10.4973545"/>
+ <node id="10115884058" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8327224" lon="10.4969077"/>
+ <node id="10115884059" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8326530" lon="10.4967015"/>
+ <node id="10115884060" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8323929" lon="10.4959786"/>
+ <node id="10115884061" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8320561" lon="10.4950390"/>
+ <node id="10115884062" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8317642" lon="10.4942320"/>
+ <node id="10115884063" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8314778" lon="10.4934462"/>
+ <node id="10115884064" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8313585" lon="10.4931490"/>
+ <node id="10115884065" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8312635" lon="10.4929296"/>
+ <node id="10115884066" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8311172" lon="10.4925394"/>
+ <node id="10115884067" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8310838" lon="10.4924669"/>
+ <node id="10115884068" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8310703" lon="10.4924589"/>
+ <node id="10115884069" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8310483" lon="10.4924598"/>
+ <node id="10115884070" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8310347" lon="10.4924846"/>
+ <node id="10115884071" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8308781" lon="10.4930455"/>
+ <node id="10115884072" visible="true" version="1" changeset="127822317" timestamp="2022-10-20T07:10:37Z" user="Kiekin" uid="3059497" lat="53.8307391" lon="10.4935838"/>
+ <node id="10130456622" visible="true" version="1" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8335608" lon="10.4934734"/>
+ <node id="10130456623" visible="true" version="1" changeset="128088179" timestamp="2022-10-26T14:39:09Z" user="Kiekin" uid="3059497" lat="53.8337450" lon="10.4935945"/>
+ <node id="10209478675" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8320604" lon="10.4917198">
+  <tag k="addr:housenumber" v="3d"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="10209478676" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8322902" lon="10.4918139">
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="7"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="amenity" v="bank"/>
+  <tag k="atm" v="yes"/>
+  <tag k="name" v="Volksbank Stormarn"/>
+  <tag k="wheelchair" v="yes"/>
+ </node>
+ <node id="10209478677" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324082" lon="10.4919506"/>
+ <node id="10209478678" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8323910" lon="10.4916405"/>
+ <node id="10209478679" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325097" lon="10.4920824"/>
+ <node id="10209478680" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324769" lon="10.4919845"/>
+ <node id="10209478681" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8314280" lon="10.4912010"/>
+ <node id="10209478682" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8313721" lon="10.4913628"/>
+ <node id="10209478683" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8312939" lon="10.4916609"/>
+ <node id="10209478684" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8312039" lon="10.4919775"/>
+ <node id="10209478685" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8311916" lon="10.4920475"/>
+ <node id="10209478686" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8311907" lon="10.4920938"/>
+ <node id="10209478687" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8312016" lon="10.4921377"/>
+ <node id="10209478688" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8312171" lon="10.4921631"/>
+ <node id="10209478689" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8312457" lon="10.4921762"/>
+ <node id="10209478690" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8316112" lon="10.4922286"/>
+ <node id="10209478691" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8318958" lon="10.4922655"/>
+ <node id="10209478692" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8319161" lon="10.4922663"/>
+ <node id="10209478693" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8319990" lon="10.4922617"/>
+ <node id="10209478694" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8322085" lon="10.4922108"/>
+ <node id="10209478695" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8322390" lon="10.4921639"/>
+ <node id="10209478696" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324130" lon="10.4920044"/>
+ <node id="10209478697" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324299" lon="10.4919913"/>
+ <node id="10209478698" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8324622" lon="10.4919975"/>
+ <node id="10209478699" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325166" lon="10.4919483"/>
+ <node id="10209478700" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8328455" lon="10.4916406"/>
+ <node id="10209478701" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8330036" lon="10.4914806"/>
+ <node id="10209478702" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8331181" lon="10.4913736"/>
+ <node id="10209478703" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8332027" lon="10.4913004"/>
+ <node id="10209478704" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8332636" lon="10.4912711"/>
+ <node id="10209478705" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333127" lon="10.4912411"/>
+ <node id="10209478706" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333499" lon="10.4911995"/>
+ <node id="10209478707" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333631" lon="10.4911594"/>
+ <node id="10209478708" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333781" lon="10.4910816"/>
+ <node id="10209478709" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8335036" lon="10.4900934"/>
+ <node id="10209478710" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8335036" lon="10.4899902"/>
+ <node id="10209478711" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8334913" lon="10.4898939"/>
+ <node id="10209478712" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333608" lon="10.4894934"/>
+ <node id="10209478713" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333349" lon="10.4894333"/>
+ <node id="10209478714" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8333049" lon="10.4894017"/>
+ <node id="10209478715" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8332758" lon="10.4893886"/>
+ <node id="10209478716" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8332449" lon="10.4894017"/>
+ <node id="10209511617" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8326863" lon="10.4899440"/>
+ <node id="10209511618" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8325003" lon="10.4901205"/>
+ <node id="10209511619" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8323444" lon="10.4902559"/>
+ <node id="10209511620" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8322517" lon="10.4903121"/>
+ <node id="10209511621" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8321503" lon="10.4903545"/>
+ <node id="10209511622" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8321282" lon="10.4903550"/>
+ <node id="10209511623" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8319571" lon="10.4903530"/>
+ <node id="10209511624" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8318590" lon="10.4903437"/>
+ <node id="10209511625" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8318330" lon="10.4903514"/>
+ <node id="10209511626" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8318053" lon="10.4903645"/>
+ <node id="10209511627" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8317694" lon="10.4904131"/>
+ <node id="10209511628" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8316994" lon="10.4905871"/>
+ <node id="10209511629" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8316926" lon="10.4906264"/>
+ <node id="10209511630" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8315325" lon="10.4909752"/>
+ <node id="10209511631" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497" lat="53.8323994" lon="10.4916127"/>
+ <node id="10304029774" visible="true" version="1" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497" lat="53.8325357" lon="10.4923554">
+  <tag k="addr:housenumber" v="6"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="10304029775" visible="true" version="1" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497" lat="53.8325990" lon="10.4922615">
+  <tag k="addr:housenumber" v="8"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+ </node>
+ <node id="10304029776" visible="true" version="1" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497" lat="53.8323678" lon="10.4926990"/>
+ <node id="10304029777" visible="true" version="1" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497" lat="53.8325247" lon="10.4930071"/>
+ <node id="11172082905" visible="true" version="1" changeset="140900926" timestamp="2023-09-06T15:41:35Z" user="marbledrop" uid="14404071" lat="53.8321709" lon="10.4913794">
+  <tag k="check_date" v="2023-09-06"/>
+  <tag k="emergency" v="fire_hydrant"/>
+  <tag k="fire_hydrant:type" v="underground"/>
+  <tag k="note" v="no sign"/>
+ </node>
+ <node id="12179359960" visible="true" version="1" changeset="156666890" timestamp="2024-09-15T23:37:14Z" user="Speicherplatz" uid="20074837" lat="53.8310047" lon="10.4925919"/>
+ <node id="12343720984" visible="true" version="1" changeset="159168954" timestamp="2024-11-15T12:42:24Z" user="phobie" uid="26492" lat="53.8324639" lon="10.4960596"/>
+ <way id="23601646" visible="true" version="16" changeset="185944391" timestamp="2026-07-18T08:07:52Z" user="ChrisFromRV" uid="11081786">
+  <nd ref="255596161"/>
+  <nd ref="5992641323"/>
+  <nd ref="4561333777"/>
+  <nd ref="4891693072"/>
+  <nd ref="255596178"/>
+  <nd ref="255596228"/>
+  <nd ref="255596185"/>
+  <nd ref="255596179"/>
+  <nd ref="4897739855"/>
+  <nd ref="255596180"/>
+  <nd ref="2778245084"/>
+  <nd ref="1795474316"/>
+  <nd ref="255596181"/>
+  <nd ref="1792837903"/>
+  <nd ref="2207057630"/>
+  <nd ref="2917885600"/>
+  <nd ref="255596182"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lanes:forward" v="1"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="maxspeed:type" v="DE:zone30"/>
+  <tag k="name" v="Friedrich-Ebert-Straße"/>
+  <tag k="source:maxspeed" v="DE:zone30"/>
+  <tag k="zone:traffic" v="DE:urban"/>
+ </way>
+ <way id="23601648" visible="true" version="17" changeset="169215550" timestamp="2025-07-20T21:28:35Z" user="Mathias Klein" uid="31911">
+  <nd ref="255596190"/>
+  <nd ref="255596192"/>
+  <nd ref="7496776173"/>
+  <nd ref="255596193"/>
+  <nd ref="255596194"/>
+  <nd ref="255596195"/>
+  <nd ref="255596196"/>
+  <nd ref="255596197"/>
+  <nd ref="255596198"/>
+  <nd ref="256937374"/>
+  <nd ref="258408368"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lane_markings" v="no"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="maxspeed:type" v="DE:zone30"/>
+  <tag k="name" v="Kieler Straße"/>
+  <tag k="source:maxspeed" v="DE:zone30"/>
+  <tag k="surface" v="asphalt"/>
+  <tag k="zone:traffic" v="DE:urban"/>
+ </way>
+ <way id="23601656" visible="true" version="20" changeset="169215550" timestamp="2025-07-20T21:28:35Z" user="Mathias Klein" uid="31911">
+  <nd ref="255596160"/>
+  <nd ref="5992641327"/>
+  <nd ref="4561333778"/>
+  <nd ref="5222715626"/>
+  <nd ref="255596220"/>
+  <nd ref="7496776175"/>
+  <nd ref="256306417"/>
+  <nd ref="12343720984"/>
+  <nd ref="256937433"/>
+  <nd ref="3193973937"/>
+  <nd ref="256306419"/>
+  <nd ref="2917885598"/>
+  <nd ref="256306420"/>
+  <nd ref="2919242914"/>
+  <nd ref="256306421"/>
+  <nd ref="2919242916"/>
+  <nd ref="256306422"/>
+  <nd ref="256306423"/>
+  <nd ref="256306424"/>
+  <nd ref="10115884043"/>
+  <nd ref="2247641927"/>
+  <nd ref="256306429"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes:backward" v="1"/>
+  <tag k="lanes:forward" v="1"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="maxspeed:type" v="DE:zone30"/>
+  <tag k="name" v="Bischofsteicher Weg"/>
+  <tag k="smoothness" v="excellent"/>
+  <tag k="source:maxspeed" v="DE:zone30"/>
+  <tag k="zone:traffic" v="DE:urban"/>
+ </way>
+ <way id="23611860" visible="true" version="7" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497">
+  <nd ref="10113561413"/>
+  <nd ref="1792837881"/>
+  <nd ref="255729765"/>
+  <tag k="highway" v="pedestrian"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Raiffeisenpassage"/>
+  <tag k="surface" v="paving_stones"/>
+ </way>
+ <way id="23726232" visible="true" version="5" changeset="132715829" timestamp="2023-02-18T13:57:25Z" user="Øli" uid="18516814">
+  <nd ref="255596197"/>
+  <nd ref="256937405"/>
+  <nd ref="256937407"/>
+  <nd ref="256937409"/>
+  <nd ref="256937411"/>
+  <nd ref="2917887301"/>
+  <nd ref="255596191"/>
+  <tag k="highway" v="footway"/>
+  <tag k="name" v="Dükerstieg"/>
+  <tag k="surface" v="paving_stones"/>
+ </way>
+ <way id="23741781" visible="true" version="4" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="4891693072"/>
+  <nd ref="10209478692"/>
+  <nd ref="4891693071"/>
+  <nd ref="255729765"/>
+  <tag k="access" v="private"/>
+  <tag k="foot" v="yes"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="parking_aisle"/>
+ </way>
+ <way id="23741784" visible="true" version="5" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="255596180"/>
+  <nd ref="10209478699"/>
+  <nd ref="1794240218"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="parking_aisle"/>
+ </way>
+ <way id="23741785" visible="true" version="5" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="10209478694"/>
+  <nd ref="1787672555"/>
+  <nd ref="1793471780"/>
+  <nd ref="257134311"/>
+  <tag k="highway" v="pedestrian"/>
+  <tag k="name" v="Raiffeisenpassage"/>
+ </way>
+ <way id="23742044" visible="true" version="7" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="257144604"/>
+  <nd ref="10209511618"/>
+  <nd ref="4891707218"/>
+  <nd ref="10209478700"/>
+  <nd ref="255596181"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="23802511" visible="true" version="13" changeset="169215550" timestamp="2025-07-20T21:28:35Z" user="Mathias Klein" uid="31911">
+  <nd ref="255596185"/>
+  <nd ref="255596187"/>
+  <nd ref="255596189"/>
+  <nd ref="255596190"/>
+  <nd ref="2917885597"/>
+  <nd ref="2778245077"/>
+  <nd ref="255596191"/>
+  <nd ref="10130456622"/>
+  <nd ref="267346099"/>
+  <nd ref="10130456623"/>
+  <nd ref="255729771"/>
+  <nd ref="2917887307"/>
+  <nd ref="256937368"/>
+  <nd ref="256937425"/>
+  <tag k="highway" v="residential"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="maxspeed:type" v="DE:zone30"/>
+  <tag k="name" v="Berliner Straße"/>
+  <tag k="source:maxspeed" v="DE:zone30"/>
+  <tag k="zone:traffic" v="DE:urban"/>
+ </way>
+ <way id="23895457" visible="true" version="4" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="10209478696"/>
+  <nd ref="1793471783"/>
+  <nd ref="257134327"/>
+  <tag k="highway" v="pedestrian"/>
+  <tag k="name" v="Raiffeisenpassage"/>
+ </way>
+ <way id="24233234" visible="true" version="6" changeset="159900151" timestamp="2024-12-03T23:31:43Z" user="sundew_repair" uid="15763635">
+  <nd ref="10115884072"/>
+  <nd ref="10115884071"/>
+  <nd ref="12179359960"/>
+  <nd ref="10115884070"/>
+  <nd ref="10115884069"/>
+  <nd ref="10115884068"/>
+  <nd ref="10115884067"/>
+  <nd ref="10115884066"/>
+  <nd ref="10115884065"/>
+  <nd ref="10115884064"/>
+  <nd ref="10115884063"/>
+  <nd ref="10115884062"/>
+  <nd ref="10115884061"/>
+  <nd ref="10115884060"/>
+  <nd ref="10115884059"/>
+  <nd ref="10115884058"/>
+  <nd ref="10115884057"/>
+  <nd ref="10115884056"/>
+  <nd ref="10115884055"/>
+  <nd ref="10115884054"/>
+  <nd ref="10115884053"/>
+  <nd ref="10115884052"/>
+  <nd ref="10115884051"/>
+  <nd ref="10115884050"/>
+  <nd ref="10115884049"/>
+  <nd ref="10115884048"/>
+  <nd ref="10115884047"/>
+  <nd ref="262384862"/>
+  <nd ref="10115884045"/>
+  <nd ref="10115884041"/>
+  <nd ref="979855639"/>
+  <nd ref="262384851"/>
+  <tag k="bicycle" v="no"/>
+  <tag k="footway" v="sidewalk"/>
+  <tag k="highway" v="footway"/>
+  <tag k="horse" v="no"/>
+  <tag k="surface" v="paving_stones"/>
+  <tag k="width" v="1.5"/>
+ </way>
+ <way id="24593330" visible="true" version="6" changeset="146996261" timestamp="2024-02-02T18:31:47Z" user="user_4127505" uid="4127505">
+  <nd ref="255596187"/>
+  <nd ref="10304029776"/>
+  <nd ref="267346101"/>
+  <nd ref="2919242911"/>
+  <nd ref="267346102"/>
+  <nd ref="1786506869"/>
+  <tag k="highway" v="service"/>
+  <tag k="maxspeed" v="30"/>
+  <tag k="name" v="Berliner Straße"/>
+ </way>
+ <way id="166502774" visible="true" version="3" changeset="144302926" timestamp="2023-11-21T21:22:57Z" user="biketeur" uid="173981">
+  <nd ref="1779441014"/>
+  <nd ref="1779441017"/>
+  <nd ref="1779441024"/>
+  <nd ref="1779441023"/>
+  <nd ref="1779441014"/>
+  <tag k="addr:housenumber" v="1"/>
+  <tag k="addr:street" v="Dükerstieg"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166502851" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:22:58Z" user="biketeur" uid="173981">
+  <nd ref="1779441017"/>
+  <nd ref="1779441018"/>
+  <nd ref="1779441025"/>
+  <nd ref="1779441024"/>
+  <nd ref="1779441017"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Dükerstieg"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166502873" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:23:00Z" user="biketeur" uid="173981">
+  <nd ref="1779441018"/>
+  <nd ref="1779441020"/>
+  <nd ref="1779441026"/>
+  <nd ref="1779441025"/>
+  <nd ref="1779441018"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Dükerstieg"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166502883" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:23:02Z" user="biketeur" uid="173981">
+  <nd ref="1779441020"/>
+  <nd ref="1779441021"/>
+  <nd ref="1779441027"/>
+  <nd ref="1779441026"/>
+  <nd ref="1779441020"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="7"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Dükerstieg"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166502888" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:23:03Z" user="biketeur" uid="173981">
+  <nd ref="1779441021"/>
+  <nd ref="1779441022"/>
+  <nd ref="1779441028"/>
+  <nd ref="1779441027"/>
+  <nd ref="1779441021"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="9"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Dükerstieg"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166513377" visible="true" version="7" changeset="57888946" timestamp="2018-04-07T11:26:38Z" user="Stormarner" uid="502304">
+  <nd ref="2721215982"/>
+  <nd ref="1779576381"/>
+  <nd ref="1779576383"/>
+  <nd ref="259157207"/>
+  <nd ref="4561333774"/>
+  <nd ref="1779576384"/>
+  <nd ref="259157209"/>
+  <nd ref="1779576390"/>
+  <nd ref="2931966074"/>
+  <nd ref="2931966097"/>
+  <nd ref="1779576395"/>
+  <nd ref="1779576388"/>
+  <nd ref="2931966077"/>
+  <nd ref="2931966090"/>
+  <nd ref="1779576386"/>
+  <nd ref="1779576382"/>
+  <nd ref="1779576379"/>
+  <nd ref="1779576378"/>
+  <nd ref="1779576377"/>
+  <nd ref="1779576376"/>
+  <nd ref="1779576374"/>
+  <nd ref="1779576368"/>
+  <nd ref="1779576369"/>
+  <nd ref="1779576365"/>
+  <nd ref="1779576364"/>
+  <nd ref="1779576367"/>
+  <nd ref="2931966088"/>
+  <nd ref="1779576366"/>
+  <nd ref="2931966075"/>
+  <nd ref="2931966083"/>
+  <nd ref="2931966087"/>
+  <nd ref="2931966081"/>
+  <nd ref="2931966082"/>
+  <nd ref="2931966079"/>
+  <nd ref="2931966080"/>
+  <nd ref="1779576370"/>
+  <nd ref="2931966089"/>
+  <nd ref="1779576373"/>
+  <nd ref="2931966073"/>
+  <nd ref="2721215982"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="166513384" visible="true" version="7" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="1779576374"/>
+  <nd ref="1779576368"/>
+  <nd ref="1779576369"/>
+  <nd ref="1779576365"/>
+  <nd ref="257134324"/>
+  <nd ref="1787672546"/>
+  <nd ref="1787672552"/>
+  <nd ref="257134311"/>
+  <nd ref="10209478678"/>
+  <nd ref="257134327"/>
+  <nd ref="5606388523"/>
+  <nd ref="1794240218"/>
+  <nd ref="1792837900"/>
+  <nd ref="1779576386"/>
+  <nd ref="1779576382"/>
+  <nd ref="1779576379"/>
+  <nd ref="1779576378"/>
+  <nd ref="1779576377"/>
+  <nd ref="1779576376"/>
+  <nd ref="1779576374"/>
+  <tag k="area" v="yes"/>
+  <tag k="highway" v="pedestrian"/>
+  <tag k="name" v="Raiffeisenpassage"/>
+ </way>
+ <way id="166618925" visible="true" version="2" changeset="26867132" timestamp="2014-11-18T15:58:30Z" user="Zartbitter" uid="40397">
+  <nd ref="1780549990"/>
+  <nd ref="1780549992"/>
+  <nd ref="1780549991"/>
+  <nd ref="1780549989"/>
+  <nd ref="1780549990"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="1"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="166618952" visible="true" version="3" changeset="144302926" timestamp="2023-11-21T21:26:45Z" user="biketeur" uid="173981">
+  <nd ref="1780549994"/>
+  <nd ref="1780549996"/>
+  <nd ref="1780549995"/>
+  <nd ref="1780549993"/>
+  <nd ref="1780549994"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166618954" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:26:47Z" user="biketeur" uid="173981">
+  <nd ref="1780549996"/>
+  <nd ref="1780549998"/>
+  <nd ref="1780549997"/>
+  <nd ref="1780549995"/>
+  <nd ref="1780549996"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="166618956" visible="true" version="4" changeset="144302926" timestamp="2023-11-21T21:26:53Z" user="biketeur" uid="173981">
+  <nd ref="1780549998"/>
+  <nd ref="1780550000"/>
+  <nd ref="1780549999"/>
+  <nd ref="1780549997"/>
+  <nd ref="1780549998"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="7"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+  <tag k="roof:shape" v="gabled"/>
+ </way>
+ <way id="167245547" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:30Z" user="Zartbitter" uid="40397">
+  <nd ref="1786506863"/>
+  <nd ref="1787321193"/>
+  <nd ref="1786506861"/>
+  <nd ref="1787321201"/>
+  <nd ref="1787321203"/>
+  <nd ref="1787321206"/>
+  <nd ref="1787321204"/>
+  <nd ref="1787321207"/>
+  <nd ref="1786506863"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="10"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245549" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:31Z" user="Zartbitter" uid="40397">
+  <nd ref="1786506865"/>
+  <nd ref="1787321196"/>
+  <nd ref="1786506863"/>
+  <nd ref="1787321207"/>
+  <nd ref="1786506868"/>
+  <nd ref="1787321210"/>
+  <nd ref="1787321209"/>
+  <nd ref="1787321211"/>
+  <nd ref="1787321216"/>
+  <nd ref="1786506871"/>
+  <nd ref="1786506865"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="10a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245551" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:31Z" user="Zartbitter" uid="40397">
+  <nd ref="1786506875"/>
+  <nd ref="1787321217"/>
+  <nd ref="1787321219"/>
+  <nd ref="1786506880"/>
+  <nd ref="1787321221"/>
+  <nd ref="1787321226"/>
+  <nd ref="1786506886"/>
+  <nd ref="1787321223"/>
+  <nd ref="1786506881"/>
+  <nd ref="1787321220"/>
+  <nd ref="1786506875"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245552" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:31Z" user="Zartbitter" uid="40397">
+  <nd ref="1787321221"/>
+  <nd ref="1787321224"/>
+  <nd ref="1787321225"/>
+  <nd ref="1786506887"/>
+  <nd ref="1787321229"/>
+  <nd ref="1787321231"/>
+  <nd ref="1787321233"/>
+  <nd ref="1787321230"/>
+  <nd ref="1787321228"/>
+  <nd ref="1787321226"/>
+  <nd ref="1787321221"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="12a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245554" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:32Z" user="Zartbitter" uid="40397">
+  <nd ref="1787321229"/>
+  <nd ref="1786506892"/>
+  <nd ref="1786506893"/>
+  <nd ref="1787321234"/>
+  <nd ref="1786506891"/>
+  <nd ref="1787321231"/>
+  <nd ref="1787321229"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="12b"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245555" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:25Z" user="biketeur" uid="173981">
+  <nd ref="1786506884"/>
+  <nd ref="1786506888"/>
+  <nd ref="1786506890"/>
+  <nd ref="1786506889"/>
+  <nd ref="1786506884"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="2"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245557" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:24Z" user="biketeur" uid="173981">
+  <nd ref="1786506882"/>
+  <nd ref="1786506884"/>
+  <nd ref="1786506889"/>
+  <nd ref="1786506885"/>
+  <nd ref="1786506882"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="2a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245559" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:21Z" user="biketeur" uid="173981">
+  <nd ref="1786506878"/>
+  <nd ref="1786506882"/>
+  <nd ref="1786506885"/>
+  <nd ref="1786506883"/>
+  <nd ref="1786506878"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="4"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245560" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:19Z" user="biketeur" uid="173981">
+  <nd ref="1786506876"/>
+  <nd ref="1786506878"/>
+  <nd ref="1786506883"/>
+  <nd ref="1786506879"/>
+  <nd ref="1786506876"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="4a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245563" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:17Z" user="biketeur" uid="173981">
+  <nd ref="1786506873"/>
+  <nd ref="1786506876"/>
+  <nd ref="1786506879"/>
+  <nd ref="1786506877"/>
+  <nd ref="1786506873"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="4b"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245565" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:15Z" user="biketeur" uid="173981">
+  <nd ref="1786506870"/>
+  <nd ref="1786506873"/>
+  <nd ref="1786506877"/>
+  <nd ref="1786506874"/>
+  <nd ref="1786506870"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="6"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245567" visible="true" version="3" changeset="144302908" timestamp="2023-11-21T21:27:13Z" user="biketeur" uid="173981">
+  <nd ref="1786506867"/>
+  <nd ref="1786506870"/>
+  <nd ref="1786506874"/>
+  <nd ref="1786506872"/>
+  <nd ref="1786506867"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="6a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="167245568" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:35Z" user="Zartbitter" uid="40397">
+  <nd ref="1786506860"/>
+  <nd ref="1787321180"/>
+  <nd ref="1786506859"/>
+  <nd ref="1786506862"/>
+  <nd ref="1787321198"/>
+  <nd ref="1786506864"/>
+  <nd ref="1787321197"/>
+  <nd ref="1786506860"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="8"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167245569" visible="true" version="3" changeset="26867132" timestamp="2014-11-18T15:58:35Z" user="Zartbitter" uid="40397">
+  <nd ref="1786506861"/>
+  <nd ref="1787321187"/>
+  <nd ref="1786506860"/>
+  <nd ref="1787321197"/>
+  <nd ref="1787321200"/>
+  <nd ref="1787321202"/>
+  <nd ref="1786506866"/>
+  <nd ref="1787321201"/>
+  <nd ref="1786506861"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="8a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Berliner Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167322454" visible="true" version="1" changeset="11895578" timestamp="2012-06-14T13:57:53Z" user="Volka" uid="32762">
+  <nd ref="1787321181"/>
+  <nd ref="1787321185"/>
+  <nd ref="1787321179"/>
+  <nd ref="1787321178"/>
+  <nd ref="1787321181"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167322456" visible="true" version="5" changeset="49190947" timestamp="2017-06-02T09:54:43Z" user="Kiekin" uid="3059497">
+  <nd ref="1787321183"/>
+  <nd ref="1787321192"/>
+  <nd ref="1787321174"/>
+  <nd ref="1787321176"/>
+  <nd ref="1787321171"/>
+  <nd ref="1787321169"/>
+  <nd ref="1787321183"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="2"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167322457" visible="true" version="2" changeset="127767972" timestamp="2022-10-19T08:58:55Z" user="Kiekin" uid="3059497">
+  <nd ref="1787321184"/>
+  <nd ref="1787321205"/>
+  <nd ref="1787321208"/>
+  <nd ref="1787321195"/>
+  <nd ref="1787321184"/>
+  <tag k="addr:housenumber" v="4"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167322458" visible="true" version="5" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497">
+  <nd ref="1787321143"/>
+  <nd ref="1787321146"/>
+  <nd ref="1787321155"/>
+  <nd ref="1787321163"/>
+  <nd ref="1787321167"/>
+  <nd ref="1787321170"/>
+  <nd ref="1787321175"/>
+  <nd ref="1787321173"/>
+  <nd ref="1787321162"/>
+  <nd ref="1787321150"/>
+  <nd ref="1787321147"/>
+  <nd ref="1788331461"/>
+  <nd ref="1787321143"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="1"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="hotel"/>
+  <tag k="wheelchair" v="no"/>
+ </way>
+ <way id="167368919" visible="true" version="2" changeset="11940230" timestamp="2012-06-18T18:37:24Z" user="Volka" uid="32762">
+  <nd ref="1787672555"/>
+  <nd ref="1787672542"/>
+  <nd ref="1787672539"/>
+  <nd ref="1787672550"/>
+  <nd ref="1787672549"/>
+  <nd ref="1787672544"/>
+  <nd ref="1787672546"/>
+  <nd ref="1787672552"/>
+  <nd ref="257134311"/>
+  <nd ref="1793471780"/>
+  <nd ref="1787672555"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368920" visible="true" version="5" changeset="44509059" timestamp="2016-12-19T07:29:17Z" user="Lübeck" uid="55462">
+  <nd ref="1787672537"/>
+  <nd ref="1787672532"/>
+  <nd ref="2753543548"/>
+  <nd ref="1787672519"/>
+  <nd ref="2206960201"/>
+  <nd ref="1787672537"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="1b"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368922" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:17Z" user="Lübeck" uid="55462">
+  <nd ref="1787672518"/>
+  <nd ref="1787672514"/>
+  <nd ref="2206960192"/>
+  <nd ref="2206960191"/>
+  <nd ref="1787672518"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="1"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368924" visible="true" version="3" changeset="77509467" timestamp="2019-11-25T08:55:49Z" user="Kiekin" uid="3059497">
+  <nd ref="1787672578"/>
+  <nd ref="1787672585"/>
+  <nd ref="7007700357"/>
+  <nd ref="7007700356"/>
+  <nd ref="1787672590"/>
+  <nd ref="1787672582"/>
+  <nd ref="7007700354"/>
+  <nd ref="7007700355"/>
+  <nd ref="1787672578"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="10"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368928" visible="true" version="2" changeset="19934012" timestamp="2014-01-11T12:41:06Z" user="jbhh12" uid="47013">
+  <nd ref="1787672592"/>
+  <nd ref="1787672597"/>
+  <nd ref="1787672595"/>
+  <nd ref="1787672587"/>
+  <nd ref="1787672592"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368936" visible="true" version="3" changeset="44509059" timestamp="2016-12-19T07:29:18Z" user="Lübeck" uid="55462">
+  <nd ref="1787672534"/>
+  <nd ref="2206960206"/>
+  <nd ref="2206960197"/>
+  <nd ref="2206960196"/>
+  <nd ref="2206960205"/>
+  <nd ref="2206960204"/>
+  <nd ref="1787672537"/>
+  <nd ref="1787672534"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="1a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167368947" visible="true" version="3" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497">
+  <nd ref="1787672557"/>
+  <nd ref="1787672559"/>
+  <nd ref="1787672560"/>
+  <nd ref="1787672563"/>
+  <nd ref="1787672579"/>
+  <nd ref="1787672565"/>
+  <nd ref="1787672567"/>
+  <nd ref="1787672562"/>
+  <nd ref="1787672557"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="167437636" visible="true" version="1" changeset="11902573" timestamp="2012-06-15T08:47:41Z" user="Volka" uid="32762">
+  <nd ref="257134324"/>
+  <nd ref="1788331464"/>
+  <nd ref="255729765"/>
+  <tag k="highway" v="pedestrian"/>
+  <tag k="name" v="Raiffeisenpassage"/>
+ </way>
+ <way id="167958065" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="1792837903"/>
+  <nd ref="1792837905"/>
+  <nd ref="1792837913"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="parking_aisle"/>
+ </way>
+ <way id="168037123" visible="true" version="3" changeset="19934012" timestamp="2014-01-11T12:41:43Z" user="jbhh12" uid="47013">
+  <nd ref="1793471790"/>
+  <nd ref="1793471785"/>
+  <nd ref="1793471788"/>
+  <nd ref="1793471792"/>
+  <nd ref="1793471790"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="8a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="168037124" visible="true" version="3" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="1793471780"/>
+  <nd ref="10209478677"/>
+  <nd ref="10209478678"/>
+  <nd ref="257134311"/>
+  <nd ref="1793471780"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:country" v="DE"/>
+  <tag k="addr:housenumber" v="7"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="commercial"/>
+  <tag k="wheelchair" v="yes"/>
+ </way>
+ <way id="168255788" visible="true" version="1" changeset="11957162" timestamp="2012-06-20T10:44:53Z" user="Volka" uid="32762">
+  <nd ref="1795474316"/>
+  <nd ref="1795474323"/>
+  <nd ref="1795474332"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+ </way>
+ <way id="210620036" visible="true" version="1" changeset="15397671" timestamp="2013-03-17T16:38:37Z" user="t_woelk" uid="52754">
+  <nd ref="2206960203"/>
+  <nd ref="2206960213"/>
+  <nd ref="2206960221"/>
+  <nd ref="2206960217"/>
+  <nd ref="2206960203"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="210620079" visible="true" version="2" changeset="21398537" timestamp="2014-03-30T11:15:20Z" user="t_woelk" uid="52754">
+  <nd ref="2206960168"/>
+  <nd ref="2206960158"/>
+  <nd ref="2206960174"/>
+  <nd ref="2206960181"/>
+  <nd ref="2753543565"/>
+  <nd ref="2206960168"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="210620129" visible="true" version="3" changeset="52887528" timestamp="2017-10-13T11:10:27Z" user="Stormarner" uid="502304">
+  <nd ref="2206960190"/>
+  <nd ref="2206960180"/>
+  <nd ref="2206960229"/>
+  <nd ref="2206960253"/>
+  <nd ref="2206960245"/>
+  <nd ref="2206960222"/>
+  <nd ref="2206960190"/>
+  <tag k="building" v="garages"/>
+ </way>
+ <way id="210629286" visible="true" version="4" changeset="52953820" timestamp="2017-10-15T12:21:57Z" user="Stormarner" uid="502304">
+  <nd ref="2207057538"/>
+  <nd ref="2207057546"/>
+  <nd ref="2207057517"/>
+  <nd ref="2207057507"/>
+  <nd ref="2207057538"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="11"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="garage"/>
+  <tag k="capacity" v="2"/>
+ </way>
+ <way id="210629297" visible="true" version="1" changeset="15398672" timestamp="2013-03-17T17:51:07Z" user="t_woelk" uid="52754">
+  <nd ref="2207057597"/>
+  <nd ref="2207057606"/>
+  <nd ref="2207057609"/>
+  <nd ref="2207057600"/>
+  <nd ref="2207057597"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="210629302" visible="true" version="3" changeset="23225171" timestamp="2014-06-27T17:10:37Z" user="Lübeck" uid="55462">
+  <nd ref="2207057610"/>
+  <nd ref="2207057597"/>
+  <nd ref="2207057595"/>
+  <nd ref="2207057608"/>
+  <nd ref="2207057610"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="15"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="210629316" visible="true" version="4" changeset="52953820" timestamp="2017-10-15T12:21:56Z" user="Stormarner" uid="502304">
+  <nd ref="2207057469"/>
+  <nd ref="2207057457"/>
+  <nd ref="2207057493"/>
+  <nd ref="2207057510"/>
+  <nd ref="2207057469"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="9"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="house"/>
+ </way>
+ <way id="210629334" visible="true" version="3" changeset="23225171" timestamp="2014-06-27T17:10:36Z" user="Lübeck" uid="55462">
+  <nd ref="2207057587"/>
+  <nd ref="2207057572"/>
+  <nd ref="2207057567"/>
+  <nd ref="2207057571"/>
+  <nd ref="2207057568"/>
+  <nd ref="2207057580"/>
+  <nd ref="2207057587"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Friedrich-Ebert-Straße"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="270312090" visible="true" version="5" changeset="53201581" timestamp="2017-10-24T08:50:40Z" user="Stormarner" uid="502304">
+  <nd ref="2753543574"/>
+  <nd ref="4561333770"/>
+  <nd ref="2753543565"/>
+  <nd ref="2206960168"/>
+  <nd ref="2753543580"/>
+  <nd ref="2753543548"/>
+  <nd ref="1787672532"/>
+  <nd ref="4561333771"/>
+  <nd ref="2753543574"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="5a"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Bahnhofstraße"/>
+  <tag k="building" v="yes"/>
+  <tag k="start_date" v="2013"/>
+  <tag k="website" v="http://www.gpr-reinfeld.de"/>
+ </way>
+ <way id="272812450" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305026"/>
+  <nd ref="2777305096"/>
+  <nd ref="2777305091"/>
+  <nd ref="2777305412"/>
+  <nd ref="2777305130"/>
+  <nd ref="2777305223"/>
+  <nd ref="2777305026"/>
+  <tag k="addr:housenumber" v="11"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812452" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305346"/>
+  <nd ref="2777305240"/>
+  <nd ref="2777305322"/>
+  <nd ref="2777305326"/>
+  <nd ref="2777305346"/>
+  <tag k="addr:housenumber" v="7"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812458" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:53Z" user="t_woelk" uid="52754">
+  <nd ref="2777305363"/>
+  <nd ref="2777305373"/>
+  <nd ref="2777305390"/>
+  <nd ref="2777305070"/>
+  <nd ref="2777305363"/>
+  <tag k="building" v="garage"/>
+ </way>
+ <way id="272812460" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305382"/>
+  <nd ref="2777305312"/>
+  <nd ref="2777305105"/>
+  <nd ref="2777305042"/>
+  <nd ref="2777305382"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812470" visible="true" version="2" changeset="58761177" timestamp="2018-05-07T14:53:24Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305031"/>
+  <nd ref="2777305041"/>
+  <nd ref="2777305171"/>
+  <nd ref="2777305178"/>
+  <nd ref="2777305031"/>
+  <tag k="addr:housenumber" v="10"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812475" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:54Z" user="t_woelk" uid="52754">
+  <nd ref="2777305328"/>
+  <nd ref="2777305345"/>
+  <nd ref="2777305141"/>
+  <nd ref="2777305330"/>
+  <nd ref="2777305328"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812477" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:54Z" user="t_woelk" uid="52754">
+  <nd ref="2777305337"/>
+  <nd ref="2777305104"/>
+  <nd ref="2777305360"/>
+  <nd ref="2777305293"/>
+  <nd ref="2777305337"/>
+  <tag k="building" v="garage"/>
+ </way>
+ <way id="272812478" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:54Z" user="t_woelk" uid="52754">
+  <nd ref="2777305235"/>
+  <nd ref="2777305062"/>
+  <nd ref="2777305039"/>
+  <nd ref="2777305212"/>
+  <nd ref="2777305235"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812479" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305304"/>
+  <nd ref="2777305099"/>
+  <nd ref="2777305266"/>
+  <nd ref="2777305092"/>
+  <nd ref="2777305384"/>
+  <nd ref="2777305050"/>
+  <nd ref="2777305030"/>
+  <nd ref="2777305214"/>
+  <nd ref="2777305304"/>
+  <tag k="addr:housenumber" v="9"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812485" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:55Z" user="t_woelk" uid="52754">
+  <nd ref="2777305076"/>
+  <nd ref="2777305379"/>
+  <nd ref="2777305356"/>
+  <nd ref="2777305148"/>
+  <nd ref="2777305076"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812486" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305262"/>
+  <nd ref="2777305117"/>
+  <nd ref="2777305411"/>
+  <nd ref="2777305352"/>
+  <nd ref="2777305262"/>
+  <tag k="addr:housenumber" v="5a"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812497" visible="true" version="2" changeset="58761177" timestamp="2018-05-07T14:53:24Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305191"/>
+  <nd ref="2777305264"/>
+  <nd ref="2777305162"/>
+  <nd ref="2777305183"/>
+  <nd ref="2777305191"/>
+  <tag k="addr:housenumber" v="8"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812498" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:55Z" user="t_woelk" uid="52754">
+  <nd ref="2777305180"/>
+  <nd ref="2777305353"/>
+  <nd ref="2777305269"/>
+  <nd ref="2777305317"/>
+  <nd ref="2777305180"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812501" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:56Z" user="t_woelk" uid="52754">
+  <nd ref="2777305063"/>
+  <nd ref="2777305252"/>
+  <nd ref="2777305077"/>
+  <nd ref="2777305093"/>
+  <nd ref="2777305063"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812512" visible="true" version="2" changeset="127771367" timestamp="2022-10-19T09:59:42Z" user="Kiekin" uid="3059497">
+  <nd ref="2777305222"/>
+  <nd ref="2777305332"/>
+  <nd ref="2777305257"/>
+  <nd ref="2777305065"/>
+  <nd ref="2777305163"/>
+  <nd ref="2777305375"/>
+  <nd ref="2777305222"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:street" v="Bischofsteicher Weg"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="272812518" visible="true" version="1" changeset="21572875" timestamp="2014-04-08T14:56:57Z" user="t_woelk" uid="52754">
+  <nd ref="2777305318"/>
+  <nd ref="2777305388"/>
+  <nd ref="2777305137"/>
+  <nd ref="2777305087"/>
+  <nd ref="2777305318"/>
+  <tag k="building" v="garage"/>
+ </way>
+ <way id="272918044" visible="true" version="1" changeset="21578189" timestamp="2014-04-08T20:19:40Z" user="t_woelk" uid="52754">
+  <nd ref="2778245054"/>
+  <nd ref="2778245098"/>
+  <nd ref="2778245084"/>
+  <tag k="highway" v="service"/>
+  <tag k="service" v="driveway"/>
+ </way>
+ <way id="586809469" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="5606387613"/>
+  <nd ref="5606387614"/>
+  <nd ref="5606387615"/>
+  <nd ref="5606387616"/>
+  <nd ref="5606387617"/>
+  <nd ref="5606387618"/>
+  <nd ref="5606387619"/>
+  <nd ref="5606387620"/>
+  <nd ref="5606388521"/>
+  <nd ref="5606388522"/>
+  <nd ref="5606388523"/>
+  <nd ref="10209511631"/>
+  <nd ref="1792837900"/>
+  <nd ref="5606387613"/>
+  <tag k="amenity" v="parking"/>
+  <tag k="parking" v="surface"/>
+ </way>
+ <way id="680013466" visible="true" version="1" changeset="68617031" timestamp="2019-03-28T08:54:43Z" user="Stormarner" uid="502304">
+  <nd ref="6367108203"/>
+  <nd ref="6367108204"/>
+  <nd ref="6367108205"/>
+  <nd ref="6367108206"/>
+  <nd ref="6367108203"/>
+  <tag k="addr:city" v="Reinfeld"/>
+  <tag k="addr:housenumber" v="2"/>
+  <tag k="addr:postcode" v="23858"/>
+  <tag k="addr:street" v="Kieler Straße"/>
+  <tag k="building" v="apartments"/>
+ </way>
+ <way id="801522955" visible="true" version="1" changeset="84876724" timestamp="2020-05-08T07:53:27Z" user="sunkarab" uid="10252545">
+  <nd ref="7496776172"/>
+  <nd ref="7496776173"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="805974907" visible="true" version="2" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="7537074206"/>
+  <nd ref="10209511630"/>
+  <nd ref="7537074207"/>
+  <nd ref="7537074208"/>
+  <nd ref="7537074209"/>
+  <nd ref="7537074210"/>
+  <nd ref="7537074211"/>
+  <nd ref="7537074212"/>
+  <nd ref="7537074213"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="1116259057" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="10209478679"/>
+  <nd ref="4897739855"/>
+  <nd ref="10209478680"/>
+  <tag k="crossing" v="zebra"/>
+  <tag k="footway" v="crossing"/>
+  <tag k="highway" v="footway"/>
+ </way>
+ <way id="1116259058" visible="true" version="1" changeset="129235637" timestamp="2022-11-22T11:42:55Z" user="Kiekin" uid="3059497">
+  <nd ref="10113561413"/>
+  <nd ref="10209478681"/>
+  <nd ref="10209478682"/>
+  <nd ref="10209478683"/>
+  <nd ref="10209478684"/>
+  <nd ref="10209478685"/>
+  <nd ref="10209478686"/>
+  <nd ref="10209478687"/>
+  <nd ref="10209478688"/>
+  <nd ref="10209478689"/>
+  <nd ref="10209478690"/>
+  <nd ref="10209478691"/>
+  <nd ref="10209478692"/>
+  <nd ref="10209478693"/>
+  <nd ref="10209478694"/>
+  <nd ref="10209478695"/>
+  <nd ref="10209478696"/>
+  <nd ref="10209478697"/>
+  <nd ref="10209478698"/>
+  <nd ref="10209478680"/>
+  <nd ref="10209478699"/>
+  <nd ref="10209478700"/>
+  <nd ref="10209478701"/>
+  <nd ref="10209478702"/>
+  <nd ref="10209478703"/>
+  <nd ref="10209478704"/>
+  <nd ref="10209478705"/>
+  <nd ref="10209478706"/>
+  <nd ref="10209478707"/>
+  <nd ref="10209478708"/>
+  <nd ref="10209478709"/>
+  <nd ref="10209478710"/>
+  <nd ref="10209478711"/>
+  <nd ref="10209478712"/>
+  <nd ref="10209478713"/>
+  <nd ref="10209478714"/>
+  <nd ref="10209478715"/>
+  <nd ref="10209478716"/>
+  <nd ref="10209511617"/>
+  <nd ref="10209511618"/>
+  <nd ref="10209511619"/>
+  <nd ref="10209511620"/>
+  <nd ref="10209511621"/>
+  <nd ref="10209511622"/>
+  <nd ref="10209511623"/>
+  <nd ref="10209511624"/>
+  <nd ref="10209511625"/>
+  <nd ref="10209511626"/>
+  <nd ref="10209511627"/>
+  <nd ref="10209511628"/>
+  <nd ref="10209511629"/>
+  <nd ref="10209511630"/>
+  <nd ref="10113561413"/>
+  <tag k="footway" v="sidewalk"/>
+  <tag k="highway" v="footway"/>
+ </way>
+ <way id="1126864053" visible="true" version="1" changeset="130854563" timestamp="2023-01-04T07:49:15Z" user="Kiekin" uid="3059497">
+  <nd ref="10304029776"/>
+  <nd ref="10304029777"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <relation id="8537003" visible="true" version="12" changeset="174073352" timestamp="2025-11-01T17:31:54Z" user="wermak" uid="11211647">
+  <member type="node" ref="5229143895" role="stop"/>
+  <member type="way" ref="871924502" role="platform"/>
+  <member type="node" ref="5836251751" role="stop"/>
+  <member type="node" ref="1783840498" role="platform"/>
+  <member type="node" ref="1389405826" role="platform"/>
+  <member type="node" ref="5836251753" role="stop"/>
+  <member type="way" ref="871924503" role="platform"/>
+  <member type="node" ref="4376539057" role="stop"/>
+  <member type="node" ref="639109297" role="platform"/>
+  <member type="node" ref="816667975" role="platform"/>
+  <member type="node" ref="2899095231" role="stop"/>
+  <member type="node" ref="4376536786" role="platform"/>
+  <member type="node" ref="5836251750" role="stop"/>
+  <member type="node" ref="416541389" role="platform"/>
+  <member type="node" ref="5836251747" role="stop"/>
+  <member type="node" ref="5836251748" role="platform"/>
+  <member type="node" ref="262774857" role="stop"/>
+  <member type="node" ref="312799557" role="platform"/>
+  <member type="node" ref="747812946" role="stop"/>
+  <member type="node" ref="380816999" role="platform"/>
+  <member type="node" ref="729597100" role="stop"/>
+  <member type="node" ref="476267513" role="platform"/>
+  <member type="node" ref="8121316728" role="stop"/>
+  <member type="way" ref="871924512" role="platform"/>
+  <member type="node" ref="1313526389" role="stop"/>
+  <member type="way" ref="871924509" role="platform"/>
+  <member type="node" ref="729596890" role="stop"/>
+  <member type="way" ref="871924511" role="platform"/>
+  <member type="node" ref="5836251745" role="stop"/>
+  <member type="node" ref="443453135" role="platform"/>
+  <member type="node" ref="4422853548" role="stop"/>
+  <member type="node" ref="313800849" role="platform"/>
+  <member type="node" ref="2839610288" role="stop"/>
+  <member type="node" ref="2839610290" role="platform"/>
+  <member type="node" ref="2839610273" role="stop"/>
+  <member type="node" ref="280695177" role="stop"/>
+  <member type="node" ref="1654689205" role="stop"/>
+  <member type="node" ref="5836251744" role="platform"/>
+  <member type="node" ref="280695156" role="stop"/>
+  <member type="node" ref="4421153109" role="platform"/>
+  <member type="node" ref="4421153038" role="stop"/>
+  <member type="node" ref="4421153039" role="platform"/>
+  <member type="node" ref="4421153034" role="stop"/>
+  <member type="node" ref="4421153035" role="platform"/>
+  <member type="node" ref="3154572830" role="stop"/>
+  <member type="node" ref="1007600485" role="platform"/>
+  <member type="node" ref="286589493" role="stop"/>
+  <member type="node" ref="1007600490" role="platform"/>
+  <member type="node" ref="33617059" role="stop"/>
+  <member type="node" ref="474361094" role="platform"/>
+  <member type="node" ref="4398214120" role="stop_exit_only"/>
+  <member type="way" ref="871924508" role="platform_exit_only"/>
+  <member type="way" ref="619755897" role=""/>
+  <member type="way" ref="493515798" role=""/>
+  <member type="way" ref="23642293" role=""/>
+  <member type="way" ref="493520873" role=""/>
+  <member type="way" ref="871924495" role=""/>
+  <member type="way" ref="619755898" role=""/>
+  <member type="way" ref="23642297" role=""/>
+  <member type="way" ref="871924495" role=""/>
+  <member type="way" ref="23601653" role=""/>
+  <member type="way" ref="23601646" role=""/>
+  <member type="way" ref="871924497" role=""/>
+  <member type="way" ref="493515800" role=""/>
+  <member type="way" ref="38077479" role=""/>
+  <member type="way" ref="220320345" role=""/>
+  <member type="way" ref="1446750222" role=""/>
+  <member type="way" ref="23601645" role=""/>
+  <member type="way" ref="38077478" role=""/>
+  <member type="way" ref="632213200" role=""/>
+  <member type="way" ref="412913719" role=""/>
+  <member type="way" ref="23588098" role=""/>
+  <member type="way" ref="525855820" role=""/>
+  <member type="way" ref="38077473" role=""/>
+  <member type="way" ref="446966065" role=""/>
+  <member type="way" ref="446966064" role=""/>
+  <member type="way" ref="23588106" role=""/>
+  <member type="way" ref="446962967" role=""/>
+  <member type="way" ref="446966063" role=""/>
+  <member type="way" ref="446962972" role=""/>
+  <member type="way" ref="226622480" role=""/>
+  <member type="way" ref="1082673808" role=""/>
+  <member type="way" ref="508072668" role=""/>
+  <member type="way" ref="508072667" role=""/>
+  <member type="way" ref="508072666" role=""/>
+  <member type="way" ref="26757510" role=""/>
+  <member type="way" ref="1342721888" role=""/>
+  <member type="way" ref="617416990" role=""/>
+  <member type="way" ref="47221446" role=""/>
+  <member type="way" ref="24269605" role=""/>
+  <member type="way" ref="339787805" role=""/>
+  <member type="way" ref="35550164" role=""/>
+  <member type="way" ref="39724582" role=""/>
+  <member type="way" ref="39724583" role=""/>
+  <member type="way" ref="28473380" role=""/>
+  <member type="way" ref="871924499" role=""/>
+  <member type="way" ref="616662072" role=""/>
+  <member type="way" ref="35550163" role=""/>
+  <member type="way" ref="548084190" role=""/>
+  <member type="way" ref="56987691" role=""/>
+  <member type="way" ref="56987689" role=""/>
+  <member type="way" ref="83471346" role=""/>
+  <member type="way" ref="35550162" role=""/>
+  <member type="way" ref="83471358" role=""/>
+  <member type="way" ref="83471384" role=""/>
+  <member type="way" ref="616662082" role=""/>
+  <member type="way" ref="166625327" role=""/>
+  <member type="way" ref="871924498" role=""/>
+  <member type="way" ref="320820661" role=""/>
+  <member type="way" ref="320820666" role=""/>
+  <member type="way" ref="27406374" role=""/>
+  <member type="way" ref="132726163" role=""/>
+  <member type="way" ref="616662079" role=""/>
+  <member type="way" ref="616662076" role=""/>
+  <member type="way" ref="871924507" role=""/>
+  <member type="way" ref="871924506" role=""/>
+  <member type="way" ref="85332085" role=""/>
+  <member type="way" ref="871924505" role=""/>
+  <member type="way" ref="616662076" role=""/>
+  <member type="way" ref="616662079" role=""/>
+  <member type="way" ref="132726163" role=""/>
+  <member type="way" ref="27406374" role=""/>
+  <member type="way" ref="320820666" role=""/>
+  <member type="way" ref="320820661" role=""/>
+  <member type="way" ref="871924498" role=""/>
+  <member type="way" ref="166625327" role=""/>
+  <member type="way" ref="616662082" role=""/>
+  <member type="way" ref="24269609" role=""/>
+  <member type="way" ref="132851877" role=""/>
+  <member type="way" ref="83471370" role=""/>
+  <member type="way" ref="543258241" role=""/>
+  <member type="way" ref="128868874" role=""/>
+  <member type="way" ref="83471374" role=""/>
+  <member type="way" ref="444826161" role=""/>
+  <member type="way" ref="617398648" role=""/>
+  <member type="way" ref="83471374" role=""/>
+  <member type="way" ref="128868874" role=""/>
+  <member type="way" ref="279766540" role=""/>
+  <member type="way" ref="508072672" role=""/>
+  <member type="way" ref="25738765" role=""/>
+  <member type="way" ref="570891670" role=""/>
+  <member type="way" ref="385329854" role=""/>
+  <member type="way" ref="585244022" role=""/>
+  <member type="way" ref="159740302" role=""/>
+  <member type="way" ref="617398646" role=""/>
+  <member type="way" ref="570891670" role=""/>
+  <member type="way" ref="617398645" role=""/>
+  <member type="way" ref="152671381" role=""/>
+  <member type="way" ref="154525301" role=""/>
+  <member type="way" ref="154525299" role=""/>
+  <member type="way" ref="154525302" role=""/>
+  <member type="way" ref="154525300" role=""/>
+  <member type="way" ref="508072670" role=""/>
+  <member type="way" ref="382677766" role=""/>
+  <member type="way" ref="152671339" role=""/>
+  <member type="way" ref="46874745" role=""/>
+  <member type="way" ref="153335448" role=""/>
+  <member type="way" ref="508072669" role=""/>
+  <member type="way" ref="46874738" role=""/>
+  <member type="way" ref="152671347" role=""/>
+  <member type="way" ref="1354459594" role=""/>
+  <member type="way" ref="1354459596" role=""/>
+  <member type="way" ref="25738756" role=""/>
+  <member type="way" ref="617165689" role=""/>
+  <tag k="from" v="Reinfeld Matthias-Claudius-Schule"/>
+  <tag k="name" v="Bus 8134: Reinfeld =&gt; Westerau"/>
+  <tag k="network" v="Hamburger Verkehrsverbund"/>
+  <tag k="network:short" v="HVV"/>
+  <tag k="network:wikidata" v="Q896916"/>
+  <tag k="network:wikipedia" v="de:Hamburger Verkehrsverbund"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="8134"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Westerau Feuerwehr"/>
+  <tag k="type" v="route"/>
+ </relation>
+ <relation id="8792838" visible="true" version="29" changeset="182297291" timestamp="2026-05-06T14:10:00Z" user="ThomRoh43" uid="22959854">
+  <member type="node" ref="5836251753" role="stop"/>
+  <member type="way" ref="871924503" role="platform"/>
+  <member type="node" ref="1783840508" role="platform"/>
+  <member type="node" ref="5836251752" role="stop"/>
+  <member type="node" ref="1389521091" role="platform"/>
+  <member type="node" ref="2295727916" role="stop"/>
+  <member type="way" ref="873322017" role="platform"/>
+  <member type="node" ref="2815494509" role="stop"/>
+  <member type="node" ref="639110555" role="platform"/>
+  <member type="node" ref="258360771" role="stop"/>
+  <member type="node" ref="639110546" role="platform"/>
+  <member type="node" ref="258360775" role="stop"/>
+  <member type="node" ref="639110570" role="platform"/>
+  <member type="node" ref="258360777" role="stop"/>
+  <member type="node" ref="639110566" role="platform"/>
+  <member type="node" ref="5969377801" role="platform"/>
+  <member type="node" ref="5969377799" role="platform"/>
+  <member type="node" ref="5969377798" role="platform"/>
+  <member type="node" ref="4349627454" role="stop"/>
+  <member type="node" ref="4349627453" role="platform"/>
+  <member type="node" ref="128581057" role="stop"/>
+  <member type="node" ref="797334899" role="platform"/>
+  <member type="node" ref="2785833309" role="stop"/>
+  <member type="node" ref="772082243" role="platform"/>
+  <member type="node" ref="5856284977" role="stop"/>
+  <member type="node" ref="5856284976" role="platform"/>
+  <member type="node" ref="797334900" role="platform"/>
+  <member type="node" ref="380819401" role="platform"/>
+  <member type="node" ref="5853130277" role="stop"/>
+  <member type="node" ref="5853130278" role="platform"/>
+  <member type="node" ref="5853130281" role="stop"/>
+  <member type="node" ref="5853130280" role="platform"/>
+  <member type="node" ref="5853130283" role="stop"/>
+  <member type="node" ref="5853130282" role="platform"/>
+  <member type="node" ref="621209158" role="platform"/>
+  <member type="node" ref="622340546" role="stop"/>
+  <member type="node" ref="911241463" role="platform"/>
+  <member type="node" ref="472574520" role="platform"/>
+  <member type="node" ref="622317263" role="stop"/>
+  <member type="node" ref="622318992" role="platform"/>
+  <member type="node" ref="5829873080" role="stop"/>
+  <member type="node" ref="540270890" role="platform"/>
+  <member type="node" ref="1719182183" role="stop"/>
+  <member type="way" ref="552363603" role="platform"/>
+  <member type="node" ref="4341687672" role="stop"/>
+  <member type="node" ref="620727338" role="platform"/>
+  <member type="node" ref="620722398" role="stop_exit_only"/>
+  <member type="way" ref="873322015" role="platform_exit_only"/>
+  <member type="way" ref="23601644" role=""/>
+  <member type="way" ref="412912087" role=""/>
+  <member type="way" ref="23601646" role=""/>
+  <member type="way" ref="23601653" role=""/>
+  <member type="way" ref="871924495" role=""/>
+  <member type="way" ref="619755898" role=""/>
+  <member type="way" ref="23642297" role=""/>
+  <member type="way" ref="871924495" role=""/>
+  <member type="way" ref="493520873" role=""/>
+  <member type="way" ref="23642293" role=""/>
+  <member type="way" ref="493515798" role=""/>
+  <member type="way" ref="619755897" role=""/>
+  <member type="way" ref="1098121648" role=""/>
+  <member type="way" ref="38078453" role=""/>
+  <member type="way" ref="23790728" role=""/>
+  <member type="way" ref="23790727" role=""/>
+  <member type="way" ref="23791920" role=""/>
+  <member type="way" ref="38078454" role=""/>
+  <member type="way" ref="23791919" role=""/>
+  <member type="way" ref="412911217" role=""/>
+  <member type="way" ref="25771839" role=""/>
+  <member type="way" ref="25762191" role=""/>
+  <member type="way" ref="23845200" role=""/>
+  <member type="way" ref="586486383" role=""/>
+  <member type="way" ref="23845210" role=""/>
+  <member type="way" ref="100016688" role=""/>
+  <member type="way" ref="13798175" role=""/>
+  <member type="way" ref="543245193" role=""/>
+  <member type="way" ref="543245194" role=""/>
+  <member type="way" ref="100016686" role=""/>
+  <member type="way" ref="25843816" role=""/>
+  <member type="way" ref="25761850" role=""/>
+  <member type="way" ref="562319490" role=""/>
+  <member type="way" ref="632209642" role=""/>
+  <member type="way" ref="27147813" role=""/>
+  <member type="way" ref="632209643" role=""/>
+  <member type="way" ref="632209642" role=""/>
+  <member type="way" ref="562319490" role=""/>
+  <member type="way" ref="25761850" role=""/>
+  <member type="way" ref="25843816" role=""/>
+  <member type="way" ref="100016686" role=""/>
+  <member type="way" ref="155042327" role=""/>
+  <member type="way" ref="619755901" role=""/>
+  <member type="way" ref="619755900" role=""/>
+  <member type="way" ref="100016576" role=""/>
+  <member type="way" ref="152621086" role=""/>
+  <member type="way" ref="152621087" role=""/>
+  <member type="way" ref="1426151245" role=""/>
+  <member type="way" ref="152621088" role=""/>
+  <member type="way" ref="100016577" role=""/>
+  <member type="way" ref="29341478" role=""/>
+  <member type="way" ref="543113840" role=""/>
+  <member type="way" ref="38079904" role=""/>
+  <member type="way" ref="38079903" role=""/>
+  <member type="way" ref="25903562" role=""/>
+  <member type="way" ref="10854480" role=""/>
+  <member type="way" ref="619373135" role=""/>
+  <member type="way" ref="619763238" role=""/>
+  <member type="way" ref="24737201" role=""/>
+  <member type="way" ref="161797070" role=""/>
+  <member type="way" ref="525858446" role=""/>
+  <member type="way" ref="525858450" role=""/>
+  <member type="way" ref="48970444" role=""/>
+  <member type="way" ref="525858439" role=""/>
+  <member type="way" ref="525858443" role=""/>
+  <member type="way" ref="525873154" role=""/>
+  <member type="way" ref="525873156" role=""/>
+  <member type="way" ref="525873148" role=""/>
+  <member type="way" ref="48961273" role=""/>
+  <member type="way" ref="1431972411" role=""/>
+  <member type="way" ref="525875576" role=""/>
+  <member type="way" ref="525875578" role=""/>
+  <member type="way" ref="525875577" role=""/>
+  <member type="way" ref="525875579" role=""/>
+  <member type="way" ref="49021851" role=""/>
+  <member type="way" ref="172782293" role=""/>
+  <member type="way" ref="525875582" role=""/>
+  <member type="way" ref="49021873" role=""/>
+  <member type="way" ref="866051529" role=""/>
+  <member type="way" ref="309305442" role=""/>
+  <member type="way" ref="309579675" role=""/>
+  <member type="way" ref="309305446" role=""/>
+  <member type="way" ref="1115692675" role=""/>
+  <member type="way" ref="1115692661" role=""/>
+  <member type="way" ref="1115692662" role=""/>
+  <member type="way" ref="1115692655" role=""/>
+  <member type="way" ref="1115692664" role=""/>
+  <member type="way" ref="1115692668" role=""/>
+  <member type="way" ref="1115692669" role=""/>
+  <member type="way" ref="526068792" role=""/>
+  <member type="way" ref="25850611" role=""/>
+  <member type="way" ref="48962829" role=""/>
+  <member type="way" ref="48962875" role=""/>
+  <member type="way" ref="48962888" role=""/>
+  <member type="way" ref="48962909" role=""/>
+  <member type="way" ref="95533894" role=""/>
+  <member type="way" ref="121363308" role=""/>
+  <member type="way" ref="1451979571" role=""/>
+  <member type="way" ref="1286551385" role=""/>
+  <member type="way" ref="67822846" role=""/>
+  <member type="way" ref="616662104" role=""/>
+  <member type="way" ref="1391387423" role=""/>
+  <member type="way" ref="135756609" role=""/>
+  <member type="way" ref="48964159" role=""/>
+  <member type="way" ref="48977483" role=""/>
+  <member type="way" ref="48961228" role=""/>
+  <member type="way" ref="765806542" role=""/>
+  <member type="way" ref="525873151" role=""/>
+  <member type="way" ref="525873152" role=""/>
+  <member type="way" ref="48918925" role=""/>
+  <member type="way" ref="525873157" role=""/>
+  <member type="way" ref="48961981" role=""/>
+  <member type="way" ref="48908253" role=""/>
+  <member type="way" ref="1509790262" role=""/>
+  <member type="way" ref="235204976" role=""/>
+  <member type="way" ref="48890869" role=""/>
+  <member type="way" ref="156379733" role=""/>
+  <member type="way" ref="156379732" role=""/>
+  <member type="way" ref="77418168" role=""/>
+  <member type="way" ref="50492372" role=""/>
+  <member type="way" ref="48890627" role=""/>
+  <member type="way" ref="50492773" role=""/>
+  <member type="way" ref="274158311" role=""/>
+  <member type="way" ref="556370136" role=""/>
+  <member type="way" ref="77418168" role=""/>
+  <member type="way" ref="156379732" role=""/>
+  <member type="way" ref="156379733" role=""/>
+  <member type="way" ref="48890869" role=""/>
+  <member type="way" ref="235204975" role=""/>
+  <member type="way" ref="836683203" role=""/>
+  <member type="way" ref="95518772" role=""/>
+  <member type="way" ref="1383687491" role=""/>
+  <member type="way" ref="95518741" role=""/>
+  <member type="way" ref="77461186" role=""/>
+  <member type="way" ref="616662093" role=""/>
+  <tag k="colour" v="red"/>
+  <tag k="from" v="Bf. Reinfeld"/>
+  <tag k="name" v="Bus 8170: Reinfeld - Havighorst - Bad Oldesloe"/>
+  <tag k="network" v="Hamburger Verkehrsverbund"/>
+  <tag k="network:short" v="HVV"/>
+  <tag k="network:wikidata" v="Q896916"/>
+  <tag k="network:wikipedia" v="de:Hamburger Verkehrsverbund"/>
+  <tag k="operator" v="Autokraft"/>
+  <tag k="public_transport:version" v="2"/>
+  <tag k="ref" v="8170"/>
+  <tag k="route" v="bus"/>
+  <tag k="state" v="alternate"/>
+  <tag k="to" v="Bad Oldesloe, Berufsschule"/>
+  <tag k="type" v="route"/>
+  <tag k="via" v="Steinfeld Havighorst"/>
+ </relation>
+ <relation id="11895578" visible="true" version="2" changeset="126431208" timestamp="2022-09-20T16:55:27Z" user="dmc-Flint" uid="12847336">
+  <member type="relation" ref="8537002" role=""/>
+  <member type="relation" ref="8537003" role=""/>
+  <tag k="name" v="Bus 8134"/>
+  <tag k="network" v="Hamburger Verkehrsverbund"/>
+  <tag k="network:short" v="HVV"/>
+  <tag k="network:wikidata" v="Q896916"/>
+  <tag k="network:wikipedia" v="de:Hamburger Verkehrsverbund"/>
+  <tag k="ref" v="8134"/>
+  <tag k="route_master" v="bus"/>
+  <tag k="type" v="route_master"/>
+ </relation>
+ <relation id="11905780" visible="true" version="7" changeset="155182155" timestamp="2024-08-13T08:03:58Z" user="user_4127505" uid="4127505">
+  <member type="relation" ref="8792835" role=""/>
+  <member type="relation" ref="8792837" role=""/>
+  <member type="relation" ref="8792836" role=""/>
+  <member type="relation" ref="8792838" role=""/>
+  <tag k="colour" v="red"/>
+  <tag k="name" v="Bus 8170: Bad Oldesloe &lt;&gt; Reinfeld"/>
+  <tag k="network" v="Hamburger Verkehrsverbund"/>
+  <tag k="network:short" v="HVV"/>
+  <tag k="network:wikidata" v="Q896916"/>
+  <tag k="network:wikipedia" v="de:Hamburger Verkehrsverbund"/>
+  <tag k="operator" v="Autokraft"/>
+  <tag k="ref" v="8170"/>
+  <tag k="route_master" v="bus"/>
+  <tag k="type" v="route_master"/>
+ </relation>
+ <relation id="21094059" visible="true" version="2" changeset="185638460" timestamp="2026-07-13T08:45:08Z" user="Lübeck" uid="55462">
+  <member type="way" ref="989759861" role=""/>
+  <member type="node" ref="12708398778" role="guidepost"/>
+  <member type="way" ref="368659135" role=""/>
+  <member type="way" ref="1537925107" role=""/>
+  <member type="way" ref="28287007" role=""/>
+  <member type="way" ref="368659927" role=""/>
+  <member type="node" ref="12708357584" role=""/>
+  <member type="way" ref="71404748" role=""/>
+  <member type="way" ref="71404750" role=""/>
+  <member type="way" ref="547893116" role=""/>
+  <member type="node" ref="14008113143" role=""/>
+  <member type="way" ref="71404749" role=""/>
+  <member type="way" ref="363454287" role=""/>
+  <member type="node" ref="14006445181" role=""/>
+  <member type="way" ref="23601656" role=""/>
+  <member type="way" ref="23655593" role=""/>
+  <member type="node" ref="14008113144" role=""/>
+  <member type="way" ref="497597227" role=""/>
+  <member type="way" ref="24490472" role=""/>
+  <tag k="description" v="Radwegweisernetz: Reinfeld, Kreisverkehr / Bischofsteicher Weg - zwischen Hamberge und Eckernschmiede"/>
+  <tag k="from" v="Reinfeld, Kreisverkehr / Bischofsteicher Weg"/>
+  <tag k="network" v="rcn"/>
+  <tag k="network:type" v="node_network"/>
+  <tag k="operator" v="Kreis Stormarn"/>
+  <tag k="route" v="bicycle"/>
+  <tag k="to" v="zwischen Hamberge und Eckernschmiede"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>

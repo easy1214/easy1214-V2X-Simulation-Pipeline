@@ -1,0 +1,937 @@
+{
+  "stage": "completed",
+  "schema_version": 3,
+  "models": {
+    "fspl_db": "FSPL",
+    "pathloss_db": "Sionna RT"
+  },
+  "software": {
+    "sionna-rt": "1.2.2",
+    "mitsuba": "3.8.0",
+    "drjit": "1.3.1"
+  },
+  "backend": "cuda_ad_mono_polarized",
+  "artifacts": {
+    "frames": {
+      "path": "reference/wp264b_eC3hCF/pilot/F1/wp26_validation_ci3kxfcc/trial/frames.jsonl",
+      "sha256": "830d6beaa742f30fb22a488e31440115d4ddb80cee7fa6372dd76564c9ceffaf"
+    },
+    "report": {
+      "path": "reference/wp264b_eC3hCF/pilot/F1/wp26_validation_ci3kxfcc/validation.json",
+      "sha256": "63268fec2434c14766a5027035f6f0d0352d4da26c9b21d585e70e2ed9766d7c"
+    },
+    "osm": {
+      "path": "reference/run_20260617_235248/map.osm",
+      "sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557"
+    },
+    "xodr": {
+      "path": "reference/run_20260617_235248/map.xodr",
+      "sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09"
+    },
+    "scene": {
+      "path": "reference/wp4_HogHJD/run/sionna_scene/osm_sionna_scene.xml",
+      "sha256": "3b562c234a70fb92dbf3e9a3ab44941483ea1c1c19b0f208c35c9a0e2daf44d0"
+    },
+    "transform": {
+      "path": "reference/wp4_HogHJD/placement/transform_candidate.json",
+      "sha256": "07f56a7945b614b89022b3a94566e4d9ecdbdb173445da1c571dd0e795dd2c5b"
+    },
+    "wp4_validation": {
+      "path": "reference/wp4_HogHJD/placement/validation.json",
+      "sha256": "5fbf38aaf6031f3e6419563b80203cf6e0ca5261e17a069ddab0cbdb79ded3b1"
+    },
+    "antenna_measurement": {
+      "path": "reference/wp4_HogHJD/carla_static.json",
+      "sha256": "a339b255f146e489f2c534538ba742f810f11befce83a3240e33a0887ff96644"
+    },
+    "wp6_rsu": {
+      "path": "reference/wp6_ip53bM/final/rsu.json",
+      "sha256": "f2e09a0d9e5dcae5168e0a1e824fdbd1ae3930b9268bbeba5865d661d4eb3d0a"
+    },
+    "wp6_run": {
+      "path": "reference/wp6_ip53bM/final/run.json",
+      "sha256": "a00c0c3f24e9aa3ab38657a45abdb61d43578f0fe569b7a6006d5149a940f01b"
+    },
+    "wp6_channels": {
+      "path": "reference/wp6_ip53bM/final/channel.csv",
+      "sha256": "ae2dd9ebb2f62ede82fa1f7403f7e4701b14bd04510113fd14de32359327cb71"
+    },
+    "wp6_geometry": {
+      "path": "reference/wp6_ip53bM/final/geometry.csv",
+      "sha256": "535e34065d3e1f5133252d5701aae9286d35ad25ffddbebede6f245abde4839c"
+    }
+  },
+  "identities": {
+    "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+    "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+  },
+  "stations": {
+    "rsu1": {
+      "id": "0660-v1-0",
+      "index": 660,
+      "vehicle_id": "v1",
+      "road_id": 1330,
+      "side": "left",
+      "ground": [
+        72.93561707487291,
+        0.30000001192092896,
+        -152.15464791086185
+      ],
+      "road_anchor": [
+        77.5474624633789,
+        0.30000001192092896,
+        -148.3165740966797
+      ],
+      "height_m": 6.0,
+      "antenna": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "center_distance_m": 53.77215650221447,
+      "building_clearance_m": 50.242082860343345,
+      "status": "ok",
+      "ground_carla_road_equivalent": [
+        802.7483021586668,
+        -617.6950062252581,
+        0.0
+      ],
+      "antenna_carla_road_equivalent": [
+        802.7483021586668,
+        -617.6950062252581,
+        6.0
+      ],
+      "road_anchor_carla_road_equivalent": [
+        807.4492075162707,
+        -613.9573929533362,
+        0.0
+      ],
+      "strategy": "experimental_sampled_roadside",
+      "center_local_xy_m": [
+        34.07293701171875,
+        189.31829833984375
+      ],
+      "sampled_bounds_local_xy_m": [
+        [
+          -325.2462463378906,
+          -451.171142578125
+        ],
+        [
+          393.3921203613281,
+          829.8077392578125
+        ]
+      ],
+      "road_surface_y_m": 0.30000001192092896,
+      "ground_support": "virtual at adjacent exported road height",
+      "identities": {
+        "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+        "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+        "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+      },
+      "candidates_count": 466,
+      "accepted_count": 466
+    }
+  },
+  "antenna": {
+    "pattern": "iso",
+    "polarization": "V",
+    "orientation_rad": [
+      0,
+      0,
+      -1.5707963267948966
+    ]
+  },
+  "frequency_hz": 5900000000.0,
+  "solver": {
+    "seed": 42,
+    "max_depth": 2,
+    "max_num_paths_per_src": 256,
+    "samples_per_src": 4096,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": true,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false
+  },
+  "geometry_counts": {
+    "ok": 4799,
+    "missing_road_mesh": 1
+  },
+  "rate_hz": 5,
+  "selected": 300,
+  "links": [
+    "v1->rsu1",
+    "v2->rsu1",
+    "v3->rsu1",
+    "v4->rsu1"
+  ],
+  "wall_budget_s": 60,
+  "comparison": {
+    "db": 0.25,
+    "ns": 0.5,
+    "repeat_db": 1e-05,
+    "repeat_ns": 0.0001
+  },
+  "benchmark_frames": [
+    20213,
+    20221,
+    20241,
+    20245,
+    20253,
+    20257,
+    20385,
+    20392,
+    20553,
+    20725,
+    20873,
+    21253
+  ],
+  "repeat_frames": [
+    20213,
+    20385,
+    20553,
+    20725,
+    20897,
+    21069,
+    21237,
+    21409
+  ],
+  "target_on_grid": false,
+  "los_control": {
+    "pass_all": true,
+    "runs": [
+      {
+        "work": {
+          "frame": 0,
+          "elapsed_s": 0,
+          "simulation_time_s": 0,
+          "world_id": 0,
+          "strategy": "batch",
+          "active_links": 8,
+          "solver_calls": 1,
+          "solver_wall_s": 0.01324991600267822,
+          "frame_wall_s": 0.014558712999132695,
+          "calls": [
+            {
+              "requested_tx": [
+                "test_a",
+                "test_b",
+                "test_c",
+                "test_d"
+              ],
+              "requested_rx": [
+                "station",
+                "station_b"
+              ],
+              "wall_s": 0.01324991600267822,
+              "tx_ids": [
+                "test_a",
+                "test_b",
+                "test_c",
+                "test_d"
+              ],
+              "rx_ids": [
+                "station",
+                "station_b"
+              ],
+              "a_shape": [
+                2,
+                1,
+                4,
+                1,
+                1
+              ],
+              "tau_shape": [
+                2,
+                4,
+                1
+              ],
+              "valid_shape": [
+                2,
+                4,
+                1
+              ]
+            }
+          ]
+        },
+        "checks": [
+          {
+            "link_id": "test_a->station",
+            "distance_m": 10.933270325021695,
+            "paths": 1,
+            "fspl_error_db": 2.228509373480847e-06,
+            "delay_error_ns": -2.1183429410598364e-06
+          },
+          {
+            "link_id": "test_a->station_b",
+            "distance_m": 18.28158636442691,
+            "paths": 1,
+            "fspl_error_db": -4.6041141388286633e-07,
+            "delay_error_ns": -5.5146406552353255e-06
+          },
+          {
+            "link_id": "test_b->station",
+            "distance_m": 31.36138389803613,
+            "paths": 1,
+            "fspl_error_db": 2.464472402152751e-06,
+            "delay_error_ns": -1.364078158871962e-06
+          },
+          {
+            "link_id": "test_b->station_b",
+            "distance_m": 38.029151975819815,
+            "paths": 1,
+            "fspl_error_db": 2.5932604899026046e-06,
+            "delay_error_ns": -7.911005667438076e-06
+          },
+          {
+            "link_id": "test_c->station",
+            "distance_m": 80.1469675034558,
+            "paths": 1,
+            "fspl_error_db": 2.922807823324547e-06,
+            "delay_error_ns": -1.6038875969570654e-06
+          },
+          {
+            "link_id": "test_c->station_b",
+            "distance_m": 87.2365542648264,
+            "paths": 1,
+            "fspl_error_db": -1.6813170731211358e-06,
+            "delay_error_ns": -5.7844643492899195e-06
+          },
+          {
+            "link_id": "test_d->station",
+            "distance_m": 200.05133441194536,
+            "paths": 1,
+            "fspl_error_db": 1.855241478665448e-06,
+            "delay_error_ns": -3.4484200114093255e-05
+          },
+          {
+            "link_id": "test_d->station_b",
+            "distance_m": 207.10194687641157,
+            "paths": 1,
+            "fspl_error_db": 2.4371235554099258e-06,
+            "delay_error_ns": -6.881173135298013e-06
+          }
+        ]
+      },
+      {
+        "work": {
+          "frame": 0,
+          "elapsed_s": 0,
+          "simulation_time_s": 0,
+          "world_id": 0,
+          "strategy": "batch",
+          "active_links": 8,
+          "solver_calls": 1,
+          "solver_wall_s": 0.022827138000138802,
+          "frame_wall_s": 0.023756077000143705,
+          "calls": [
+            {
+              "requested_tx": [
+                "test_d",
+                "test_c",
+                "test_b",
+                "test_a"
+              ],
+              "requested_rx": [
+                "station_b",
+                "station"
+              ],
+              "wall_s": 0.022827138000138802,
+              "tx_ids": [
+                "test_d",
+                "test_c",
+                "test_b",
+                "test_a"
+              ],
+              "rx_ids": [
+                "station_b",
+                "station"
+              ],
+              "a_shape": [
+                2,
+                1,
+                4,
+                1,
+                1
+              ],
+              "tau_shape": [
+                2,
+                4,
+                1
+              ],
+              "valid_shape": [
+                2,
+                4,
+                1
+              ]
+            }
+          ]
+        },
+        "checks": [
+          {
+            "link_id": "test_d->station_b",
+            "distance_m": 207.10194687641157,
+            "paths": 1,
+            "fspl_error_db": 2.4371235554099258e-06,
+            "delay_error_ns": -6.881173135298013e-06
+          },
+          {
+            "link_id": "test_d->station",
+            "distance_m": 200.05133441194536,
+            "paths": 1,
+            "fspl_error_db": 1.855241478665448e-06,
+            "delay_error_ns": -3.4484200114093255e-05
+          },
+          {
+            "link_id": "test_c->station_b",
+            "distance_m": 87.2365542648264,
+            "paths": 1,
+            "fspl_error_db": -1.6813170731211358e-06,
+            "delay_error_ns": -5.7844643492899195e-06
+          },
+          {
+            "link_id": "test_c->station",
+            "distance_m": 80.1469675034558,
+            "paths": 1,
+            "fspl_error_db": 2.922807823324547e-06,
+            "delay_error_ns": -1.6038875969570654e-06
+          },
+          {
+            "link_id": "test_b->station_b",
+            "distance_m": 38.029151975819815,
+            "paths": 1,
+            "fspl_error_db": 2.5932604899026046e-06,
+            "delay_error_ns": -7.911005667438076e-06
+          },
+          {
+            "link_id": "test_b->station",
+            "distance_m": 31.36138389803613,
+            "paths": 1,
+            "fspl_error_db": 2.464472402152751e-06,
+            "delay_error_ns": -1.364078158871962e-06
+          },
+          {
+            "link_id": "test_a->station_b",
+            "distance_m": 18.28158636442691,
+            "paths": 1,
+            "fspl_error_db": -4.6041141388286633e-07,
+            "delay_error_ns": -5.5146406552353255e-06
+          },
+          {
+            "link_id": "test_a->station",
+            "distance_m": 10.933270325021695,
+            "paths": 1,
+            "fspl_error_db": 2.228509373480847e-06,
+            "delay_error_ns": -2.1183429410598364e-06
+          }
+        ]
+      }
+    ]
+  },
+  "scene_initialization_s": 0.0036776030028704554,
+  "scene_frequency_hz": 5900000256.0,
+  "performance": {
+    "batch": {
+      "frames": 12,
+      "links": 47,
+      "calls": 12,
+      "init_s": 2.9797000024700537e-05,
+      "total_s": 0.47679015600078856,
+      "solver_s": 0.369265412005916,
+      "seconds_per_frame": 0.039732513000065715,
+      "seconds_per_link": 0.010144471404272097,
+      "median_frame_s": 0.03779818149996572,
+      "p95_frame_s": 0.055791537501681886,
+      "median_amortized_link_s": 0.00944954537499143,
+      "p95_amortized_link_s": 0.016055043762980857,
+      "resource_samples": [
+        {
+          "host_rss_kib": 680424,
+          "host_available_kib": 23500036,
+          "process_gpu_mib": 466
+        },
+        {
+          "host_rss_kib": 681928,
+          "host_available_kib": 23514132,
+          "process_gpu_mib": 466
+        },
+        {
+          "host_rss_kib": 680344,
+          "host_available_kib": 23514420,
+          "process_gpu_mib": 466
+        }
+      ]
+    },
+    "separate": {
+      "frames": 12,
+      "links": 47,
+      "calls": 47,
+      "init_s": 0.00018049199934466742,
+      "total_s": 0.8059341209991544,
+      "solver_s": 0.7901551739887509,
+      "seconds_per_frame": 0.06716117674992954,
+      "seconds_per_link": 0.01714753448934371,
+      "median_frame_s": 0.06966661699880206,
+      "p95_frame_s": 0.07344190155072283,
+      "median_amortized_link_s": 0.017416654249700514,
+      "p95_amortized_link_s": 0.018360475387680708,
+      "resource_samples": [
+        {
+          "host_rss_kib": 690292,
+          "host_available_kib": 23510076,
+          "process_gpu_mib": 466
+        },
+        {
+          "host_rss_kib": 692688,
+          "host_available_kib": 23507104,
+          "process_gpu_mib": 466
+        },
+        {
+          "host_rss_kib": 694336,
+          "host_available_kib": 23500948,
+          "process_gpu_mib": 466
+        }
+      ]
+    }
+  },
+  "warmups": {
+    "batch": {
+      "frame": 20213,
+      "elapsed_s": 0.0,
+      "simulation_time_s": 1.1142629067107919,
+      "world_id": 8020315320308025708,
+      "strategy": "batch",
+      "active_links": 4,
+      "solver_calls": 1,
+      "solver_wall_s": 0.46587637300035567,
+      "frame_wall_s": 0.48899841900129104,
+      "calls": [
+        {
+          "requested_tx": [
+            "v1",
+            "v2",
+            "v3",
+            "v4"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.46587637300035567,
+          "tx_ids": [
+            "v1",
+            "v2",
+            "v3",
+            "v4"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            4,
+            1,
+            4
+          ],
+          "tau_shape": [
+            1,
+            4,
+            4
+          ],
+          "valid_shape": [
+            1,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    "separate": {
+      "frame": 20213,
+      "elapsed_s": 0.0,
+      "simulation_time_s": 1.1142629067107919,
+      "world_id": 8020315320308025708,
+      "strategy": "separate",
+      "active_links": 4,
+      "solver_calls": 4,
+      "solver_wall_s": 0.0969434779981384,
+      "frame_wall_s": 0.09883300599904032,
+      "calls": [
+        {
+          "requested_tx": [
+            "v1"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.021669795998604968,
+          "tx_ids": [
+            "v1"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v2"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.021546372998273,
+          "tx_ids": [
+            "v2"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "requested_tx": [
+            "v3"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.01741105299879564,
+          "tx_ids": [
+            "v3"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            4
+          ],
+          "tau_shape": [
+            1,
+            1,
+            4
+          ],
+          "valid_shape": [
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "requested_tx": [
+            "v4"
+          ],
+          "requested_rx": [
+            "rsu1"
+          ],
+          "wall_s": 0.0363162560024648,
+          "tx_ids": [
+            "v4"
+          ],
+          "rx_ids": [
+            "rsu1"
+          ],
+          "a_shape": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "tau_shape": [
+            1,
+            1,
+            1
+          ],
+          "valid_shape": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "speedup_batch": 1.690332971131689,
+  "benchmark_mismatching_links": 0,
+  "geometry_probe": [
+    {
+      "world_id": 8020315320308025708,
+      "frame": 20392,
+      "elapsed_s": 8.950000133365393,
+      "simulation_time_s": 10.064263040076185,
+      "tx_id": "v1",
+      "rx_id": "rsu1",
+      "link_id": "v1->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        16.893970629622,
+        1.8815344666789289,
+        23.147522473309
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 184.09519253763762,
+      "fspl_db": 93.16567240442232,
+      "pathloss_db": 93.14508560823207,
+      "delta_fspl_db": -0.020586796190258383,
+      "total_gain": 4.847205577069747e-10,
+      "num_paths": 2,
+      "earliest_delay_ns": 614.0754180705699,
+      "mean_delay_ns": 617.678015510803,
+      "rms_delay_spread_ns": 52.26152484419404,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 1,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 8020315320308025708,
+      "frame": 20392,
+      "elapsed_s": 8.950000133365393,
+      "simulation_time_s": 10.064263040076185,
+      "tx_id": "v2",
+      "rx_id": "rsu1",
+      "link_id": "v2->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        244.956347796387,
+        1.881534144744929,
+        -757.351054939232
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 629.1846674217608,
+      "fspl_db": 103.84038607020209,
+      "pathloss_db": 103.20217277042958,
+      "delta_fspl_db": -0.6382132997725023,
+      "total_gain": 4.78390694113756e-11,
+      "num_paths": 2,
+      "earliest_delay_ns": 2098.734057653928,
+      "mean_delay_ns": 2135.8932535721865,
+      "rms_delay_spread_ns": 93.39505979184919,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 1,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    },
+    {
+      "world_id": 8020315320308025708,
+      "frame": 20392,
+      "elapsed_s": 8.950000133365393,
+      "simulation_time_s": 10.064263040076185,
+      "tx_id": "v3",
+      "rx_id": "rsu1",
+      "link_id": "v3->rsu1",
+      "status": "invalid_geometry",
+      "geometry_tx": "missing_road_mesh",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        26.316652507957,
+        1.881514989645929,
+        -89.153010200908
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": null,
+      "fspl_db": null,
+      "pathloss_db": null,
+      "delta_fspl_db": null,
+      "total_gain": null,
+      "num_paths": null,
+      "earliest_delay_ns": null,
+      "mean_delay_ns": null,
+      "rms_delay_spread_ns": null,
+      "connection": null,
+      "direct_path": null,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": null,
+      "indirect_paths": null,
+      "batch_status": "invalid_geometry",
+      "separate_status": "invalid_geometry"
+    },
+    {
+      "world_id": 8020315320308025708,
+      "frame": 20392,
+      "elapsed_s": 8.950000133365393,
+      "simulation_time_s": 10.064263040076185,
+      "tx_id": "v4",
+      "rx_id": "rsu1",
+      "link_id": "v4->rsu1",
+      "status": "ok",
+      "geometry_tx": "ok",
+      "geometry_rx": "ok",
+      "tx_position_m": [
+        13.93345311184,
+        1.881534182975929,
+        -48.178158674377
+      ],
+      "rx_position_m": [
+        72.93561707487291,
+        6.300000011920929,
+        -152.15464791086185
+      ],
+      "distance_m": 119.63230544692777,
+      "fspl_db": 89.42179289774536,
+      "pathloss_db": 86.76864912473488,
+      "delta_fspl_db": -2.653143773010484,
+      "total_gain": 2.1044329229376125e-09,
+      "num_paths": 2,
+      "earliest_delay_ns": 399.05040694065974,
+      "mean_delay_ns": 399.2921504968345,
+      "rms_delay_spread_ns": 0.2634340689616495,
+      "connection": "direct",
+      "direct_path": true,
+      "rt_wall_s": null,
+      "error": null,
+      "direct_paths": 1,
+      "indirect_paths": 1,
+      "batch_status": "ok",
+      "separate_status": "ok"
+    }
+  ],
+  "strategy": "batch",
+  "estimated_s": 11.919753900019714,
+  "extra_solver_calls": 0,
+  "full_wall_s": 8.924250486001256,
+  "full_resources": [
+    {
+      "host_rss_kib": 694448,
+      "host_available_kib": 23484264,
+      "process_gpu_mib": 466
+    },
+    {
+      "host_rss_kib": 704820,
+      "host_available_kib": 23486900,
+      "process_gpu_mib": 468
+    },
+    {
+      "host_rss_kib": 722224,
+      "host_available_kib": 23471204,
+      "process_gpu_mib": 468
+    },
+    {
+      "host_rss_kib": 738260,
+      "host_available_kib": 23446380,
+      "process_gpu_mib": 470
+    },
+    {
+      "host_rss_kib": 760400,
+      "host_available_kib": 23431460,
+      "process_gpu_mib": 470
+    }
+  ],
+  "main_performance": {
+    "frames": 300,
+    "links": 1200,
+    "calls": 300,
+    "init_s": 0,
+    "total_s": 8.835503644997516,
+    "solver_s": 8.344700153014855,
+    "seconds_per_frame": 0.029451678816658385,
+    "seconds_per_link": 0.007362919704164596,
+    "median_frame_s": 0.02809178000097745,
+    "p95_frame_s": 0.03779406360245048,
+    "median_amortized_link_s": 0.007022945000244363,
+    "p95_amortized_link_s": 0.00944851590061262,
+    "resource_samples": [
+      {
+        "host_rss_kib": 694448,
+        "host_available_kib": 23484264,
+        "process_gpu_mib": 466
+      },
+      {
+        "host_rss_kib": 704820,
+        "host_available_kib": 23486900,
+        "process_gpu_mib": 468
+      },
+      {
+        "host_rss_kib": 722224,
+        "host_available_kib": 23471204,
+        "process_gpu_mib": 468
+      },
+      {
+        "host_rss_kib": 738260,
+        "host_available_kib": 23446380,
+        "process_gpu_mib": 470
+      },
+      {
+        "host_rss_kib": 760400,
+        "host_available_kib": 23431460,
+        "process_gpu_mib": 470
+      }
+    ]
+  },
+  "completion": "Saved channels and geometry verified in offline finalization after correcting the WP6 CSV coordinate reader",
+  "rows": 1200,
+  "wp6_pass": 300,
+  "repeat_pass": 32,
+  "repeat_rows": 32,
+  "process_peak_rss_kib": 760316,
+  "geometry_matches_wp6_rows": 4800,
+  "channel_counts": {
+    "ok": 1060,
+    "no_paths": 140
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "validation_budget": {
+    "max_trials": 2,
+    "max_repeats": 1,
+    "trial_seconds": 60
+  },
+  "outputs": {
+    "visualization": {
+      "enabled": false,
+      "thresholds_db": [
+        85,
+        100
+      ]
+    },
+    "video": {
+      "enabled": false,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 20
+    },
+    "radio_map": {
+      "enabled": false,
+      "cell_m": 5.0,
+      "receiver_height_m": 1.7
+    }
+  },
+  "resources": {
+    "startup_timeout_s": 175,
+    "frame_timeout_s": 14,
+    "wall_limit_s": 1200,
+    "minimum_available_ram_gib": 8,
+    "max_owned_rss_gib": 12,
+    "max_carla_servers": 1
+  },
+  "mode": "validate",
+  "map": {
+    "osm_input": "reference/run_20260617_235248/map.osm",
+    "identity": {
+      "osm": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+      "xodr": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+      "scene": "44a7e82875d4073d515d4cfbd97b9b2ad16e9052f6904a3ed57d44530f947328"
+    }
+  },
+  "vehicle_count": 1,
+  "mobility": null,
+  "radio": null,
+  "validation": {
+    "profile": "bounded_mobility",
+    "shoulders": false,
+    "source_sha256": "16c9e63fada22929b978a896688254f02e6f23a2c7e0a9191a79c435f1a94557",
+    "catalog": {
+      "path": "configs/eligibility/june.json",
+      "sha256": "e3688ce0efc7ec65288310b618702f4c4222f6959600b6b5c5f4f0b9d5904a01"
+    },
+    "reference_case": "J1-202642",
+    "step_s": 0.05,
+    "minimum_distance_m": 300
+  }
+}

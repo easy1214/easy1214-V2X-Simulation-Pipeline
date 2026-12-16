@@ -1,0 +1,260 @@
+{
+  "xodr_sha256": "baa4cd98f0b21f470636a5beb26660c47dc9aa274d216f215612ca5cfc4ccc09",
+  "checkpoint_sha256": "dacaf65f7b09ec3d46e51381d75fe7c115a5b6714924a41ef2e10d1bbee44cbf",
+  "profile_sha256": "43cc06ef8dd6ac0142d27d8be3048139783a6cefec044c2798aa0b77c34d1f70",
+  "excluded": [
+    "1095:0:-1>1148:0:-1"
+  ],
+  "selection_seed": 26402,
+  "criteria": {
+    "seconds": 60,
+    "step_s": 0.05,
+    "minimum_distance_m": 300,
+    "minimum_spawn_distance_m": 60,
+    "stall_seconds_below_0_25_m_s": 10.0,
+    "near_distance_m": 20,
+    "maximum_regular": 4,
+    "maximum_repeats": 2,
+    "maximum_interaction": 3
+  },
+  "expansion": true,
+  "scenarios": [
+    {
+      "seeds": [
+        61,
+        202642
+      ],
+      "encounter": {
+        "kind": "crossing_candidate",
+        "distance_m": 21.668897511761735,
+        "time_s": 19.60000029206276,
+        "heading_cosine": 0.6075365712461904,
+        "lanes": [
+          "1161:0:-1",
+          "1165:0:-1"
+        ],
+        "speed_m_s": [
+          8.089669719994015,
+          8.000870876574954
+        ]
+      },
+      "id": "I1",
+      "type": "interaction"
+    },
+    {
+      "seeds": [
+        61,
+        202641,
+        202642,
+        202644
+      ],
+      "initial_minimum_m": 68.2570403354629,
+      "references_with_long_stops": 0,
+      "id": "F1",
+      "type": "fleet"
+    },
+    {
+      "seeds": [
+        202641,
+        202642,
+        202643,
+        202644
+      ],
+      "initial_minimum_m": 117.7281129425498,
+      "references_with_long_stops": 1,
+      "id": "F2",
+      "type": "fleet"
+    },
+    {
+      "seeds": [
+        61,
+        202641,
+        202642,
+        202643
+      ],
+      "initial_minimum_m": 117.7281129425498,
+      "references_with_long_stops": 1,
+      "id": "F3",
+      "type": "fleet"
+    },
+    {
+      "seeds": [
+        61,
+        202641,
+        202643,
+        202644
+      ],
+      "initial_minimum_m": 68.2570403354629,
+      "references_with_long_stops": 1,
+      "id": "F4",
+      "type": "fleet"
+    }
+  ],
+  "references": {
+    "61": {
+      "start": [
+        1098,
+        -1,
+        4.347938955
+      ],
+      "lane": "1098:0:-1",
+      "path": "reference/wp263c_RrgRKx/A_without_shoulders/wp26_validation_8bojd8w8/iteration_004",
+      "stops": [],
+      "terminal_stall": false,
+      "navigation_pass": true,
+      "roads": [
+        1030,
+        1032,
+        1033,
+        1059,
+        1060,
+        1090,
+        1098,
+        1160,
+        1161,
+        1163,
+        1165,
+        1176,
+        1326,
+        1330,
+        1331,
+        1332,
+        1335,
+        1384,
+        1487,
+        1491
+      ]
+    },
+    "202641": {
+      "start": [
+        960,
+        -1,
+        10.0
+      ],
+      "lane": "960:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202641/wp26_validation_gw1exa2v/iteration_000",
+      "stops": [],
+      "terminal_stall": false,
+      "navigation_pass": false,
+      "roads": [
+        960
+      ]
+    },
+    "202642": {
+      "start": [
+        959,
+        -1,
+        10.0
+      ],
+      "lane": "959:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202642/wp26_validation_ygkn72r_/iteration_000",
+      "stops": [],
+      "terminal_stall": false,
+      "navigation_pass": true,
+      "roads": [
+        943,
+        959,
+        1028,
+        1029,
+        1030,
+        1031,
+        1059,
+        1060,
+        1156,
+        1158,
+        1159,
+        1160,
+        1163,
+        1164,
+        1165,
+        1166,
+        1326,
+        1330
+      ]
+    },
+    "202643": {
+      "start": [
+        987,
+        -1,
+        10.0
+      ],
+      "lane": "987:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202643/wp26_validation_wd3ys3n7/iteration_000",
+      "stops": [
+        {
+          "start_s": 35.35000052675605,
+          "frames": 218,
+          "resumed": true
+        }
+      ],
+      "terminal_stall": false,
+      "navigation_pass": true,
+      "roads": [
+        940,
+        941,
+        942,
+        985,
+        986,
+        987,
+        1029,
+        1052,
+        1053,
+        1054,
+        1085,
+        1086,
+        1087,
+        1156,
+        1157,
+        1162,
+        1182,
+        1245,
+        1336,
+        1369,
+        1370,
+        1373,
+        1376,
+        1392,
+        1396,
+        1400,
+        1477,
+        1482,
+        1569,
+        1573,
+        1582
+      ]
+    },
+    "202644": {
+      "start": [
+        1032,
+        -1,
+        4.599717805
+      ],
+      "lane": "1032:0:-1",
+      "path": "reference/wp26_final_single_pDgTpc/seed_202644/wp26_validation_k_jt8a11/iteration_000",
+      "stops": [],
+      "terminal_stall": false,
+      "navigation_pass": true,
+      "roads": [
+        1028,
+        1030,
+        1031,
+        1032,
+        1033,
+        1091,
+        1092,
+        1093,
+        1094,
+        1155,
+        1156,
+        1158,
+        1161,
+        1166,
+        1176,
+        1556,
+        1568,
+        1572,
+        1576
+      ]
+    }
+  }
+}
